@@ -1,0 +1,79 @@
+{
+  "version": "1.0-5e4618a3ce",
+  "architecture": "MobileNetV3-Small + 3-class softmax",
+  "size": 4112403,
+  "input": 128,
+  "thresholds": [
+    0.99,
+    0.99,
+    0.875
+  ],
+  "accuracy": 0.6481481481481481,
+  "grayscaleAccuracy": 0.35802469135802467,
+  "confusion": [
+    [
+      58,
+      10,
+      14
+    ],
+    [
+      25,
+      9,
+      0
+    ],
+    [
+      3,
+      5,
+      38
+    ]
+  ],
+  "coverage": 0.16666666666666666,
+  "acceptedAccuracy": 1.0,
+  "classes": [
+    {
+      "label": "Healthy Leaf",
+      "precision": 0.6744186046511628,
+      "recall": 0.7073170731707317,
+      "f1": 0.6904761904761905,
+      "support": 82
+    },
+    {
+      "label": "Dry/Wilted Leaf",
+      "precision": 0.375,
+      "recall": 0.2647058823529412,
+      "f1": 0.3103448275862069,
+      "support": 34
+    },
+    {
+      "label": "Not a Leaf",
+      "precision": 0.7307692307692307,
+      "recall": 0.8260869565217391,
+      "f1": 0.7755102040816326,
+      "support": 46
+    }
+  ],
+  "counts": {
+    "train": [
+      506,
+      335,
+      320
+    ],
+    "validation": [
+      121,
+      57,
+      46
+    ],
+    "test": [
+      82,
+      34,
+      46
+    ]
+  },
+  "sources": [
+    "Mendeley 89rfgtxbdc v1",
+    "Mendeley Centella Asiatica v2 (hrx2kgphy5)",
+    "Mendeley RoseLeafSet v3 (9g668bfhy5)",
+    "Wikimedia Commons \u00b7 per-file attribution in training/provenance.json",
+    "Zenodo 8256382"
+  ]
+}

@@ -1,0 +1,240 @@
+[
+  {
+    "path": "images/4712fa1361dd433c3c15.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9014087319374084,
+      0.04478682950139046,
+      0.05380445346236229
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/c2759bc0f83375f79118.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9351145625114441,
+      0.05164586752653122,
+      0.01323955412954092
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/710f2a7fd04930093b76.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "wilted foliage",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.2202940732240677,
+      0.7398256063461304,
+      0.03988030552864075
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/9bdc99aa130911886388.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Botellaszoologico.jpg",
+    "subtype": "Plastic bottles",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.08240360021591187,
+      0.744368851184845,
+      0.17322760820388794
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/9ccbbd82dac224087380.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Miho_Museum_(8515154674).jpg",
+    "subtype": "brown paper",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      5.136609252076596e-05,
+      0.0005365691031329334,
+      0.9994120597839355
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/657b3696fc52375c7691.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:COVID_19_pandemic_-_Asia_-_113.jpg",
+    "subtype": "Paper bags",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.13318493962287903,
+      0.04878820478916168,
+      0.8180267810821533
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/c308baa51abd564ce9c7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hound_Tor_rock_formation.jpg",
+    "subtype": "Rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.006633166689425707,
+      0.306066632270813,
+      0.6873002648353577
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/21a4f6b0416533dc2e27.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Asak%C2%B0n_n_um%C9%A3uz_3.jpg",
+    "subtype": "rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.003868951927870512,
+      0.9116085171699524,
+      0.084522545337677
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/2ce0e373e9afb05e9b10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:-CPBR9_-_Abertura_(24526226622).jpg",
+    "subtype": "hands",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.0003134920261800289,
+      0.0005207279464229941,
+      0.9991657733917236
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/2f18fd6c1c7771b82a43.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:500px_photo_(188692153).jpeg",
+    "subtype": "backgrounds",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      6.502946052933112e-05,
+      0.009727893397212029,
+      0.9902070164680481
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/9d333295ce5b5cadf80d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ageo_City_Community_Center_Dressing_room_202111.jpg",
+    "subtype": "Wooden tables",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.004421568941324949,
+      0.10084281861782074,
+      0.8947356939315796
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/b8a5a787fb2f5adf8a73.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCnstlicher_Weihnachtsstern_im_Schnee.JPG",
+    "subtype": "artificial plants",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.041040632873773575,
+      0.15966659784317017,
+      0.7992927432060242
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/f7f55250941095ee4d51.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dried_Leaf.jpg",
+    "subtype": "dry brown leaves",
+    "split": "challenge",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.013086922466754913,
+      0.4186477065086365,
+      0.568265438079834
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/8235f72bf627f3e27d56.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellow_leaf.jpg",
+    "subtype": "yellow leaves",
+    "split": "challenge",
+    "actual": null,
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7752836346626282,
+      0.17970147728919983,
+      0.04501482844352722
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/463daafbc7be2391d4c5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Watering_can.JPG",
+    "subtype": "green plastic",
+    "split": "challenge",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.003301967866718769,
+      0.10031435638666153,
+      0.8963836431503296
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/6fcc676c45680d520b85.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Artificial_plant.jpg",
+    "subtype": "artificial foliage",
+    "split": "challenge",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.013472159393131733,
+      0.016406042501330376,
+      0.9701218605041504
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/ae542e71c1e220bcdce5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:White_wall_texture.jpg",
+    "subtype": "empty backgrounds",
+    "split": "challenge",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.39591798186302185,
+      0.2015867829322815,
+      0.40249520540237427
+    ],
+    "accepted": false
+  }
+]

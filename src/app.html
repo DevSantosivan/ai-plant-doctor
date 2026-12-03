@@ -1,0 +1,144 @@
+<header class="top">
+  <div class="top-inner">
+    <a href="#dashboard" class="brand" (click)="go('Dashboard')"><img src="plant.svg" alt="" width="30" height="30"><span>AI Plant Doctor</span></a>
+    <nav aria-label="Main navigation">
+      @for (tab of tabs; track tab) {
+        <button type="button" [attr.aria-current]="page() === tab ? 'page' : null" (click)="go(tab)">{{ navigation[tab] }}</button>
+      }
+    </nav>
+    <span class="model-state" role="status"><span class="status-dot" [class.active]="offline() && report()"></span>{{ offline() && report() ? 'Ready for offline use' : report() ? 'Caching model' : modelStatus() }}</span>
+  </div>
+</header>
+<main id="main" [class.results]="page() === 'Experiment Results'" [class.scanner-page]="page() === 'Live Scanner'">
+  <p class="notice" role="status" [hidden]="!message()">{{ message() }}</p>
+  @switch (page()) {
+    @case ('Dashboard') {
+      <section class="hero">
+        <div><h1>Healthy Plant vs. Thirsty Plant</h1><p>Compare the AI’s predictions with your own observations in a classroom leaf experiment.</p></div>
+        <button class="primary" (click)="go('Live Scanner')"><svg class="icon" aria-hidden="true"><use href="icons.svg#scan"/></svg>Start Experiment</button>
+      </section>
+      <section class="section"><h2>Experiment summary</h2><dl class="stats">
+        <div><dt>AI model</dt><dd>{{modelStatus()}}</dd></div>
+        <div><dt>Recorded tests</dt><dd class="figure">{{entries().length}}</dd></div>
+        <div><dt>Verified observations</dt><dd class="figure">{{verified().length}}</dd></div>
+        <div><dt>Experiment accuracy</dt><dd class="figure">{{accuracy() === null ? '—' : (accuracy() | percent:'1.0-1')}}</dd></div>
+      </dl></section>
+      <section class="section panel"><div class="flex"><h2>Recent results</h2><button (click)="go('Experiment Results')">View all results</button></div>
+        @for (row of entries().slice(0, 4); track row.id) {
+          <div class="recent"><img [src]="row.image" alt="" width="42" height="42"><strong>Test {{row.id}}</strong><span>{{row.label}}</span><span>{{row.confidence | percent:'1.0-1'}}</span><time>{{row.date | date:'short'}}</time></div>
+        } @empty {<p>No tests recorded yet.</p>}
+      </section>
+    }
+    @case ('Live Scanner') {
+      <div class="page-heading"><h1>Live Scanner</h1><p>Center one leaf in the guide, then wait for the prediction to settle.</p></div>
+      <div class="scanner">
+        <section class="camera-panel" aria-label="Camera workspace">
+          <div class="camera-heading"><h2>Camera workspace</h2><span class="camera-state"><span class="status-dot" [class.active]="live()"></span>{{ live() ? 'Camera on' : preview() ? 'Uploaded image' : busy() ? 'Preparing' : 'Camera off' }}</span></div>
+          <div class="view" [style.aspect-ratio]="preview() ? '1' : cameraAspect()">
+            <video #video autoplay playsinline muted aria-label="Live camera preview" [class.visible]="live()"></video>
+            @if (preview()) {<img class="sample" [src]="preview()" alt="Uploaded sample">}
+            @if (!live() && !preview()) {<div class="view-empty"><svg class="icon" aria-hidden="true"><use href="icons.svg#camera"/></svg><strong>{{busy() ? 'Preparing preview…' : 'Camera preview'}}</strong><span>Start the camera or upload an image.</span></div>}
+            @if (live()) {<div class="guide" [style.width.px]="guideSize()" aria-hidden="true"><i></i><i></i><i></i><i></i></div>}
+          </div>
+          <div class="actions camera-toolbar">
+            @if (live()) {
+              <button (click)="stop()"><svg class="icon" aria-hidden="true"><use href="icons.svg#square"/></svg>Stop camera</button>
+              @if (cameraCount() > 1) {<button (click)="startCamera(true)" [disabled]="busy()"><svg class="icon" aria-hidden="true"><use href="icons.svg#switch"/></svg>Switch camera</button>}
+            } @else {<button class="primary" (click)="startCamera()" [disabled]="busy()"><svg class="icon" aria-hidden="true"><use href="icons.svg#camera"/></svg>Start camera</button>}
+            <label class="button upload"><svg class="icon" aria-hidden="true"><use href="icons.svg#upload"/></svg>Upload image<input type="file" aria-label="Upload image" accept="image/*" (change)="upload($event.target)"></label>
+          </div>
+        </section>
+        <section class="panel predictions">
+          <h2>Prediction</h2>
+          @if (!report()) {<p role="status">{{modelStatus()}}</p>}
+          @else if (prediction(); as result) {
+            <div class="classification" aria-live="polite" [class.healthy]="result.label === 'Healthy Leaf'" [class.amber]="result.label === 'Dry/Wilted Leaf'">
+              @if (result.label === 'Not a Leaf') {
+                <strong>No leaf detected</strong><p>Place a leaf inside the scanning area.</p>
+              } @else if (result.label === uncertain) {
+                <strong>Unable to classify</strong><p>Center one leaf, use even lighting, and rescan.</p>
+              } @else {
+                <span>Leaf detected</span><strong>{{result.label}}</strong><p>Compare the visible leaf condition with your own observation.</p>
+              }
+            </div>
+            <div class="confidence"><span>Model confidence</span><strong>{{result.confidence | percent:'1.0-1'}}</strong><progress aria-label="Model confidence" [value]="result.confidence" max="1"></progress></div>
+          } @else {<div class="classification" role="status"><strong>{{live() ? 'Scanning…' : busy() ? 'Reading sample…' : 'Waiting for a sample'}}</strong><p>{{live() ? 'Hold the leaf steady inside the guide.' : 'A prediction will appear here when the model has analyzed your sample.'}}</p></div>}
+          <div class="record-controls">
+            <button class="primary" (click)="record()" [disabled]="!canRecord() || saving()"><svg class="icon" aria-hidden="true"><use href="icons.svg#flask"/></svg>Record result</button>
+            <label class="testing-option"><input type="checkbox" [checked]="includeNonLeaf()" (change)="includeNonLeaf.set(!includeNonLeaf())"> Allow non-leaf test records</label>
+          </div>
+        </section>
+      </div>
+    }
+    @case ('Experiment Results') {
+      <h1>Experiment Results</h1>
+      <p class="intro">{{entries().length}} recorded · {{verified().length}} verified@if (accuracy() !== null) { · {{accuracy() | percent:'1.0-1'}} experiment accuracy}</p>
+      <div class="actions filters">
+        <label>Search tests<input type="search" placeholder="Test number, condition, or notes" [value]="query()" (input)="query.set(value($event.target)); current.set(1)"></label>
+        <label>Filter<select [value]="filter()" (change)="filter.set(value($event.target)); current.set(1)">
+          <option>All</option><option>Unverified</option>@for (label of classes; track label) {<option>{{label}}</option>}<option>{{uncertain}}</option>
+        </select></label>
+        <button (click)="exportCsv()" [disabled]="!entries().length"><svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg>Export CSV</button><button (click)="print()" [disabled]="!entries().length"><svg class="icon" aria-hidden="true"><use href="icons.svg#printer"/></svg>Print report</button>
+        <button class="danger" (click)="confirm(deleteDialog, 'clear')" [disabled]="!entries().length">Clear experiment</button>
+      </div>
+      @if (visible().length) {
+      <div class="table-wrap screen-table" role="region" aria-label="Experiment results table" tabindex="0"><table>
+        <thead><tr><th>Test</th><th>Image</th><th>Actual condition</th><th>AI prediction</th><th>Confidence</th><th>Verification</th><th>Notes</th><th>Date and time</th><th><span class="sr-only">Actions</span></th></tr></thead>
+        <tbody>@for (row of visible(); track row.id) {
+          <tr><th scope="row">{{row.id}}</th><td><img [src]="row.image" [alt]="'Sample from test ' + row.id" width="52" height="52"></td>
+          <td><select [attr.aria-label]="'Actual condition for test ' + row.id" [value]="row.actual" (change)="edit(row, {actual: actual($event.target)})">
+            <option value="">Unverified</option>@for (label of classes; track label) {<option [value]="label">{{label}}</option>}
+          </select></td><td>{{row.label}}</td><td>{{row.confidence | percent:'1.0-1'}}</td><td>{{correct(row)}}</td>
+          <td><textarea rows="2" [attr.aria-label]="'Notes for test ' + row.id" [value]="row.notes" (change)="edit(row, {notes: value($event.target)})"></textarea></td>
+          <td>{{row.date | date:'short'}}</td><td><button class="danger" [attr.aria-label]="'Delete test ' + row.id" (click)="confirm(deleteDialog, row.id)">Delete</button></td></tr>
+        }</tbody>
+      </table></div>
+      <div class="actions pagination"><button (click)="current.set(current() - 1)" [disabled]="current() <= 1">Previous</button><span>Page {{current()}} of {{pageCount()}}</span><button (click)="current.set(current() + 1)" [disabled]="current() >= pageCount()">Next</button></div>
+      } @else {
+        <div class="panel table-empty screen-table">
+          @if (entries().length) {No matching tests.} @else {<strong>No tests recorded yet.</strong><span>Record a sample in the Live Scanner to start your experiment.</span>}
+        </div>
+      }
+      <div class="print-only"><p>AI Plant Doctor · Healthy Plant vs. Thirsty Plant</p><table>
+        <thead><tr><th>Test</th><th>Image</th><th>Actual</th><th>Prediction</th><th>Confidence</th><th>Outcome</th><th>Notes</th><th>Date</th></tr></thead>
+        <tbody>@for (row of entries(); track row.id) {
+          <tr><th scope="row">{{row.id}}</th><td><img [src]="row.image" alt="" width="38" height="38"></td><td>{{row.actual || 'Unverified'}}</td><td>{{row.label}}</td><td>{{row.confidence | percent:'1.0-1'}}</td><td>{{correct(row)}}</td><td>{{row.notes}}</td><td>{{row.date | date:'short'}}</td></tr>
+        }</tbody>
+      </table></div>
+      <dialog #deleteDialog aria-labelledby="confirmation-title" class="panel dialog" (close)="confirmation.set(null)">
+        <h2 id="confirmation-title">{{confirmation() === 'clear' ? 'Clear this experiment?' : 'Delete this test?'}}</h2>
+        <p>Captured images and observations for the selected records will be permanently removed from this device.</p>
+        <div class="actions"><button (click)="deleteDialog.close()" autofocus>Cancel</button><button class="danger" (click)="remove(); deleteDialog.close()">Confirm deletion</button></div>
+      </dialog>
+    }
+    @case ('Science Guide') {
+      <article class="reading">
+        <h1>Science Guide</h1>
+        <section><h2>Science Concept</h2><p>Plants need water and light. Water helps keep cells firm and supports photosynthesis and transport. Leaves can droop when their cells lose water. Leaf color, dryness, and wilting alone cannot establish that a plant needs water. Heat, root damage, disease, overwatering, and natural aging can produce similar signs.</p></section>
+        <section><h2>Research Question</h2><p>How accurately can AI distinguish healthy-looking leaves, dry or wilted leaves, and non-leaf objects from images?</p></section>
+        <section><h2>Materials</h2><ul><li>Laptop with webcam or phone with a camera</li><li>Healthy-looking leaves, dry or wilted leaves, and yellow leaves</li><li>A potted plant, non-leaf lookalikes, and an observation notebook</li></ul></section>
+        <section><h2>Procedure</h2><ol><li>Choose new samples. Observe their firmness, texture, edges, and shape. Record the soil moisture and watering history if available.</li><li>Open Live Scanner. Hold one sample within the guide or upload a centered image. Try several angles under even lighting.</li><li>Record the predicted class and model confidence after the result settles.</li><li>Repeat with a new leaf, a yellow leaf, and a similarly colored non-leaf object. Enable <strong>Allow non-leaf test records</strong> before recording the non-leaf sample.</li></ol></section>
+        <section><h2>Recording Results</h2><p>Open Experiment Results, select your observed condition, and add notes. Leave ambiguous observations unverified. If a rescan result is recorded and later verified, it counts as a missed classification. Export a CSV or print a report for your class.</p></section>
+        <section><h2>Conclusion</h2><p>Compare the predictions with verified observations. Identify which samples were confused and explain how lighting or background may have affected the result. Use observations of the whole plant and its growing conditions to judge whether watering is appropriate.</p></section>
+      </article>
+    }
+    @case ('Model Information') {
+      <h1>Model Information</h1>
+      @if (report(); as info) {
+        <dl class="stats"><div><dt>Architecture</dt><dd>{{info.architecture}}</dd></div><div><dt>Version</dt><dd>{{info.version}}</dd></div><div><dt>Size</dt><dd>{{info.size / 1048576 | number:'1.2-2'}} MiB</dd></div><div><dt>Offline availability</dt><dd>{{offline() ? 'Cached on this device' : 'Caching pending'}}</dd></div></dl>
+        <h2>Independent test results</h2><p>Raw accuracy {{info.accuracy | percent:'1.1-1'}} · Coverage {{info.coverage | percent:'1.1-1'}} · Accepted accuracy {{info.acceptedAccuracy === null ? '—' : (info.acceptedAccuracy | percent:'1.1-1')}}</p>
+        <div class="table-wrap"><table><thead><tr><th>Class</th><th>Precision</th><th>Recall</th><th>F1</th><th>Samples</th><th>Reject below</th></tr></thead><tbody>
+          @for (metric of info.classes; track metric.label; let index = $index) {<tr><th scope="row">{{metric.label}}</th><td>{{metric.precision | percent:'1.1-1'}}</td><td>{{metric.recall | percent:'1.1-1'}}</td><td>{{metric.f1 | percent:'1.1-1'}}</td><td>{{metric.support}}</td><td>{{info.thresholds[index] | percent:'1.0-1'}}</td></tr>}
+        </tbody></table></div>
+        <h2>Confusion matrix</h2><div class="table-wrap"><table><thead><tr><th>Actual / predicted</th>@for (label of classes; track label) {<th>{{label}}</th>}</tr></thead><tbody>
+          @for (row of info.confusion; track $index; let index = $index) {<tr><th scope="row">{{classes[index]}}</th>@for (value of row; track $index) {<td>{{value}}</td>}</tr>}
+        </tbody></table></div>
+        <h2>Dataset</h2><ul>@for (source of info.sources; track source) {<li>{{source}}</li>}</ul>
+        <div class="table-wrap"><table><thead><tr><th>Split</th>@for (label of classes; track label) {<th>{{label}}</th>}</tr></thead><tbody>
+          @for (split of ['train', 'validation', 'test']; track split) {<tr><th scope="row">{{split}}</th>@for (count of info.counts[split]; track $index) {<td>{{count}}</td>}</tr>}
+        </tbody></table></div>
+      } @else {<p role="status">{{modelStatus()}}. Evaluation data will appear with a valid local model bundle.</p>}
+    }
+  }
+</main>
+

@@ -1,0 +1,77 @@
+{
+  "version": "1.0-6af6a407ec",
+  "architecture": "MobileNetV3-Small + 3-class softmax",
+  "size": 4111003,
+  "input": 128,
+  "thresholds": [
+    0.95,
+    0.99,
+    0.7
+  ],
+  "accuracy": 0.48148148148148145,
+  "grayscaleAccuracy": 0.3148148148148148,
+  "confusion": [
+    [
+      29,
+      49,
+      4
+    ],
+    [
+      27,
+      7,
+      0
+    ],
+    [
+      2,
+      2,
+      42
+    ]
+  ],
+  "coverage": 0.36419753086419754,
+  "acceptedAccuracy": 0.8813559322033898,
+  "classes": [
+    {
+      "label": "Healthy Leaf",
+      "precision": 0.5,
+      "recall": 0.35365853658536583,
+      "f1": 0.4142857142857143,
+      "support": 82
+    },
+    {
+      "label": "Dry/Wilted Leaf",
+      "precision": 0.1206896551724138,
+      "recall": 0.20588235294117646,
+      "f1": 0.15217391304347827,
+      "support": 34
+    },
+    {
+      "label": "Not a Leaf",
+      "precision": 0.9130434782608695,
+      "recall": 0.9130434782608695,
+      "f1": 0.9130434782608695,
+      "support": 46
+    }
+  ],
+  "counts": {
+    "train": [
+      362,
+      110,
+      320
+    ],
+    "validation": [
+      85,
+      22,
+      46
+    ],
+    "test": [
+      82,
+      34,
+      46
+    ]
+  },
+  "sources": [
+    "Mendeley 89rfgtxbdc v1",
+    "Wikimedia Commons \u00b7 per-file attribution in training/provenance.json",
+    "Zenodo 8256382"
+  ]
+}

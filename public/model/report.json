@@ -1,0 +1,80 @@
+{
+  "version": "1.0-442e171aef",
+  "architecture": "MobileNetV3-Small + 3-class softmax",
+  "size": 4112487,
+  "input": 128,
+  "thresholds": [
+    0.5,
+    0.99,
+    0.9
+  ],
+  "accuracy": 0.7592592592592593,
+  "grayscaleAccuracy": 0.4691358024691358,
+  "confusion": [
+    [
+      80,
+      1,
+      1
+    ],
+    [
+      28,
+      6,
+      0
+    ],
+    [
+      1,
+      8,
+      37
+    ]
+  ],
+  "coverage": 0.7777777777777778,
+  "acceptedAccuracy": 0.8015873015873016,
+  "classes": [
+    {
+      "label": "Healthy Leaf",
+      "precision": 0.7339449541284404,
+      "recall": 0.975609756097561,
+      "f1": 0.837696335078534,
+      "support": 82
+    },
+    {
+      "label": "Dry/Wilted Leaf",
+      "precision": 0.4,
+      "recall": 0.17647058823529413,
+      "f1": 0.24489795918367346,
+      "support": 34
+    },
+    {
+      "label": "Not a Leaf",
+      "precision": 0.9736842105263158,
+      "recall": 0.8043478260869565,
+      "f1": 0.8809523809523809,
+      "support": 46
+    }
+  ],
+  "counts": {
+    "train": [
+      587,
+      335,
+      320
+    ],
+    "validation": [
+      121,
+      57,
+      46
+    ],
+    "test": [
+      82,
+      34,
+      46
+    ]
+  },
+  "sources": [
+    "Mendeley 89rfgtxbdc v1",
+    "Mendeley Centella Asiatica v2 (hrx2kgphy5)",
+    "Mendeley Medicinal Leaf Dataset v1 (k8m93ft9kk)",
+    "Mendeley RoseLeafSet v3 (9g668bfhy5)",
+    "Wikimedia Commons \u00b7 per-file attribution in training/provenance.json",
+    "Zenodo 8256382"
+  ]
+}
