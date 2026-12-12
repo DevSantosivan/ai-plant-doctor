@@ -51,11 +51,12 @@ lines += [
     "| Photo group | Images | Correct raw class | Correct and accepted | Rescan |",
     "| --- | ---: | ---: | ---: | ---: |",
 ]
-groups = ["healthy leaves", "dry leaves", "wilted foliage", "dry brown leaves", "yellow leaves", "green plastic",
+groups = ["healthy leaves", "dry leaves", "wilted foliage", "field healthy (sunflower)", "field wilt (sunflower)",
+          "dry brown leaves", "yellow leaves", "green plastic",
           "brown paper", "artificial foliage", "rocks", "hands", "empty backgrounds"]
 for name in groups:
     rows = [row for row in predictions if row["subtype"] == name and
-            ((name in groups[:3] and row["split"] == "test") or row["split"] == "challenge")]
+            ((name in groups[:5] and row["split"] == "test") or row["split"] == "challenge")]
     known = [row for row in rows if row["actual"] is not None]
     correct = sum(row["actual"] == row["rawPrediction"] for row in known)
     accepted = sum(row["actual"] == row["rawPrediction"] and row["accepted"] for row in known)

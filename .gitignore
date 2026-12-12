@@ -10,3 +10,5 @@ __pycache__/
 !.env.example
 .vscode/
 *.log
+training/data/manifest.backup-v1.json
+training/runs-backup-v1/

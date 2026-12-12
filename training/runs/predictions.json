@@ -1,1641 +1,2831 @@
 [
   {
-    "path": "images/4712fa1361dd433c3c15.jpg",
+    "path": "images/2d3659953fc5546816a7.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
+    "subtype": "dry leaves",
     "split": "test",
-    "actual": "Healthy Leaf",
+    "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9014087319374084,
-      0.04478682950139046,
-      0.05380445346236229
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/1d0ebaaa3117b815bcff.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.937694787979126,
-      0.051869817078113556,
-      0.010435441508889198
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/a7ec892f4b059f9ce19a.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.944007158279419,
-      0.05254357308149338,
-      0.003449313575401902
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/ad324eb5ddf613d99e3f.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.896836519241333,
-      0.09274512529373169,
-      0.010418408550322056
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/719eb2195d1c5a0ea801.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9252981543540955,
-      0.04077870771288872,
-      0.03392313793301582
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/a4fa5e500606261a0108.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9075402021408081,
-      0.0734013020992279,
-      0.01905851811170578
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/27aeea6d3a7fee5dc80b.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8203818798065186,
-      0.03829771652817726,
-      0.14132042229175568
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/22c1903c7b3572ac7633.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9599777460098267,
-      0.030392618849873543,
-      0.00962966401129961
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/78ffc7fef10d3a54811b.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9003874063491821,
-      0.02238319255411625,
-      0.07722935080528259
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/4bc545db566b555e784f.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9584500789642334,
-      0.032697562128305435,
-      0.008852344006299973
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/6965a4fbcc56f06700be.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.585102915763855,
-      0.2726894021034241,
-      0.14220771193504333
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/b83673fe64d9cf7350c8.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.955078125,
-      0.02849210798740387,
-      0.016429774463176727
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/dc2160bc842554942164.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9377256035804749,
-      0.054635267704725266,
-      0.007639163639396429
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/e94b649c1ce39af3dcb9.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9160836338996887,
-      0.07903911918401718,
-      0.004877280909568071
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/ea96f865185035c2f7a6.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7822607159614563,
-      0.17194724082946777,
-      0.045792028307914734
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/b2e044c6c9d696868940.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8274201154708862,
-      0.169006809592247,
-      0.0035730060189962387
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/d3eb0064e0b0f3fa71b7.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8723383545875549,
-      0.1177709698677063,
-      0.00989069789648056
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/7f78dd3105faea95030f.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8586166501045227,
-      0.09570656716823578,
-      0.045676786452531815
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/4f62ee2e32854a534079.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6082820296287537,
-      0.35591110587120056,
-      0.03580693155527115
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/11909dc5decad8354007.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9381520748138428,
-      0.047454532235860825,
-      0.014393320307135582
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/0c75df7e07e56fa68124.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.836986780166626,
-      0.14963191747665405,
-      0.013381312601268291
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/2e95e44a21ef66d08a3c.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6116028428077698,
-      0.2347010374069214,
-      0.15369608998298645
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/fe57f8f17b07773e7ff2.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9183811545372009,
-      0.06789302825927734,
-      0.013725877739489079
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/49b5820f036e4dc48415.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9219071269035339,
-      0.04120095074176788,
-      0.03689198195934296
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/57ca81d5cc5498279277.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.833827555179596,
-      0.04628031700849533,
-      0.11989205330610275
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/f8cf38b0529e0022486e.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7436176538467407,
-      0.2327900379896164,
-      0.023592261597514153
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/386822634787c9b2104d.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9497725963592529,
-      0.043645553290843964,
-      0.006581900175660849
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/e25a6a581916a2359bc0.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8119093775749207,
-      0.16788780689239502,
-      0.02020273171365261
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/c38ff2a436a5a797b784.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7069849371910095,
-      0.18873734772205353,
-      0.10427776724100113
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/747cc5aadf14f242a40b.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Dry/Wilted Leaf",
-    "scores": [
-      0.2183712273836136,
-      0.6167129874229431,
-      0.1649158000946045
+      0.6727834939956665,
+      0.30761003494262695,
+      0.01960640400648117
     ],
     "accepted": false
   },
   {
-    "path": "images/51b11e73ae9c8ed4efb6.jpg",
+    "path": "images/97624a5b6d10b9377061.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
+    "subtype": "dry leaves",
     "split": "test",
-    "actual": "Healthy Leaf",
+    "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.8371056318283081,
-      0.13018350303173065,
-      0.03271084651350975
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/76f60076bc4e9a6b06d0.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9366865754127502,
-      0.054844632744789124,
-      0.00846874713897705
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/d2b6cf2f21b5b4b6d5f2.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.713986337184906,
-      0.23582005500793457,
-      0.05019361525774002
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/791c7e14c779c7c6567d.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.5618749856948853,
-      0.09376592189073563,
-      0.34435907006263733
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/a8bccc841771886b3470.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.532026469707489,
-      0.10494434088468552,
-      0.36302924156188965
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/28bb016aedc56bf273bc.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8995352387428284,
-      0.0744962990283966,
-      0.025968408212065697
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/7b70d7d451050b7cb345.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9199658036231995,
-      0.05119922384619713,
-      0.028834866359829903
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/69746ac5c636bb07f32a.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.38169676065444946,
-      0.23836883902549744,
-      0.3799344003200531
+      0.6515800952911377,
+      0.3208421766757965,
+      0.027577657252550125
     ],
     "accepted": false
   },
   {
-    "path": "images/8dee493257c597d95f67.jpg",
+    "path": "images/8f8b46a23185a5903a96.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
+    "subtype": "dry leaves",
     "split": "test",
-    "actual": "Healthy Leaf",
+    "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.7614801526069641,
-      0.18348193168640137,
-      0.05503792315721512
+      0.7486570477485657,
+      0.22065161168575287,
+      0.030691349878907204
     ],
     "accepted": true
   },
   {
-    "path": "images/5313c57a681ae92f3ea9.jpg",
+    "path": "images/116a2c9cce734f20d1fd.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
+    "subtype": "dry leaves",
     "split": "test",
-    "actual": "Healthy Leaf",
+    "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.931819498538971,
-      0.048682745546102524,
-      0.01949784718453884
+      0.9209766387939453,
+      0.0646468997001648,
+      0.014376405626535416
     ],
     "accepted": true
   },
   {
-    "path": "images/408151569415de79f79e.jpg",
+    "path": "images/bbf8bfa6fef314ff33af.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
+    "subtype": "dry leaves",
     "split": "test",
-    "actual": "Healthy Leaf",
+    "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.5333776473999023,
-      0.15145520865917206,
-      0.3151671588420868
+      0.9327549934387207,
+      0.057015858590602875,
+      0.0102290790528059
     ],
     "accepted": true
   },
   {
-    "path": "images/4ff2627c9582fb4a1e65.jpg",
+    "path": "images/ae8db46edbd11553f807.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
+    "subtype": "dry leaves",
     "split": "test",
-    "actual": "Healthy Leaf",
+    "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.5148560404777527,
-      0.30067676305770874,
-      0.18446725606918335
+      0.8294237852096558,
+      0.132309690117836,
+      0.03826649487018585
     ],
     "accepted": true
   },
   {
-    "path": "images/dea03a2e4c8f4f2a4079.jpg",
+    "path": "images/b7ecdc63e78ebe1ac8a9.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
+    "subtype": "dry leaves",
     "split": "test",
-    "actual": "Healthy Leaf",
+    "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9494771957397461,
-      0.049149684607982635,
-      0.0013731647050008178
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/03acb6a3e519417ca863.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.3766652047634125,
-      0.11650057137012482,
-      0.5068342089653015
+      0.5189224481582642,
+      0.3880016505718231,
+      0.09307586401700974
     ],
     "accepted": false
   },
   {
-    "path": "images/0a8bc2a705a068768c86.jpg",
+    "path": "images/a86a53cf50c378d5da40.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7376750111579895,
-      0.17164713144302368,
-      0.09067787230014801
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/1bca276be78917783c5e.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.5365908145904541,
-      0.4479745328426361,
-      0.015434696339070797
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/31196d40f5d83f740719.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7001397013664246,
-      0.0686095729470253,
-      0.2312508076429367
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/b66d0dc7be33bc2b2459.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9343808889389038,
-      0.04018085077404976,
-      0.025438355281949043
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/f4eb20da457e85003b67.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.90742027759552,
-      0.07600804418325424,
-      0.016571685671806335
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/15d88ceae71a27430302.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9031280279159546,
-      0.08747510612010956,
-      0.009396913461387157
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/0e4b5e87b5a81010753a.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9388828277587891,
-      0.043475985527038574,
-      0.017641162499785423
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/405c5b6c6874a16198f9.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.781613826751709,
-      0.0887116864323616,
-      0.1296745091676712
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/e0dd87552250259c00a9.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8735112547874451,
-      0.05600571632385254,
-      0.0704830065369606
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/a648208ccbcb19fcd656.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7121606469154358,
-      0.08961865305900574,
-      0.1982206404209137
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/eaa4cf60e5ef060e1ded.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9181076288223267,
-      0.0631147250533104,
-      0.018777692690491676
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/1fdd3df0a1245b08c15d.jpg",
-    "source": "Mendeley 89rfgtxbdc v1",
-    "subtype": "healthy leaves",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7597281336784363,
-      0.22773656249046326,
-      0.012535364367067814
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/c2759bc0f83375f79118.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9351145625114441,
-      0.05164586752653122,
-      0.01323955412954092
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/8b77402cc2c0a8d630ef.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.892880916595459,
-      0.09114386886358261,
-      0.015975169837474823
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/d39595064572fed61260.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9351106286048889,
-      0.056632548570632935,
-      0.008256882429122925
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/ea82b1cd069f257af212.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6934767365455627,
-      0.24648839235305786,
-      0.060034871101379395
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/b22bcdd6ec0d2cd51410.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.5400784015655518,
-      0.4146084189414978,
-      0.045313142240047455
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/c7266f86f241e43fe6f7.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6911101937294006,
-      0.055064573884010315,
-      0.2538251578807831
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/d6b03ffc7d88ee36f658.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.4586088955402374,
-      0.16470541059970856,
-      0.37668564915657043
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/70be64babe249fcae391.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9184757471084595,
-      0.031663890928030014,
-      0.049860406666994095
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/ded9cf730b8e68f798b2.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7539361119270325,
-      0.10674069076776505,
-      0.13932330906391144
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/22343ebb39b722e80c1b.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6767838597297668,
-      0.22539368271827698,
-      0.09782246500253677
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/86436563f749dc8588f8.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.5591634511947632,
-      0.24021534621715546,
-      0.20062115788459778
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/cb01d0cae7588d152628.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7356824278831482,
-      0.16459320485591888,
-      0.09972430020570755
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/b4286baa222c4460615d.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7031166553497314,
-      0.24105730652809143,
-      0.055826034396886826
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/6974a06a6fc2a3947408.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.7402393221855164,
-      0.2242877036333084,
-      0.03547294810414314
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/d8c40855b8aa79462089.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "least-wilted foliage",
-    "split": "test",
-    "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.954406201839447,
-      0.037254516035318375,
-      0.008339328691363335
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/710f2a7fd04930093b76.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.2202940732240677,
-      0.7398256063461304,
-      0.03988030552864075
+      0.16097986698150635,
+      0.5723056197166443,
+      0.266714483499527
     ],
     "accepted": false
   },
   {
-    "path": "images/7ad91cba6a8a3d7bc127.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/d187a353c590e08d253a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8059520721435547,
+      0.11008826643228531,
+      0.08395961672067642
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/c269e974cf70e54ce24a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9120506644248962,
+      0.07701937109231949,
+      0.010930046439170837
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/db2c1f177ce99cd27979.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6978258490562439,
+      0.26658856868743896,
+      0.035585541278123856
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/9fe0a7462e47024a2231.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6004537343978882,
+      0.29752016067504883,
+      0.10202604532241821
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/5f8a7ec76ad212ae50d9.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8160982131958008,
+      0.14265862107276917,
+      0.041243184357881546
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/52d2618e0c89f636f521.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7517289519309998,
+      0.19920076429843903,
+      0.04907035455107689
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/8095ca1183f6f3bcedf6.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6323498487472534,
+      0.2959234118461609,
+      0.0717267170548439
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/d7cd3b319c1bdde413a9.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.21950623393058777,
-      0.6917710304260254,
-      0.08872275799512863
+      0.024663366377353668,
+      0.5987193584442139,
+      0.37661728262901306
     ],
     "accepted": false
   },
   {
-    "path": "images/e56b36c1da066752fe33.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.5844021439552307,
-      0.3036535680294037,
-      0.111944280564785
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/3f16b367a3ff81baa739.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8797210454940796,
-      0.0674196109175682,
-      0.05285937339067459
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/a634ebd458150e80aca3.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6311575770378113,
-      0.33900681138038635,
-      0.029835646972060204
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/2e21d48fe3abd67e4fee.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.5803986191749573,
-      0.35269033908843994,
-      0.0669109970331192
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/2d60d7700d1375abf8b8.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.5923231840133667,
-      0.3633610010147095,
-      0.044315751641988754
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/814ba4c70079186e80e4.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.603005051612854,
-      0.164435476064682,
-      0.2325594127178192
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/34d6f848ab6eee1c4b65.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6704438328742981,
-      0.2954324185848236,
-      0.034123748540878296
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/129c70109c3e5cbb83b8.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.8852976560592651,
-      0.08700590580701828,
-      0.02769649587571621
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/8276d6ebcdfc914c5d3c.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.765943169593811,
-      0.20463944971561432,
-      0.029417360201478004
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/d4574746278945e3afca.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9581012725830078,
-      0.020374871790409088,
-      0.02152382582426071
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/d6ea6d87625716f2099e.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.941575825214386,
-      0.04159361124038696,
-      0.01683063618838787
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/9dbf15d77b007bdf7a5d.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6868963241577148,
-      0.18044286966323853,
-      0.13266082108020782
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/5da8b7df5c9a3ac2d414.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.698287308216095,
-      0.2686580419540405,
-      0.03305458649992943
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/9ddf4cfe9a9dd73d041d.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.9119845628738403,
-      0.07266396284103394,
-      0.015351471491158009
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/42684ad6b245115d07ba.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6415250301361084,
-      0.2956996262073517,
-      0.06277532130479813
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/c182f9f81d87fc65a201.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/df3e4e31314ff3e36f0e.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.33044201135635376,
-      0.47311708331108093,
-      0.19644084572792053
+      0.24056649208068848,
+      0.6028450131416321,
+      0.15658843517303467
     ],
     "accepted": false
   },
   {
-    "path": "images/75eecc53c6bba06af793.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/145620eae68958afe3f1.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.6058565974235535,
-      0.3076368570327759,
-      0.08650654554367065
+      0.692627489566803,
+      0.28698673844337463,
+      0.020385755226016045
     ],
     "accepted": true
   },
   {
-    "path": "images/7798e698f5c5ce1e102d.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/343b47c543dfdaad06e1.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.5281808972358704,
-      0.30957382917404175,
-      0.16224530339241028
+      0.8130193948745728,
+      0.17604608833789825,
+      0.010934575460851192
     ],
     "accepted": true
   },
   {
-    "path": "images/5f1743e1f023d2a55268.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/3aa44c932ae78baa3c36.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.13214649260044098,
-      0.729367733001709,
-      0.13848572969436646
+      0.26362019777297974,
+      0.7079655528068542,
+      0.028414279222488403
     ],
     "accepted": false
   },
   {
-    "path": "images/32994571b107c2064042.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/d4459a3cbec317b5dd62.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.16333869099617004,
-      0.6529610753059387,
-      0.18370026350021362
+      0.06141311675310135,
+      0.8706793189048767,
+      0.06790756434202194
     ],
     "accepted": false
   },
   {
-    "path": "images/108a81f5138fef97f7e8.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/ec547157171bfcaed600.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.5407937169075012,
-      0.3570758104324341,
-      0.10213048756122589
+      0.7208608984947205,
+      0.15546955168247223,
+      0.12366951256990433
     ],
     "accepted": true
   },
   {
-    "path": "images/2a6bb09ae0fa8dc0805d.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/0fdf76570c6e1b684265.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.4485741853713989,
-      0.42265114188194275,
-      0.1287747323513031
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/149ce3d3eb37e64a98a1.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.4943549931049347,
-      0.47026246786117554,
-      0.03538254648447037
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/0c959b5f2295fde84bbc.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.4695087671279907,
-      0.406836599111557,
-      0.12365467846393585
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/d3bdce030f51b0550d8b.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.47346389293670654,
-      0.45842012763023376,
-      0.06811593472957611
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/635d1a9e05fd98edd7c1.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
-    "split": "test",
-    "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.5838995575904846,
-      0.3579234182834625,
-      0.05817701295018196
+      0.9374180436134338,
+      0.05649163946509361,
+      0.0060903034172952175
     ],
     "accepted": true
   },
   {
-    "path": "images/303b3eab26a46d78942e.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/7441a0c09b81e47ee16c.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8582883477210999,
+      0.12446188181638718,
+      0.01724977232515812
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/0e8b4da85bb25ae208f1.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7494759559631348,
+      0.2266433835029602,
+      0.0238806139677763
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/41519649f283abac5668.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.45624130964279175,
-      0.4781768023967743,
-      0.06558183580636978
+      0.15162880718708038,
+      0.7936909198760986,
+      0.05468025058507919
     ],
     "accepted": false
   },
   {
-    "path": "images/2b6fc59b7925047677d9.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/b65466b0eedf5ea22db3.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.7000705599784851,
-      0.25177091360092163,
-      0.04815853387117386
+      0.9259381294250488,
+      0.06808735430240631,
+      0.005974492058157921
     ],
     "accepted": true
   },
   {
-    "path": "images/a29bf8365fcb6226b87c.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/9fe64eeae0b4942d855a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.2667320966720581,
+      0.6659997701644897,
+      0.06726820021867752
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/40fee4dae6ef5dfcbdfb.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.8325181007385254,
-      0.1189594492316246,
-      0.0485224574804306
+      0.7116495370864868,
+      0.2256900668144226,
+      0.06266037374734879
     ],
     "accepted": true
   },
   {
-    "path": "images/4ab810521489b68c2fa2.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/840c7700435933303c17.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.835415780544281,
-      0.13932040333747864,
-      0.02526383474469185
+      0.922002375125885,
+      0.06523606181144714,
+      0.012761563993990421
     ],
     "accepted": true
   },
   {
-    "path": "images/22c182f136e986a064fa.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/42963e6613d5bcf0fa5b.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9342153072357178,
-      0.059253159910440445,
-      0.006531555205583572
+      0.9168626070022583,
+      0.07429708540439606,
+      0.008840282447636127
     ],
     "accepted": true
   },
   {
-    "path": "images/b1328ec8b0c7430d4afe.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/cc129200b62bad544bc0.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.7114800810813904,
-      0.25491008162498474,
-      0.03360985592007637
+      0.7655789256095886,
+      0.22871123254299164,
+      0.005709891673177481
     ],
     "accepted": true
   },
   {
-    "path": "images/34545301c967d366f8a5.jpg",
+    "path": "images/c95119c66a1a79ec15e3.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.35604435205459595,
+      0.5013110637664795,
+      0.14264462888240814
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/5d49bdab9662868ff6d1.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8394417762756348,
+      0.14105220139026642,
+      0.01950596272945404
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/191da233eddf12bc9289.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8560662865638733,
+      0.0731753408908844,
+      0.0707583874464035
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/aa44ad23d4133705641c.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7099059820175171,
+      0.25079116225242615,
+      0.039302922785282135
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/91785feba961d3b9ae9d.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.48925796151161194,
+      0.49233976006507874,
+      0.018402259796857834
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/8cd7a7b81568c0ac9793.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9211666584014893,
+      0.055650413036346436,
+      0.023182833567261696
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/3b437d366127b7a61e21.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.45632362365722656,
+      0.45550423860549927,
+      0.08817218989133835
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/c3f14f9a6be30ef47618.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.889699399471283,
+      0.0948597714304924,
+      0.015440785326063633
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/094c587e652a77435dc9.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8417309522628784,
+      0.15020360052585602,
+      0.0080655412748456
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/817a6d946b4f9fef27b3.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.912445604801178,
+      0.08206956833600998,
+      0.0054848273284733295
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/5bc88a23513f634bca91.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6854279637336731,
+      0.23109586536884308,
+      0.08347620069980621
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/fbd972c1a1d8c6893e72.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.141647607088089,
+      0.8397321105003357,
+      0.01862025074660778
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/0c359c98c2c96e2b0e87.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.41831275820732117,
+      0.5426263809204102,
+      0.039060842245817184
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/888c48092a1959620689.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7643498182296753,
+      0.19616825878620148,
+      0.03948192670941353
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/4c27a326c2992dd81249.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6635212302207947,
+      0.29727405309677124,
+      0.0392046719789505
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/370c25d1a0ee3b630f8c.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8037354946136475,
+      0.13768523931503296,
+      0.058579374104738235
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/99ceb43785de7cb2d0c4.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8743400573730469,
+      0.11225719749927521,
+      0.013402769342064857
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/6a97471d7f47fd7fcb96.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.32056620717048645,
+      0.41600531339645386,
+      0.2634285092353821
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/13f8a05f85ec17cbf5c7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7798908352851868,
+      0.20112131536006927,
+      0.018987849354743958
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/d56f5198a2516912c3bc.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.913415789604187,
+      0.06834229081869125,
+      0.018241940066218376
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/820fceb68893d96d1eb9.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7957414984703064,
+      0.19434089958667755,
+      0.009917542338371277
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/cb9c3eca9195458c4f84.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8288942575454712,
+      0.1508786380290985,
+      0.02022707834839821
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/d133e5810e05eb1bc73d.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7709144949913025,
+      0.2058797925710678,
+      0.023205721750855446
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/0122bf6bf9fc1f407d99.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8488549590110779,
+      0.12258251011371613,
+      0.02856244146823883
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/a62a4c408c99e366398f.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5928563475608826,
+      0.3240884244441986,
+      0.08305518329143524
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/f1bd59954acb20eee389.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.795050323009491,
+      0.18332305550575256,
+      0.0216265507042408
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/bf4e8ab63236356dbf82.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8814852833747864,
+      0.11240668594837189,
+      0.006108059547841549
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/72a0a18801654d5755b8.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8383724689483643,
+      0.14734376966953278,
+      0.014283816330134869
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/d435ff03c9f9571a6ad1.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8287919759750366,
+      0.16471150517463684,
+      0.00649657379835844
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/2277135e408d80a84cb1.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.800994873046875,
+      0.17569267749786377,
+      0.023312445729970932
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/a3ce5a57f7a4687df0ef.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8543108701705933,
+      0.11835075169801712,
+      0.02733839489519596
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/ddd6d045f4e8e6a4f54e.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9217904210090637,
+      0.05497027933597565,
+      0.023239361122250557
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/ac56800c4f0343fb4668.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9453644156455994,
+      0.03996928408741951,
+      0.01466633751988411
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/d89ab6996755b4db00a9.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9675368070602417,
+      0.027327746152877808,
+      0.0051354533061385155
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/1d325d63a230b1eb8de3.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9263796806335449,
+      0.055351220071315765,
+      0.018269043415784836
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/cedf38beac0e9430dcf7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9473709464073181,
+      0.04533380642533302,
+      0.007295224349945784
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/07370c7425701d95ac11.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9362359046936035,
+      0.04921041429042816,
+      0.01455371081829071
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/cc024eb71f5e9118a52a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9771037697792053,
+      0.021003369241952896,
+      0.0018928367644548416
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/744eb74c7b6784eac4e6.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9627874493598938,
+      0.030150853097438812,
+      0.007061791140586138
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/830e0b1ad0d829a7c6d3.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8773508667945862,
+      0.09023658186197281,
+      0.03241261839866638
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/4323fe110b4261eca97a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9241966009140015,
+      0.05537095665931702,
+      0.020432474091649055
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/bd4b38b343b1df1b00da.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9735881686210632,
+      0.010788061656057835,
+      0.015623782761394978
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/18ff84d8114218fbf9a7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8220928311347961,
+      0.07611138373613358,
+      0.10179576277732849
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/9f9611e38ea38407b0bf.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9085392355918884,
+      0.05503455176949501,
+      0.03642628341913223
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/bac881df20bf35aac339.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9481350779533386,
+      0.03650745749473572,
+      0.015357494354248047
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/576547c59b2f8db95313.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9614594578742981,
+      0.029784083366394043,
+      0.008756428956985474
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/2e5552504e124e92d0c7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9440312385559082,
+      0.03907046467065811,
+      0.016898231580853462
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/8e853d5e9bc59c55593c.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9252111315727234,
+      0.06209880858659744,
+      0.01269006822258234
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/cccad648bd5e4138c2c8.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9743460416793823,
+      0.020394938066601753,
+      0.005258969962596893
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/dbb97533ee2079866e2f.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9063126444816589,
+      0.07123858481645584,
+      0.022448763251304626
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/2bbb525ff454093249fa.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9149692058563232,
+      0.06017160043120384,
+      0.024859262630343437
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/b6af53e4c93a16074e6f.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9161719679832458,
+      0.05777055397629738,
+      0.026057489216327667
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/31e16b1ed56b415e4878.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9027072787284851,
+      0.07416994124650955,
+      0.023122677579522133
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/ca402d1c5e3af4ca9dc4.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7904017567634583,
+      0.17851145565509796,
+      0.03108678013086319
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/a314062040a8addb7306.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9823839664459229,
+      0.013954921625554562,
+      0.0036610658280551434
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/c49afbab9574fd7aa216.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8243029713630676,
+      0.13595901429653168,
+      0.03973802551627159
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/37420ebd60a895379d72.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9453381299972534,
+      0.04503122344613075,
+      0.00963067077100277
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/7f0e5f673f7b010031d2.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9683725833892822,
+      0.025542380288243294,
+      0.006085015833377838
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/802cde4ebc34edfc4d79.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.850163996219635,
+      0.12266528606414795,
+      0.027170788496732712
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/f9635ea17b5d165bdcc4.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9240047931671143,
+      0.047001272439956665,
+      0.02899392880499363
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/58afca17517af89062de.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9815643429756165,
+      0.01709560863673687,
+      0.001339985290542245
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/c89d0b82e6118a646e7e.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9456171989440918,
+      0.04791051894426346,
+      0.006472265347838402
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/884a44ec81cd792a89a7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9523035883903503,
+      0.036310527473688126,
+      0.01138589158654213
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/3ecd4cd3038a96d1adb7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8776041269302368,
+      0.10736680775880814,
+      0.015029111877083778
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/a0cbc0fc6be2cb63b662.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9687833786010742,
+      0.02461344562470913,
+      0.0066031767055392265
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/208628e6f4b58a65ccb2.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.985461413860321,
+      0.012881822884082794,
+      0.0016567195998504758
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/2f67a3b53f2d3c4ada40.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.984268307685852,
+      0.014140896499156952,
+      0.0015908174682408571
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/a908e3e83e6cc82c3cd3.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.599937379360199,
+      0.366644024848938,
+      0.03341861814260483
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/1efa9ebfad4f5b41b3ef.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8968802690505981,
+      0.08564752340316772,
+      0.017472196370363235
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/817206ec358e53cc168a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7271275520324707,
+      0.2241552174091339,
+      0.0487171895802021
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/f9865f300b0be9a997f7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9730200171470642,
+      0.02384076453745365,
+      0.003139273962005973
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/43a98ba9baa290f3abc4.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.921541690826416,
+      0.06368359178304672,
+      0.01477464847266674
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/6381bdfd573401dabf65.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9776366353034973,
+      0.018126588314771652,
+      0.004236831329762936
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/ba01c25803a5151774f2.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9361109137535095,
+      0.054682083427906036,
+      0.009207017719745636
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/095064660a90dc2b6abd.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9803003072738647,
+      0.015199036337435246,
+      0.004500678740441799
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/8cf19f0c30a1abc2e304.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9733564853668213,
+      0.019829250872135162,
+      0.0068143089301884174
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/f062eb206e2519bf303d.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7596859931945801,
+      0.206110879778862,
+      0.03420311212539673
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/228642f23d4a81c69426.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9743591547012329,
+      0.021606871858239174,
+      0.00403401767835021
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/25afd31d6d83a92fc430.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8521713018417358,
+      0.10632786154747009,
+      0.04150083661079407
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/5c5d9afe1c86c22921ef.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9470405578613281,
+      0.04432833194732666,
+      0.00863116979598999
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/46955c1f49fc4a63071a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "healthy leaves",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9663251638412476,
+      0.026881128549575806,
+      0.006793747656047344
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/7635d1ed600f14e28966.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9743825197219849,
-      0.016764536499977112,
-      0.008853038772940636
+      0.46484681963920593,
+      0.39747390151023865,
+      0.13767927885055542
     ],
-    "accepted": true
+    "accepted": false
   },
   {
-    "path": "images/a8b72574055a660bfe76.jpg",
+    "path": "images/935682a373527624a6eb.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.974018394947052,
-      0.019826462492346764,
-      0.006155077833682299
+      0.7011289000511169,
+      0.14599427580833435,
+      0.15287676453590393
     ],
     "accepted": true
   },
   {
-    "path": "images/0e8e169a6bc7cc772e44.jpg",
+    "path": "images/7b3433f5617876575cb0.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9863043427467346,
-      0.0059408457018435,
-      0.007754932623356581
+      0.556758463382721,
+      0.21644887328147888,
+      0.22679270803928375
     ],
-    "accepted": true
+    "accepted": false
   },
   {
-    "path": "images/55b27cf46db08406d4db.jpg",
+    "path": "images/702ead0515ab320955cc.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9712488055229187,
-      0.018399905413389206,
-      0.0103512117639184
+      0.731508195400238,
+      0.12752549350261688,
+      0.14096634089946747
     ],
     "accepted": true
   },
   {
-    "path": "images/a39f49ea02f4e19e06ec.jpg",
+    "path": "images/bbd1472ad50d21c58d32.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9928458333015442,
-      0.004922796040773392,
-      0.002231355058029294
+      0.7392075657844543,
+      0.1087435930967331,
+      0.15204884111881256
     ],
     "accepted": true
   },
   {
-    "path": "images/c2bd9589e8d4ffd59896.jpg",
+    "path": "images/05abe7ab2dd8d1760f7c.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9259452223777771,
-      0.06828516721725464,
-      0.0057695782743394375
+      0.6277024149894714,
+      0.11105630546808243,
+      0.26124128699302673
     ],
-    "accepted": true
+    "accepted": false
   },
   {
-    "path": "images/6a3b7c83d01b887f2e4a.jpg",
+    "path": "images/d6780a8c6d6902768992.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9188541173934937,
-      0.07467318326234818,
-      0.006472728215157986
+      0.7829337120056152,
+      0.12856893241405487,
+      0.08849728852510452
     ],
     "accepted": true
   },
   {
-    "path": "images/8eacda9440f8f4b21492.jpg",
+    "path": "images/7f1dbde8faa67dd3e8eb.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9627107381820679,
-      0.032938599586486816,
-      0.004350727424025536
+      0.788252592086792,
+      0.11095347255468369,
+      0.10079389810562134
     ],
     "accepted": true
   },
   {
-    "path": "images/2494a44fb452bfaac97c.jpg",
+    "path": "images/87263f458d6b23d46cec.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.8662279844284058,
-      0.10284077376127243,
-      0.030931206420063972
+      0.7029765844345093,
+      0.1981237828731537,
+      0.09889969229698181
     ],
     "accepted": true
   },
   {
-    "path": "images/281db1aec4a86e6a0c4c.jpg",
+    "path": "images/b672456d7cdb80ac86fb.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.8939436674118042,
-      0.09444569051265717,
-      0.011610732413828373
+      0.7877060770988464,
+      0.17144320905208588,
+      0.04085066542029381
     ],
     "accepted": true
   },
   {
-    "path": "images/34880abb058a63cd6d8f.jpg",
+    "path": "images/969560f06b9f678b2a68.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.7812076210975647,
-      0.1951199471950531,
-      0.02367245964705944
+      0.7418334484100342,
+      0.19497965276241302,
+      0.0631868913769722
     ],
     "accepted": true
   },
   {
-    "path": "images/9bdc99aa130911886388.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Botellaszoologico.jpg",
+    "path": "images/7b0aeb47215d792b89b0.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7351118326187134,
+      0.13111606240272522,
+      0.13377216458320618
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/b974cd034fac7baaac7d.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8161850571632385,
+      0.15527048707008362,
+      0.028544478118419647
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/2026cf1fbf70480b6d50.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.9061050415039062,
+      0.0795263797044754,
+      0.014368651434779167
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/5da2c6a88bc7859c882b.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7143561840057373,
+      0.25536367297172546,
+      0.030280200764536858
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/92ccefd819059fa6f717.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7243644595146179,
+      0.23569819331169128,
+      0.03993728384375572
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/a776b9b1998fc78c5156.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6944324970245361,
+      0.26852577924728394,
+      0.037041690200567245
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/a447a2f0294defd869ab.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6385224461555481,
+      0.3312685489654541,
+      0.03020903654396534
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/245d5f7fe6b89e27ed49.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5278552174568176,
+      0.4257711172103882,
+      0.0463736429810524
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/1a5b7fe4bad4da765847.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6273520588874817,
+      0.31748417019844055,
+      0.05516376718878746
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/a1a25889a6965edb1ab3.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6928316950798035,
+      0.28102508187294006,
+      0.026143239811062813
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/9e2a24c7a1cc588dcf3f.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.4820559322834015,
+      0.4812625050544739,
+      0.03668162226676941
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/d16c9c830a96ea034dd7.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5435172319412231,
+      0.4083005487918854,
+      0.04818221181631088
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/2d649a0701242616c6d7.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7171385884284973,
+      0.214584082365036,
+      0.06827735155820847
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/15ef3240094db19e382f.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6722716093063354,
+      0.29031434655189514,
+      0.037414029240608215
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/5818066b6bdbc4e76260.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.631633460521698,
+      0.3327721953392029,
+      0.03559437021613121
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/37fc11504a02572dac12.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5958313345909119,
+      0.154171884059906,
+      0.24999676644802094
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/c2504210bae8c8786ca7.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.619492769241333,
+      0.3221605122089386,
+      0.05834667384624481
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/46bf0f12cd5afd1ec74d.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7296484112739563,
+      0.2214723378419876,
+      0.04887928068637848
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/5eb4510d764495a30023.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8098262548446655,
+      0.15894129872322083,
+      0.03123239427804947
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/14f8f2e39352a5d153f2.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8356489539146423,
+      0.09440343081951141,
+      0.06994754821062088
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/07ccf150a4437d9418ce.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8045669198036194,
+      0.17166411876678467,
+      0.023768950253725052
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/0cd66792f73914717954.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.8338321447372437,
+      0.12369118630886078,
+      0.04247676208615303
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/6c14d61c43b7aa3346d6.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7813184261322021,
+      0.15508200228214264,
+      0.06359967589378357
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/8e83522b392f1c58d220.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7081261873245239,
+      0.08435235917568207,
+      0.20752152800559998
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/6d0776b15dc7760ef502.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6529573202133179,
+      0.3052343726158142,
+      0.041808322072029114
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/2451be1d18a3c0c3da8e.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.708225429058075,
+      0.2657093107700348,
+      0.026065288111567497
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/8992f8e5114ee07541ef.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7184906005859375,
+      0.2449537217617035,
+      0.03655566647648811
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/63fa84fdcb97a6a61f9f.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6294346451759338,
+      0.3309729993343353,
+      0.039592307060956955
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/bf2ae4594fe2de7696b1.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5460360050201416,
+      0.4115234911441803,
+      0.042440466582775116
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/e5f5e56f8ac6d17ac88e.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5043342709541321,
+      0.4254497289657593,
+      0.07021592557430267
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/1afcf9338a0b0527e0b2.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.45426201820373535,
+      0.45245420932769775,
+      0.0932837650179863
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/857f8ad236d6d9baf961.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.4456932842731476,
+      0.3796722888946533,
+      0.1746344268321991
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/83b40f8118b34c770010.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.25470128655433655,
+      0.6540788412094116,
+      0.09121987223625183
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/a06e6f665b573a13106a.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6298193335533142,
+      0.28081029653549194,
+      0.08937037736177444
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/7b23dba9af156a602e52.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6505958437919617,
+      0.1510612517595291,
+      0.19834288954734802
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/526828500494ebdc70fc.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5239934921264648,
+      0.43308526277542114,
+      0.042921166867017746
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/767c08696171f58408fb.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7568469047546387,
+      0.1688557267189026,
+      0.07429731637239456
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/fc27cfbdd618fc37e8d7.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6865018010139465,
+      0.12742026150226593,
+      0.18607795238494873
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/68eed9d8ecf52b218b05.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7253895998001099,
+      0.1782659888267517,
+      0.09634434431791306
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/f3c0fc947abe242c7117.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7088969945907593,
+      0.2192307412624359,
+      0.0718722939491272
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/b1c4426c763ed8a5ab9d.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7503537535667419,
+      0.13220229744911194,
+      0.11744395643472672
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/83681430d3533292dc4d.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6461036205291748,
+      0.2703179121017456,
+      0.08357845991849899
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/5f58f7067d2842d30ce9.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6786959767341614,
+      0.23991994559764862,
+      0.08138415217399597
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/297245adba84a6c58835.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6229647994041443,
+      0.3209182024002075,
+      0.05611700937151909
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/3c82e8bb9acc3a90ef94.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7138833999633789,
+      0.22459883987903595,
+      0.06151777133345604
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/6b7e994df5b9ad232141.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6616206169128418,
+      0.28017786145210266,
+      0.058201488107442856
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/accdd64b39fc5a17f500.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6211837530136108,
+      0.29468831419944763,
+      0.08412794768810272
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/f5c4ad024f6baaf13c15.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6221407651901245,
+      0.3272058963775635,
+      0.05065334215760231
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/1643ba16c3b969f6e826.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.4902607798576355,
+      0.4329863488674164,
+      0.07675289362668991
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/691d3ad5706caad268a1.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6958775520324707,
+      0.24236880242824554,
+      0.061753686517477036
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/a2ee1ee4bbe76591abb6.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.65241938829422,
+      0.2676263153553009,
+      0.07995427399873734
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/be837f13c99b3e3bd1e1.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5987474322319031,
+      0.3417952358722687,
+      0.05945736542344093
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/7ae3f1405fd0ab4f15cd.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6899374723434448,
+      0.2353954166173935,
+      0.07466714084148407
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/87a7b74ada47526405fa.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7001173496246338,
+      0.24064263701438904,
+      0.05924001708626747
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/362525795e3ab8795450.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7324389815330505,
+      0.18746869266033173,
+      0.08009231090545654
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/0dfe0919a573b6eaf496.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7521249651908875,
+      0.19361379742622375,
+      0.054261215031147
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/656649a5188af1f51aac.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6054551601409912,
+      0.3005138337612152,
+      0.09403099119663239
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/4abf43e97e0180706fe6.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7658209800720215,
+      0.17445074021816254,
+      0.059728287160396576
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/e633e8929ce6613783bf.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7487174868583679,
+      0.14108207821846008,
+      0.11020048707723618
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/6196d1232c4d1da07d9a.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7382290363311768,
+      0.11360132694244385,
+      0.1481696367263794
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/75e0f46a37b83288b348.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7140196561813354,
+      0.20979729294776917,
+      0.07618308067321777
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/2a319259e48dc7f1a6a4.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6290252804756165,
+      0.3071024715900421,
+      0.06387225538492203
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/3b75713e2fb730b63194.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6370508074760437,
+      0.29136866331100464,
+      0.07158052176237106
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/981e8c5f7d3c325b7846.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5313135385513306,
+      0.3964509963989258,
+      0.07223541289567947
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/c664b0871ebc4aa0a5ea.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7575514912605286,
+      0.15478119254112244,
+      0.0876673012971878
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/f90dc1627f40f285fdb4.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7327355742454529,
+      0.19307006895542145,
+      0.07419439405202866
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/2bea5d75905a09720c5c.jpg",
+    "source": "Zenodo 8256382",
+    "subtype": "least-wilted foliage",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7094741463661194,
+      0.19134289026260376,
+      0.09918300062417984
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/da7c1fe33d298950b33b.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.42678871750831604,
+      0.5435093641281128,
+      0.02970190905034542
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/83e47464f13df354d4c9.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.30023953318595886,
+      0.6644097566604614,
+      0.035350654274225235
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/ec089abd05d1b39ff16a.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.23620782792568207,
+      0.6976280212402344,
+      0.06616412848234177
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/e77622e014197958ba1a.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.1209690049290657,
+      0.850691556930542,
+      0.02833946794271469
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/6af859ea4cad75439ba2.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.19968914985656738,
+      0.7620286345481873,
+      0.038282230496406555
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/0af748efd6bcfebdb377.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5098459720611572,
+      0.4743928015232086,
+      0.01576126366853714
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/53df2d5986b35cd3c962.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.03267059847712517,
+      0.8189516067504883,
+      0.14837786555290222
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/f65be8b93f1d6e93e5bf.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.47541752457618713,
+      0.44792506098747253,
+      0.07665745913982391
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/0dd9ae4236ca57076d34.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.18924503028392792,
+      0.800018310546875,
+      0.010736626572906971
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/d97e16105d98791d0919.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field healthy (sunflower)",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7687053680419922,
+      0.21548980474472046,
+      0.015804868191480637
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/11bf148cef10ce62d3ba.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bottle_shops_at_Assi_Ghat,_Varanasi,_India_-_October_2014.jpg",
     "subtype": "Plastic bottles",
     "split": "test",
     "actual": "Not a Leaf",
-    "rawPrediction": "Dry/Wilted Leaf",
+    "rawPrediction": "Not a Leaf",
     "scores": [
-      0.08240360021591187,
-      0.744368851184845,
-      0.17322760820388794
+      0.00299078063108027,
+      0.16389057040214539,
+      0.8331186175346375
     ],
-    "accepted": false
+    "accepted": true
   },
   {
     "path": "images/a74644243c53ec9ca055.jpg",
@@ -1645,11 +2835,25 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0221049003303051,
-      0.10757320374250412,
-      0.8703218698501587
+      0.04220300912857056,
+      0.28458496928215027,
+      0.6732119917869568
     ],
     "accepted": false
+  },
+  {
+    "path": "images/7f5971d928ff75d4fba1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_%E2%80%94_Erste_Julireise_Mateus2019_%E2%80%94_Batch_(229).jpg",
+    "subtype": "Plastic bottles",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.025801924988627434,
+      0.06562229245901108,
+      0.9085758328437805
+    ],
+    "accepted": true
   },
   {
     "path": "images/ddc0a53577ef8e03a99d.jpg",
@@ -1659,137 +2863,123 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.00027771684108301997,
-      0.1198011115193367,
-      0.8799210786819458
+      0.00012371063348837197,
+      0.11128274351358414,
+      0.8885934948921204
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/b08527abfbd1a92d0b78.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coconutplasticjf.JPG",
+    "subtype": "Plastic bottles",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.0022328367922455072,
+      0.018356366083025932,
+      0.9794108867645264
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/b8fa494abfe5448e7238.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bottle_Carrier.jpg",
+    "subtype": "Plastic bottles",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.00021027411276008934,
+      0.04978916049003601,
+      0.950000524520874
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/0f91d3f70723501fd720.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ButelkaBartka.jpg",
+    "subtype": "Plastic bottles",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.005142098758369684,
+      0.010479511693120003,
+      0.9843782782554626
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/5341182a429e7eb5e5e9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carbon_offset_new_year%27s_card_%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88%E5%B9%B4%E8%B3%80_(2054349859).jpg",
+    "subtype": "brown paper",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.0026937455404549837,
+      0.0008613484096713364,
+      0.9964450001716614
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/941da10450e1c02d9f7c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flour_Box_Bakery.jpg",
+    "subtype": "brown paper",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.0001833667338360101,
+      0.0037699455861002207,
+      0.9960467219352722
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/abd66ac68a8e7552f0cc.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kraft_tileable_1024x1024.png",
+    "subtype": "brown paper",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.4656711518764496,
+      0.06739421933889389,
+      0.4669346511363983
     ],
     "accepted": false
   },
   {
-    "path": "images/9ccbbd82dac224087380.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Miho_Museum_(8515154674).jpg",
+    "path": "images/78181eadfad4da03a9bd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Handmade_Envelope_(1).jpg",
     "subtype": "brown paper",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      5.136609252076596e-05,
-      0.0005365691031329334,
-      0.9994120597839355
+      0.003931545652449131,
+      0.003491042647510767,
+      0.9925773739814758
     ],
     "accepted": true
   },
   {
-    "path": "images/a7c59b7fe0cdad352379.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:NewOne_-_High_Smoothness_Natural_White_Kraft_Paper_giaythucpham_05.jpg",
-    "subtype": "brown paper",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      5.054499069956364e-06,
-      0.0002271738921990618,
-      0.9997678399085999
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/66aa4c24f9b74eabac31.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:NewOne_-_High_Smoothness_Natural_White_Kraft_Paper_giaythucpham_04.jpg",
-    "subtype": "brown paper",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.016120662912726402,
-      0.00988085474818945,
-      0.973998486995697
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/8fdab5eb7d7e28f3262b.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:NewOne_-_High_Smoothness_Natural_White_Kraft_Paper_giaythucpham_02.jpg",
-    "subtype": "brown paper",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.00023646897170692682,
-      0.00027285711257718503,
-      0.9994906187057495
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/586763aae2f26a83ddb1.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:%E6%9B%B8%E5%BA%97%E3%81%AE%E3%83%96%E3%83%83%E3%82%AF%E3%82%AB%E3%83%90%E3%83%BC_2009_(4031748200).jpg",
-    "subtype": "brown paper",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      2.5481801912974333e-06,
-      0.0017893615877255797,
-      0.9982081651687622
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/3c23f547fb5dc0a132a7.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:NewOne_-_High_Smoothness_Natural_White_Kraft_Paper_giaythucpham_01.jpg",
-    "subtype": "brown paper",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      1.2998997590329964e-05,
-      8.254645217675716e-05,
-      0.9999043941497803
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/b5e45fb9eaa596b25507.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Newone_-_kraft_paper_bag.jpg",
-    "subtype": "brown paper",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      6.654850585618988e-05,
-      6.208921695360914e-05,
-      0.9998713731765747
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/657b3696fc52375c7691.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:COVID_19_pandemic_-_Asia_-_113.jpg",
+    "path": "images/d1bb956f1c1539740280.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burn-Bag.jpg",
     "subtype": "Paper bags",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.13318493962287903,
-      0.04878820478916168,
-      0.8180267810821533
+      0.006746985949575901,
+      0.0035624238662421703,
+      0.9896906614303589
     ],
-    "accepted": false
-  },
-  {
-    "path": "images/5a9873d9b6a1ef3bbf01.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:At_La_Orotava_2022_035.jpg",
-    "subtype": "Paper bags",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.0033230783883482218,
-      0.34974977374076843,
-      0.6469271779060364
-    ],
-    "accepted": false
+    "accepted": true
   },
   {
     "path": "images/c74c99c77778aae847f4.jpg",
@@ -1799,107 +2989,135 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      2.9744167022727197e-06,
-      0.00018938773428089917,
-      0.9998076558113098
+      0.00041230968781746924,
+      0.020826306194067,
+      0.9787613153457642
     ],
     "accepted": true
   },
   {
-    "path": "images/1090e3b1ddbdf9127de0.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Flying_goggles_1980s_on_paper_bag_01.jpg",
+    "path": "images/cc2d9882897278273cae.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eat_Fruit_(73259463).jpeg",
     "subtype": "Paper bags",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.0005213588010519743,
-      0.7916762828826904,
-      0.20780234038829803
+      0.04031657055020332,
+      0.6721559762954712,
+      0.287527471780777
     ],
     "accepted": false
   },
   {
-    "path": "images/c308baa51abd564ce9c7.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Hound_Tor_rock_formation.jpg",
-    "subtype": "Rocks",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.006633166689425707,
-      0.306066632270813,
-      0.6873002648353577
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/7505dd9227eee871455c.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Fig6aardewerkscherven.jpg",
-    "subtype": "Rocks",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.4773397147655487,
-      0.04016662761569023,
-      0.48249366879463196
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/d44438ea05d995e96027.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Fig8dissels.jpg",
+    "path": "images/a44ade5a0cb35cd8ed97.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:5B1A3067-Edit_(55257826661).jpg",
     "subtype": "Rocks",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.06773952394723892,
-      0.6982528567314148,
-      0.23400761187076569
+      0.05471188575029373,
+      0.8080152869224548,
+      0.13727281987667084
     ],
     "accepted": false
   },
   {
-    "path": "images/b46a91654eb299746dcc.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Hamae_sidi_trade.jpg",
-    "subtype": "Rocks",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.001638077781535685,
-      0.020186802372336388,
-      0.978175163269043
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/f16560bd741a82b8f171.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Fragmento_de_conglomerado.jpg",
+    "path": "images/2a456989eac80cc02388.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garnets_in_Rock_in_Nashua,_New_Hampshire_(55373468282).png",
     "subtype": "Rocks",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.007395112421363592,
-      0.6449291706085205,
-      0.3476756513118744
+      0.40877899527549744,
+      0.48712679743766785,
+      0.10409422218799591
     ],
     "accepted": false
   },
   {
-    "path": "images/21a4f6b0416533dc2e27.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Asak%C2%B0n_n_um%C9%A3uz_3.jpg",
+    "path": "images/66b17839951a5201049b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC_0319_00001_(32708963023).jpg",
+    "subtype": "Rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.08782029151916504,
+      0.5699750185012817,
+      0.3422046899795532
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/8f5927f46a98887386b3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:5B1A3007-Edit_(55257826721).jpg",
+    "subtype": "Rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.08058824390172958,
+      0.8202514052391052,
+      0.09916030615568161
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/d3d17a57066a63a7ff83.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:5B1A3026-Edit_(55257967228).jpg",
+    "subtype": "Rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.045730456709861755,
+      0.7625557780265808,
+      0.19171367585659027
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/7559bce11b1cddcaaa55.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:5B1A2955-Edit_(55258063649).jpg",
+    "subtype": "Rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.2540050148963928,
+      0.5780234336853027,
+      0.16797158122062683
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/73976c643c6f7fdb5feb.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chile_-_Cocham%C3%B3_climbing_08_-_pebble_shoals_(7019781243).jpg",
     "subtype": "rocks",
     "split": "test",
     "actual": "Not a Leaf",
-    "rawPrediction": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.003868951927870512,
-      0.9116085171699524,
-      0.084522545337677
+      0.5309067964553833,
+      0.140945702791214,
+      0.3281474709510803
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/84eeafb4b5691744a74c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arena_de_Cala_Gamba_2013-12-04_16-55.jpg",
+    "subtype": "rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.09266475588083267,
+      0.21036860346794128,
+      0.6969666481018066
     ],
     "accepted": false
   },
@@ -1911,9 +3129,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      9.744344424689189e-07,
-      0.0006423135637305677,
-      0.9993566870689392
+      0.002796042012050748,
+      0.020664792507886887,
+      0.9765392541885376
     ],
     "accepted": true
   },
@@ -1925,23 +3143,65 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      3.3224946491827723e-06,
-      0.00014718629245180637,
-      0.9998494386672974
+      0.0002848044678103179,
+      0.002908521331846714,
+      0.9968066215515137
     ],
     "accepted": true
   },
   {
-    "path": "images/fb267abb06f6c7d66713.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Beautiful_pebbles.jpg",
+    "path": "images/0f7ba656699bafa61d33.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A9s_tch%C3%A9yeus.JPG",
     "subtype": "rocks",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.011717678047716618,
-      0.15516741573810577,
-      0.8331148624420166
+      0.1054135113954544,
+      0.17808271944522858,
+      0.7165037989616394
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/0ca3ff31f92209836981.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:411_River_pebbles.JPG",
+    "subtype": "rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.004742684308439493,
+      0.057102326303720474,
+      0.9381550550460815
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/941206010dfe2e812d1a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chile_-_Cocham%C3%B3_climbing_07_-_pebble_shoals_(7019777089).jpg",
+    "subtype": "rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.09887397289276123,
+      0.16347694396972656,
+      0.7376490831375122
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/c2f3b3593638ed2a855d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aglais_urticae_(14803225846).jpg",
+    "subtype": "rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.10289987176656723,
+      0.46623027324676514,
+      0.43086984753608704
     ],
     "accepted": false
   },
@@ -1953,65 +3213,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0003134920261800289,
-      0.0005207279464229941,
-      0.9991657733917236
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/e12bfed8e07e80bd6e7e.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:2009championshiprings.JPG",
-    "subtype": "hands",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      1.7981424207391683e-06,
-      0.0444633923470974,
-      0.9555347561836243
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/653143af197a994f41e2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:141204-A-SM817-118_(15364251713).jpg",
-    "subtype": "hands",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      2.97390124615049e-05,
-      0.03375856578350067,
-      0.96621173620224
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/169540bbab3cfbb9d630.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:141204-A-SM817-070_(15983199932).jpg",
-    "subtype": "hands",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.00014890788588672876,
-      0.06847849488258362,
-      0.9313726425170898
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/45723999e4cc827d98fa.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:141204-A-SM817-117_(15796588260).jpg",
-    "subtype": "hands",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      4.4495787733467296e-05,
-      0.00206219544634223,
-      0.9978933930397034
+      0.0031728472094982862,
+      0.0025458382442593575,
+      0.9942812919616699
     ],
     "accepted": true
   },
@@ -2023,53 +3227,67 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      6.502946052933112e-05,
-      0.009727893397212029,
-      0.9902070164680481
+      0.0057119945995509624,
+      0.016028638929128647,
+      0.9782593250274658
     ],
     "accepted": true
   },
   {
-    "path": "images/5d3a73b6490c7215881e.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:500px_photo_(105267573).jpeg",
+    "path": "images/22bb1708d8900d21aeb2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ameia_merl%C3%A3o.png",
     "subtype": "backgrounds",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0005652666441164911,
-      0.06797490268945694,
-      0.9314598441123962
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/c6fe825bae7507ed4b36.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Agra_Fort_20180908_142859.jpg",
-    "subtype": "backgrounds",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      2.4180049877031706e-05,
-      0.03997919335961342,
-      0.9599966406822205
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/15ed7e2d5528073ec44a.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Antigua_se%C3%B1al_no_aparcar_reservado.jpg",
-    "subtype": "backgrounds",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      2.2920099581824616e-05,
-      0.1782272905111313,
-      0.821749746799469
+      0.45836809277534485,
+      0.0661269873380661,
+      0.47550493478775024
     ],
     "accepted": false
+  },
+  {
+    "path": "images/1b2aef207cacf7a9c3b2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Affresco_1_Carditello.jpg",
+    "subtype": "backgrounds",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.21880438923835754,
+      0.08539802581071854,
+      0.6957976222038269
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/3a9839dca7ba109a7d46.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Affresco_4_Carditello.jpg",
+    "subtype": "backgrounds",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.00256961677223444,
+      0.01429800596088171,
+      0.9831324219703674
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/51048b82ac0d1d927a89.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Affresco_3_Carditello.jpg",
+    "subtype": "backgrounds",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.00011256863217568025,
+      0.0029962232802063227,
+      0.99689120054245
+    ],
+    "accepted": true
   },
   {
     "path": "images/d479ce9161f945ed0ba5.jpg",
@@ -2079,177 +3297,121 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0029809707775712013,
-      0.13934503495693207,
-      0.8576739430427551
+      0.06598865985870361,
+      0.3400076627731323,
+      0.5940036773681641
     ],
     "accepted": false
   },
   {
-    "path": "images/969b3dec8084a4a79bfe.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Aliyev_prospekti,_Baku_(P1090234).jpg",
+    "path": "images/de48816bc4d375e9b6e2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:500px_photo_(49717854).jpeg",
     "subtype": "backgrounds",
     "split": "test",
     "actual": "Not a Leaf",
-    "rawPrediction": "Dry/Wilted Leaf",
+    "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0002806728007271886,
-      0.5460621118545532,
-      0.45365723967552185
+      0.0954899713397026,
+      0.10379481315612793,
+      0.8007152676582336
     ],
     "accepted": false
   },
   {
-    "path": "images/9d333295ce5b5cadf80d.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Ageo_City_Community_Center_Dressing_room_202111.jpg",
-    "subtype": "Wooden tables",
+    "path": "images/98654d53e5e3cef4f6d7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:After_Earthquake_Safety_2.jpg",
+    "subtype": "backgrounds",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.004421568941324949,
-      0.10084281861782074,
-      0.8947356939315796
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/ba5cb2b856adcc3e1bea.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_mit_Ruheplatz_in_Richen_Juni_2014.jpg",
-    "subtype": "Wooden tables",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.12696819007396698,
-      0.30147483944892883,
-      0.5715570449829102
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/279d7f25a4fdbb8668f3.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:2_Stubenfliegen.JPG",
-    "subtype": "Wooden tables",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Dry/Wilted Leaf",
-    "scores": [
-      0.00018350717436987907,
-      0.952498733997345,
-      0.04731777682900429
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/93db6e04aca6bd7a6750.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:American_-_Pier_Table_-_Walters_65113.jpg",
-    "subtype": "Wooden tables",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.007052105385810137,
-      0.051753416657447815,
-      0.9411945343017578
+      0.05675697699189186,
+      0.10018354654312134,
+      0.8430594801902771
     ],
     "accepted": true
   },
   {
-    "path": "images/a0cdf9102fc70924708f.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Albizia_saman.jpg",
+    "path": "images/cbdab6dc8e49e3a243ae.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexis_(6936700153).jpg",
     "subtype": "Wooden tables",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.00021272237063385546,
-      0.3904755413532257,
-      0.6093116402626038
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/b8a5a787fb2f5adf8a73.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCnstlicher_Weihnachtsstern_im_Schnee.JPG",
-    "subtype": "artificial plants",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.041040632873773575,
-      0.15966659784317017,
-      0.7992927432060242
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/65b41917d77b6ff69b56.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Beruru,_Bengaluru_(2026)_06.jpg",
-    "subtype": "artificial plants",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.00033462821738794446,
-      0.0222160741686821,
-      0.9774492383003235
+      0.0010587784927338362,
+      0.0015175562584772706,
+      0.9974236488342285
     ],
     "accepted": true
   },
   {
-    "path": "images/2436c552af2d62995081.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Flor_de_Pascua_artificial.jpg",
+    "path": "images/df57ce31f4c509d17f9c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:118_Piotrkowska_St._-_Surindustrialle_1.jpg",
+    "subtype": "Wooden tables",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.00040775470552034676,
+      0.005471346899867058,
+      0.9941208958625793
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/644dba89eda1e430f56b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:118_Piotrkowska_St._-_Surindustrialle_3.jpg",
+    "subtype": "Wooden tables",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.060510214418172836,
+      0.03980462625622749,
+      0.8996850848197937
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/59d87ba1ed5349d42791.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Krematorium_ve_Stra%C5%A1nic%C3%ADch,_interi%C3%A9r_mal%C3%A9ho_s%C3%A1lu.jpg",
     "subtype": "artificial plants",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.004803546238690615,
-      0.012954053469002247,
-      0.9822423458099365
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/f40bbb46c3a3de84d7ed.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:HKCEC_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E6%B8%AF%E7%81%A3%E9%81%93_Harbour_Road_%E9%A6%99%E6%B8%AF%E6%9C%83%E8%AD%B0%E5%B1%95%E8%A6%BD%E4%B8%AD%E5%BF%83_SME_Centre_August_2021_SS2_006.jpg",
-    "subtype": "artificial plants",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Healthy Leaf",
-    "scores": [
-      0.6407082676887512,
-      0.14620381593704224,
-      0.21308796107769012
-    ],
-    "accepted": true
-  },
-  {
-    "path": "images/53e5295aae9fcda777c7.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Giant_Sarracenias_in_the_Mist_(and_Some_Real_Ones)_(14030952263).jpg",
-    "subtype": "artificial plants",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.013312815688550472,
-      0.3643564283847809,
-      0.6223307847976685
+      0.08976174145936966,
+      0.41404879093170166,
+      0.4961894750595093
     ],
     "accepted": false
   },
   {
-    "path": "images/968b6c7600a039d37e3f.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Chomp!_and_the_Voodoo_Lilly_(14034846593).jpg",
+    "path": "images/832df735a2fbf68df544.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Betonraster_als_decoratie_in_de_bar_van_de_Schakelbox_-_afkomstig_uit_recuperatiemateriaal_2024.jpg",
     "subtype": "artificial plants",
     "split": "test",
     "actual": "Not a Leaf",
-    "rawPrediction": "Dry/Wilted Leaf",
+    "rawPrediction": "Not a Leaf",
     "scores": [
-      0.002433115616440773,
-      0.7068265676498413,
-      0.2907402813434601
+      0.0012899672146886587,
+      0.001277264324016869,
+      0.9974327683448792
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/ce1bfa2e10ee81fd0012.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2010._%D0%92%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0_%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2_%D0%B2_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%D0%B5_%D0%BD%D0%B0_%D0%B4%D0%B5%D0%BD%D1%8C_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_106.jpg",
+    "subtype": "artificial plants",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.16162225604057312,
+      0.3310583233833313,
+      0.5073193907737732
     ],
     "accepted": false
   },
@@ -2261,9 +3423,37 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.000811340578366071,
-      0.0009754950297065079,
-      0.9982131719589233
+      0.0007621588301844895,
+      0.0006092512630857527,
+      0.9986286163330078
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/8c7d1098ed03723a2542.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fermalife_Beverage.jpg",
+    "subtype": "artificial plants",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.00012964993948116899,
+      0.008738457225263119,
+      0.9911319613456726
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/d37081e0d6f4ee33cd5a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%A1jeck%C3%BD_rybn%C3%ADk,_rostlina.jpg",
+    "subtype": "artificial plants",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Not a Leaf",
+    "scores": [
+      0.003952188417315483,
+      0.008378859609365463,
+      0.9876689314842224
     ],
     "accepted": true
   },
@@ -2275,9 +3465,9 @@
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.013086922466754913,
-      0.4186477065086365,
-      0.568265438079834
+      0.22779271006584167,
+      0.053912144154310226,
+      0.718295156955719
     ],
     "accepted": false
   },
@@ -2289,9 +3479,9 @@
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.00031702069099992514,
-      0.9602606892585754,
-      0.03942224383354187
+      0.04482399299740791,
+      0.7486220598220825,
+      0.20655390620231628
     ],
     "accepted": false
   },
@@ -2301,11 +3491,11 @@
     "subtype": "dry brown leaves",
     "split": "challenge",
     "actual": "Dry/Wilted Leaf",
-    "rawPrediction": "Dry/Wilted Leaf",
+    "rawPrediction": "Not a Leaf",
     "scores": [
-      0.03781576082110405,
-      0.8660808801651001,
-      0.09610335528850555
+      0.3116881549358368,
+      0.27371448278427124,
+      0.4145973026752472
     ],
     "accepted": false
   },
@@ -2317,11 +3507,11 @@
     "actual": null,
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.7752836346626282,
-      0.17970147728919983,
-      0.04501482844352722
+      0.5242199897766113,
+      0.32202446460723877,
+      0.15375550091266632
     ],
-    "accepted": true
+    "accepted": false
   },
   {
     "path": "images/aecc7e930a19a7a3f010.jpg",
@@ -2331,9 +3521,9 @@
     "actual": null,
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0114683136343956,
-      0.10986462235450745,
-      0.8786670565605164
+      0.10169728100299835,
+      0.16932253539562225,
+      0.7289802432060242
     ],
     "accepted": false
   },
@@ -2345,9 +3535,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.003301967866718769,
-      0.10031435638666153,
-      0.8963836431503296
+      0.11164165288209915,
+      0.31514230370521545,
+      0.5732160210609436
     ],
     "accepted": false
   },
@@ -2359,9 +3549,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.00029710421222262084,
-      0.0006437735282815993,
-      0.9990591406822205
+      0.004024980589747429,
+      0.04795381799340248,
+      0.9480212926864624
     ],
     "accepted": true
   },
@@ -2373,9 +3563,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0004085521213710308,
-      0.006122814491391182,
-      0.9934685230255127
+      0.02037356048822403,
+      0.03997351601719856,
+      0.9396529793739319
     ],
     "accepted": true
   },
@@ -2385,11 +3575,11 @@
     "subtype": "brown paper",
     "split": "challenge",
     "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
+    "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.1042504534125328,
-      0.04639345407485962,
-      0.8493560552597046
+      0.5940520167350769,
+      0.13217034935951233,
+      0.27377769351005554
     ],
     "accepted": false
   },
@@ -2401,9 +3591,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.013472159393131733,
-      0.016406042501330376,
-      0.9701218605041504
+      0.10660913586616516,
+      0.05067912116646767,
+      0.8427117466926575
     ],
     "accepted": true
   },
@@ -2415,9 +3605,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0003475918201729655,
-      0.002851980971172452,
-      0.996800422668457
+      0.002372302580624819,
+      0.004903805907815695,
+      0.9927238821983337
     ],
     "accepted": true
   },
@@ -2429,9 +3619,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.003425945295020938,
-      0.4414713978767395,
-      0.5551027059555054
+      0.10123003274202347,
+      0.37919196486473083,
+      0.5195779800415039
     ],
     "accepted": false
   },
@@ -2443,9 +3633,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0037368827033787966,
-      0.14204002916812897,
-      0.8542230725288391
+      0.027238933369517326,
+      0.2498975545167923,
+      0.7228635549545288
     ],
     "accepted": false
   },
@@ -2457,9 +3647,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.39591798186302185,
-      0.2015867829322815,
-      0.40249520540237427
+      0.3125186264514923,
+      0.23890182375907898,
+      0.4485795497894287
     ],
     "accepted": false
   },
@@ -2469,11 +3659,11 @@
     "subtype": "empty backgrounds",
     "split": "challenge",
     "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
+    "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.14601707458496094,
-      0.23029552400112152,
-      0.6236874461174011
+      0.48267945647239685,
+      0.13797065615653992,
+      0.379349946975708
     ],
     "accepted": false
   },
@@ -2485,9 +3675,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0005303050857037306,
-      0.053151849657297134,
-      0.9463178515434265
+      0.04066528007388115,
+      0.04568040743470192,
+      0.9136543869972229
     ],
     "accepted": true
   }

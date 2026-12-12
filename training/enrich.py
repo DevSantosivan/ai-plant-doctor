@@ -51,11 +51,20 @@ def main():
     for row in rows:
         with Image.open(ROOT / row["path"]) as image:
             signatures.append(int(str(imagehash.phash(image)), 16))
-    dead = commons("Dead leaves", 85)
+    dead = commons("Dead leaves", 300)
     for row in dead:
         row["label"] = 1
         row["subtype"] = "dead leaves (Commons category)"
-    candidates = rose() + dead + healthy_medicinal()
+    wilting = []
+    for category, limit, subtype in [("Wilting flowers", 60, "wilting flowers"),
+                                     ("Withered plants", 25, "withered plants"),
+                                     ("Decomposing leaves", 25, "decomposing leaves"),
+                                     ("Dead potted plants", 10, "dead potted plants")]:
+        for row in commons(category, limit):
+            row["label"] = 1
+            row["subtype"] = subtype
+            wilting.append(row)
+    candidates = rose() + dead + wilting + healthy_medicinal()
     print("Cataloged", len(candidates), "additional files", flush=True)
     with ThreadPoolExecutor(max_workers=10) as pool:
         downloaded = [row for row in pool.map(download, candidates) if row is not None]

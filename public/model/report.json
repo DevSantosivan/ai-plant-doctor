@@ -1,24 +1,24 @@
 {
-  "version": "1.0-442e171aef",
+  "version": "1.0-d7ecb6c720",
   "architecture": "MobileNetV3-Small + 3-class softmax",
-  "size": 4112487,
+  "size": 4112549,
   "input": 128,
   "thresholds": [
-    0.5,
+    0.675,
     0.99,
-    0.9
+    0.825
   ],
-  "accuracy": 0.7592592592592593,
-  "grayscaleAccuracy": 0.4691358024691358,
+  "accuracy": 0.7530364372469636,
+  "grayscaleAccuracy": 0.6639676113360324,
   "confusion": [
     [
-      80,
+      130,
       1,
-      1
+      0
     ],
     [
-      28,
-      6,
+      51,
+      19,
       0
     ],
     [
@@ -27,45 +27,45 @@
       37
     ]
   ],
-  "coverage": 0.7777777777777778,
-  "acceptedAccuracy": 0.8015873015873016,
+  "coverage": 0.659919028340081,
+  "acceptedAccuracy": 0.7484662576687117,
   "classes": [
     {
       "label": "Healthy Leaf",
-      "precision": 0.7339449541284404,
-      "recall": 0.975609756097561,
-      "f1": 0.837696335078534,
-      "support": 82
+      "precision": 0.7142857142857143,
+      "recall": 0.9923664122137404,
+      "f1": 0.8306709265175719,
+      "support": 131
     },
     {
       "label": "Dry/Wilted Leaf",
-      "precision": 0.4,
-      "recall": 0.17647058823529413,
-      "f1": 0.24489795918367346,
-      "support": 34
+      "precision": 0.6785714285714286,
+      "recall": 0.2714285714285714,
+      "f1": 0.3877551020408163,
+      "support": 70
     },
     {
       "label": "Not a Leaf",
-      "precision": 0.9736842105263158,
+      "precision": 1.0,
       "recall": 0.8043478260869565,
-      "f1": 0.8809523809523809,
+      "f1": 0.891566265060241,
       "support": 46
     }
   ],
   "counts": {
     "train": [
-      587,
-      335,
-      320
+      834,
+      692,
+      322
     ],
     "validation": [
-      121,
-      57,
+      167,
+      105,
       46
     ],
     "test": [
-      82,
-      34,
+      131,
+      70,
       46
     ]
   },
@@ -74,6 +74,7 @@
     "Mendeley Centella Asiatica v2 (hrx2kgphy5)",
     "Mendeley Medicinal Leaf Dataset v1 (k8m93ft9kk)",
     "Mendeley RoseLeafSet v3 (9g668bfhy5)",
+    "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
     "Wikimedia Commons \u00b7 per-file attribution in training/provenance.json",
     "Zenodo 8256382"
   ]

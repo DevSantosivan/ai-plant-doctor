@@ -51,6 +51,9 @@ def train(training, validation, epochs, finetune):
         tf.keras.layers.RandomZoom(.13, fill_mode="reflect"),
         tf.keras.layers.RandomContrast(.22),
         tf.keras.layers.RandomBrightness(.18, value_range=(0, 255)),
+        tf.keras.layers.RandomHue(.06, value_range=(0, 255)),
+        tf.keras.layers.RandomSaturation(.4),
+        tf.keras.layers.RandomColorDegeneration(.12),
     ], name="training_augmentation")
     inputs = tf.keras.Input((SIZE, SIZE, 3), name="image")
     features = backbone(augmentation(inputs), training=False)

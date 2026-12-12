@@ -20,6 +20,7 @@ from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parent / "data"
 MED = "https://data.mendeley.com/public-files/datasets/89rfgtxbdc/files/43fc7b1c-1de1-4ae5-9b89-50634863667a/file_downloaded"
+SUN = "https://data.mendeley.com/public-files/datasets/c5mxmfmprt/files/fc044597-72fb-49c2-b3eb-c9eb78253f33/file_downloaded"
 SOY = "https://zenodo.org/api/records/8256382/files/"
 SOY_ARCHIVE = SOY + "full_data.zip/content"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
@@ -120,6 +121,24 @@ def medicinal():
     return rows
 
 
+def sunflower():
+    with ZipFile(RemoteArchive(SUN)) as archive:
+        names = archive.namelist()
+    rows = []
+    for folder, label, subtype, cap in [("Sunflower Leaf Original/Wilted Leaves", 1, "field wilt (sunflower)", None),
+                                        ("Sunflower Leaf Original/Healthy", 0, "field healthy (sunflower)", 120)]:
+        paths = [name for name in names
+                 if PurePosixPath(name).parent.as_posix() == folder
+                 and name.lower().endswith((".jpg", ".jpeg", ".png"))]
+        if cap is not None:
+            paths = random.Random(722).sample(paths, min(cap, len(paths)))
+        for name in paths:
+            rows.append(dict(archive=SUN, file=name, label=label, group="sun:" + PurePosixPath(name).stem,
+                             subtype=subtype, source="Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+                             license="CC BY 4.0", attribution="Jibon, Ayon and Sultana"))
+    return rows
+
+
 def soybean():
     rows = list(csv.DictReader(io.StringIO(get(SOY + "dataAnns_goodFiles.csv/content").text)))
     url = SOY_ARCHIVE
@@ -133,7 +152,7 @@ def soybean():
     items = []
     for (group, label), matching in sorted(groups.items()):
         matching = sorted(matching, key=lambda row: row["fullID"])
-        for row in matching[::max(1, len(matching) // 24)]:
+        for row in matching[::max(1, len(matching) // 60)]:
             items.append(dict(archive=url, file=names[row["fullID"]], label=label, group="soy:" + group,
                               subtype="wilted foliage" if label else "least-wilted foliage",
                               source="Zenodo 8256382", license="CC BY 4.0",
@@ -228,7 +247,7 @@ def prepare(cached_leaves=False, cached_only=False):
     (ROOT / "images").mkdir(parents=True, exist_ok=True)
     rows = []
     with ThreadPoolExecutor(max_workers=6) as pool:
-        tasks = [pool.submit(medicinal), pool.submit(soybean)]
+        tasks = [pool.submit(medicinal), pool.submit(soybean), pool.submit(sunflower)]
         tasks += [pool.submit(commons, category) for category in NEGATIVES + ["Autumn leaves in yellow"]]
         for task in tasks:
             try:

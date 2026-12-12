@@ -1,113 +1,141 @@
 [
   {
-    "path": "images/4712fa1361dd433c3c15.jpg",
+    "path": "images/2d3659953fc5546816a7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "subtype": "dry leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.6727834939956665,
+      0.30761003494262695,
+      0.01960640400648117
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/2277135e408d80a84cb1.jpg",
     "source": "Mendeley 89rfgtxbdc v1",
     "subtype": "healthy leaves",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9014087319374084,
-      0.04478682950139046,
-      0.05380445346236229
+      0.800994873046875,
+      0.17569267749786377,
+      0.023312445729970932
     ],
     "accepted": true
   },
   {
-    "path": "images/c2759bc0f83375f79118.jpg",
+    "path": "images/7635d1ed600f14e28966.jpg",
     "source": "Zenodo 8256382",
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.9351145625114441,
-      0.05164586752653122,
-      0.01323955412954092
+      0.46484681963920593,
+      0.39747390151023865,
+      0.13767927885055542
     ],
-    "accepted": true
+    "accepted": false
   },
   {
-    "path": "images/710f2a7fd04930093b76.jpg",
-    "source": "Zenodo 8256382",
-    "subtype": "wilted foliage",
+    "path": "images/da7c1fe33d298950b33b.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field wilt (sunflower)",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.2202940732240677,
-      0.7398256063461304,
-      0.03988030552864075
+      0.42678871750831604,
+      0.5435093641281128,
+      0.02970190905034542
     ],
     "accepted": false
   },
   {
-    "path": "images/9bdc99aa130911886388.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Botellaszoologico.jpg",
+    "path": "images/d97e16105d98791d0919.jpg",
+    "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
+    "subtype": "field healthy (sunflower)",
+    "split": "test",
+    "actual": "Healthy Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.7687053680419922,
+      0.21548980474472046,
+      0.015804868191480637
+    ],
+    "accepted": true
+  },
+  {
+    "path": "images/11bf148cef10ce62d3ba.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bottle_shops_at_Assi_Ghat,_Varanasi,_India_-_October_2014.jpg",
     "subtype": "Plastic bottles",
     "split": "test",
     "actual": "Not a Leaf",
-    "rawPrediction": "Dry/Wilted Leaf",
+    "rawPrediction": "Not a Leaf",
     "scores": [
-      0.08240360021591187,
-      0.744368851184845,
-      0.17322760820388794
+      0.00299078063108027,
+      0.16389057040214539,
+      0.8331186175346375
     ],
-    "accepted": false
+    "accepted": true
   },
   {
-    "path": "images/9ccbbd82dac224087380.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Miho_Museum_(8515154674).jpg",
+    "path": "images/5341182a429e7eb5e5e9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carbon_offset_new_year%27s_card_%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88%E5%B9%B4%E8%B3%80_(2054349859).jpg",
     "subtype": "brown paper",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      5.136609252076596e-05,
-      0.0005365691031329334,
-      0.9994120597839355
+      0.0026937455404549837,
+      0.0008613484096713364,
+      0.9964450001716614
     ],
     "accepted": true
   },
   {
-    "path": "images/657b3696fc52375c7691.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:COVID_19_pandemic_-_Asia_-_113.jpg",
+    "path": "images/d1bb956f1c1539740280.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burn-Bag.jpg",
     "subtype": "Paper bags",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.13318493962287903,
-      0.04878820478916168,
-      0.8180267810821533
+      0.006746985949575901,
+      0.0035624238662421703,
+      0.9896906614303589
     ],
-    "accepted": false
+    "accepted": true
   },
   {
-    "path": "images/c308baa51abd564ce9c7.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Hound_Tor_rock_formation.jpg",
+    "path": "images/a44ade5a0cb35cd8ed97.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:5B1A3067-Edit_(55257826661).jpg",
     "subtype": "Rocks",
-    "split": "test",
-    "actual": "Not a Leaf",
-    "rawPrediction": "Not a Leaf",
-    "scores": [
-      0.006633166689425707,
-      0.306066632270813,
-      0.6873002648353577
-    ],
-    "accepted": false
-  },
-  {
-    "path": "images/21a4f6b0416533dc2e27.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Asak%C2%B0n_n_um%C9%A3uz_3.jpg",
-    "subtype": "rocks",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.003868951927870512,
-      0.9116085171699524,
-      0.084522545337677
+      0.05471188575029373,
+      0.8080152869224548,
+      0.13727281987667084
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/73976c643c6f7fdb5feb.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chile_-_Cocham%C3%B3_climbing_08_-_pebble_shoals_(7019781243).jpg",
+    "subtype": "rocks",
+    "split": "test",
+    "actual": "Not a Leaf",
+    "rawPrediction": "Healthy Leaf",
+    "scores": [
+      0.5309067964553833,
+      0.140945702791214,
+      0.3281474709510803
     ],
     "accepted": false
   },
@@ -119,9 +147,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0003134920261800289,
-      0.0005207279464229941,
-      0.9991657733917236
+      0.0031728472094982862,
+      0.0025458382442593575,
+      0.9942812919616699
     ],
     "accepted": true
   },
@@ -133,37 +161,37 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      6.502946052933112e-05,
-      0.009727893397212029,
-      0.9902070164680481
+      0.0057119945995509624,
+      0.016028638929128647,
+      0.9782593250274658
     ],
     "accepted": true
   },
   {
-    "path": "images/9d333295ce5b5cadf80d.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Ageo_City_Community_Center_Dressing_room_202111.jpg",
+    "path": "images/cbdab6dc8e49e3a243ae.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexis_(6936700153).jpg",
     "subtype": "Wooden tables",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.004421568941324949,
-      0.10084281861782074,
-      0.8947356939315796
+      0.0010587784927338362,
+      0.0015175562584772706,
+      0.9974236488342285
     ],
-    "accepted": false
+    "accepted": true
   },
   {
-    "path": "images/b8a5a787fb2f5adf8a73.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCnstlicher_Weihnachtsstern_im_Schnee.JPG",
+    "path": "images/59d87ba1ed5349d42791.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Krematorium_ve_Stra%C5%A1nic%C3%ADch,_interi%C3%A9r_mal%C3%A9ho_s%C3%A1lu.jpg",
     "subtype": "artificial plants",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.041040632873773575,
-      0.15966659784317017,
-      0.7992927432060242
+      0.08976174145936966,
+      0.41404879093170166,
+      0.4961894750595093
     ],
     "accepted": false
   },
@@ -175,9 +203,9 @@
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.013086922466754913,
-      0.4186477065086365,
-      0.568265438079834
+      0.22779271006584167,
+      0.053912144154310226,
+      0.718295156955719
     ],
     "accepted": false
   },
@@ -189,11 +217,11 @@
     "actual": null,
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.7752836346626282,
-      0.17970147728919983,
-      0.04501482844352722
+      0.5242199897766113,
+      0.32202446460723877,
+      0.15375550091266632
     ],
-    "accepted": true
+    "accepted": false
   },
   {
     "path": "images/463daafbc7be2391d4c5.jpg",
@@ -203,9 +231,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.003301967866718769,
-      0.10031435638666153,
-      0.8963836431503296
+      0.11164165288209915,
+      0.31514230370521545,
+      0.5732160210609436
     ],
     "accepted": false
   },
@@ -217,9 +245,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.013472159393131733,
-      0.016406042501330376,
-      0.9701218605041504
+      0.10660913586616516,
+      0.05067912116646767,
+      0.8427117466926575
     ],
     "accepted": true
   },
@@ -231,9 +259,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.39591798186302185,
-      0.2015867829322815,
-      0.40249520540237427
+      0.3125186264514923,
+      0.23890182375907898,
+      0.4485795497894287
     ],
     "accepted": false
   }
