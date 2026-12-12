@@ -51,12 +51,12 @@ lines += [
     "| Photo group | Images | Correct raw class | Correct and accepted | Rescan |",
     "| --- | ---: | ---: | ---: | ---: |",
 ]
-groups = ["healthy leaves", "dry leaves", "dried tomato leaves", "wilted foliage", "field healthy (sunflower)",
-          "field wilt (sunflower)", "dry brown leaves", "yellow leaves", "green plastic",
+groups = ["healthy leaves", "dry leaves", "dried tomato leaves", "healthy tomato leaves", "wilted foliage",
+          "field healthy (sunflower)", "field wilt (sunflower)", "dry brown leaves", "yellow leaves", "green plastic",
           "brown paper", "artificial foliage", "rocks", "hands", "empty backgrounds"]
 for name in groups:
     rows = [row for row in predictions if row["subtype"] == name and
-            ((name in groups[:6] and row["split"] == "test") or row["split"] == "challenge")]
+            ((name in groups[:7] and row["split"] == "test") or row["split"] == "challenge")]
     known = [row for row in rows if row["actual"] is not None]
     correct = sum(row["actual"] == row["rawPrediction"] for row in known)
     accepted = sum(row["actual"] == row["rawPrediction"] and row["accepted"] for row in known)
@@ -84,12 +84,17 @@ at_auto = next((point for point in policy["curve"] if point["threshold"] == auto
 at_55 = next((point for point in policy["curve"] if point["threshold"] == 0.55), None)
 lines.append(f"- Healthy Leaf and Not a Leaf keep their automatically selected thresholds "
              f"({pct(policy['automatic'][0])} and {pct(policy['automatic'][2])}).")
-lines.append(f"- The automatic rule for Dry/Wilted Leaf (first threshold with ≥5 validation samples and "
+sliver = at_auto is not None and at_auto["predicted"] < 15
+lines.append(f"- The automatic rule for Dry/Wilted Leaf (first scanned threshold with ≥5 validation samples and "
              f"precision ≥0.80, else 0.99) returned **{pct(auto_dry)}**"
-             + (f", which on validation accepts only {at_auto['predicted']} dry predictions "
-                f"({at_auto['correct']} correct) — technically inside the rule but a sliver of the "
-                f"{policy['curve'][0]['predicted']} dry predictions at the lowest scanned threshold, "
-                f"and in v2 the same style of high bar left 0 of 70 test dry-leaf photos accepted."
+             + (f", met on {at_auto['predicted']} dry predictions ({at_auto['correct']} correct, "
+                f"precision {pct(at_auto['precision'])})"
+                + (", a sliver of the validation dry predictions and the same pattern that left 0 of 70 test "
+                   "dry-leaf photos accepted in v2." if sliver else
+                   f" — a broad sample of the {policy['curve'][0]['predicted']} dry predictions at the lowest "
+                   "scanned threshold."
+                   if at_auto['precision'] is not None and at_auto['precision'] >= 0.80 else
+                   ", so the 0.80 bar was not met.")
                 if at_auto else ".") )
 if policy.get("dryOverrideUsed"):
     lines.append(f"- **Documented override (class 1 only): {pct(chosen)}** — the highest validation threshold that "
@@ -98,13 +103,9 @@ if policy.get("dryOverrideUsed"):
                     f"precision {pct(at_chosen['precision'])})" if at_chosen and at_chosen["precision"] is not None else "")
                  + ". The automatic 0.80 bar was not met, so the override applies.")
 else:
-    lines.append(f"- **Adopted threshold: {pct(chosen)}** — the documented override policy (highest threshold with "
-                 f"≥5 dry samples and precision ≥0.65"
-                 + (f"; validation: {at_chosen['predicted']} samples, {at_chosen['correct']} correct, "
-                    f"precision {pct(at_chosen['precision'])})" if at_chosen and at_chosen["precision"] is not None else ")")
-                 + f" selects the same value as the automatic rule, so no deviation from policy was required. "
-                   f"Note the accepted set is small: dried close-ups (aloe, rose, tomato) rarely exceed 0.9 "
-                   f"confidence, so a high bar still rejects most real dried-leaf photos.")
+    lines.append(f"- **Adopted threshold: {pct(chosen)}** — the automatic 0.80 bar was met on validation, so the "
+                 f"documented override (highest threshold with ≥5 dry samples and precision ≥0.65, fallback 0.675) "
+                 f"was not triggered and the automatic value stands.")
 lines.append("- Rationale and trade-off: a 0.99 bar (the old fallback) rejected nearly every genuine dried leaf "
              "and made the app answer \"Unable to classify\" for real dry leaves. Lowering the bar accepts more of "
              "them but also accepts some incorrect dry verdicts that the higher bar would have withheld; "
@@ -116,7 +117,9 @@ lines.append("- A dried-leaf photo predicted Dry/Wilted with confidence just bel
 if at_55 and at_55["predicted"]:
     lines.append(f"- For reference, validation precision for dry predictions at a 0.55 threshold would be "
                  f"{pct(at_55['precision'])} ({at_55['correct']} of {at_55['predicted']} samples) — "
-                 f"too unreliable to present as a confident verdict.")
+                 + ("above the 0.80 acceptance bar."
+                    if at_55["precision"] is not None and at_55["precision"] >= 0.80 else
+                    "too unreliable to present as a confident verdict."))
 
 lines += [
     "", "## Interpretation", "",

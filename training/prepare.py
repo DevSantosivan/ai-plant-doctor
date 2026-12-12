@@ -126,7 +126,7 @@ def medicinal():
 
 
 def tomato():
-    """Close-up dried tomato leaves from a Raspberry Pi camera (Kaggle, CC0)."""
+    """Close-up dried and healthy tomato leaves from a Raspberry Pi camera (Kaggle, CC0)."""
     local = ROOT / ARCHIVE_CACHE[TOMATO]
     if not local.exists():
         print("Downloading Kaggle tomato archive", flush=True)
@@ -137,10 +137,13 @@ def tomato():
                     stream.write(chunk)
     with ZipFile(local) as archive:
         names = [name for name in archive.namelist()
-                 if PurePosixPath(name).parent.name == "dried_leaves"
+                 if PurePosixPath(name).parent.name in ("dried_leaves", "healthy_leaves")
                  and PurePosixPath(name).suffix.lower() in (".jpg", ".jpeg", ".png")]
-    return [dict(archive=TOMATO, file=name, label=1, group="tom:" + PurePosixPath(name).stem,
-                 subtype="dried tomato leaves", source="Kaggle tomato-leaf-illness-detection (paulrosero)",
+    return [dict(archive=TOMATO, file=name, label=1 if PurePosixPath(name).parent.name == "dried_leaves" else 0,
+                 group="tom:" + PurePosixPath(name).stem,
+                 subtype="dried tomato leaves" if PurePosixPath(name).parent.name == "dried_leaves"
+                 else "healthy tomato leaves",
+                 source="Kaggle tomato-leaf-illness-detection (paulrosero)",
                  license="CC0 Public Domain", attribution="Paul Rosero")
             for name in sorted(names)]
 

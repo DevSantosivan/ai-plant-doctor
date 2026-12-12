@@ -223,20 +223,29 @@ def main():
         print("  %.3f  n=%3d  correct=%3d  precision=%s" %
               (point["threshold"], point["predicted"], point["correct"],
                "%.3f" % point["precision"] if point["precision"] is not None else "—"), flush=True)
-    # Documented manual override for class 1 (Dry/Wilted Leaf) only. The automatic rule (first
-    # threshold with ≥5 samples and precision ≥0.80, else 0.99) produced 0.975-0.99 in every run:
-    # it technically passes on a handful of lucky samples but accepts almost no real dried-leaf
-    # photos (0 of 70 test-dry correct-AND-accepted in v2). Policy: take the highest threshold on
-    # the curve that still yields ≥5 validation dry samples with precision ≥0.65; if none, fall
-    # back to 0.675. Trade-off is documented in EVALUATION.md "Threshold policy note".
+    # Threshold policy for class 1 (Dry/Wilted Leaf), documented in EVALUATION.md. The automatic
+    # rule (first scanned threshold with ≥5 samples and precision ≥0.80, else 0.99) is trusted
+    # whenever it is genuinely met. In v2/v3 that only happened on a sliver of lucky samples
+    # (0.9-0.99, accepting 7 of 124 validation dry predictions, 0 of 70 test-dry photos
+    # correct-AND-accepted in v2), so the documented override took over: the highest curve
+    # threshold still yielding ≥5 dry samples with precision ≥0.65, fallback 0.675. After the v4
+    # healthy rebalance the bar is met on a broad sample and the automatic value stands.
     DRY_THRESHOLD_OVERRIDE = 0.675
-    qualifying = [point["threshold"] for point in curve
-                  if point["predicted"] >= 5 and point["precision"] is not None and point["precision"] >= 0.65]
-    limits[1] = max(qualifying) if qualifying else DRY_THRESHOLD_OVERRIDE
+    if automatic[1] < 0.99:
+        limits[1] = automatic[1]
+        override_used = False
+    else:
+        qualifying = [point["threshold"] for point in curve
+                      if point["predicted"] >= 5 and point["precision"] is not None
+                      and point["precision"] >= 0.65]
+        limits[1] = max(qualifying) if qualifying else DRY_THRESHOLD_OVERRIDE
+        override_used = True
     (RUNS / "thresholds.json").write_text(json.dumps(dict(
         automatic=automatic, curve=curve,
-        dryThreshold=limits[1], dryOverrideUsed=not qualifying,
-        policy="Highest validation threshold with ≥5 dry samples and precision ≥0.65; fallback 0.675; class 1 only."),
+        dryThreshold=limits[1], dryOverrideUsed=override_used,
+        policy="First scanned threshold (0.50-0.975) with ≥5 dry samples and precision ≥0.80; if "
+               "unmet, highest curve threshold with ≥5 dry samples and precision ≥0.65; fallback "
+               "0.675; class 1 only."),
         indent=2), encoding="utf-8")
     staging = RUNS / "tfjs"
     staging.mkdir(exist_ok=True)

@@ -1,156 +1,156 @@
 {
   "automatic": [
-    0.625,
-    0.9,
-    0.775
+    0.675,
+    0.5,
+    0.575
   ],
   "curve": [
     {
       "threshold": 0.4,
-      "predicted": 89,
-      "correct": 55,
-      "precision": 0.618
+      "predicted": 52,
+      "correct": 44,
+      "precision": 0.8462
     },
     {
       "threshold": 0.425,
-      "predicted": 87,
-      "correct": 54,
-      "precision": 0.6207
+      "predicted": 52,
+      "correct": 44,
+      "precision": 0.8462
     },
     {
       "threshold": 0.45,
-      "predicted": 85,
-      "correct": 52,
-      "precision": 0.6118
+      "predicted": 50,
+      "correct": 42,
+      "precision": 0.84
     },
     {
       "threshold": 0.475,
-      "predicted": 78,
-      "correct": 47,
-      "precision": 0.6026
+      "predicted": 49,
+      "correct": 41,
+      "precision": 0.8367
     },
     {
       "threshold": 0.5,
-      "predicted": 69,
+      "predicted": 48,
       "correct": 40,
-      "precision": 0.5797
+      "precision": 0.8333
     },
     {
       "threshold": 0.525,
-      "predicted": 63,
+      "predicted": 45,
       "correct": 38,
-      "precision": 0.6032
+      "precision": 0.8444
     },
     {
       "threshold": 0.55,
-      "predicted": 55,
+      "predicted": 41,
       "correct": 34,
-      "precision": 0.6182
+      "precision": 0.8293
     },
     {
       "threshold": 0.575,
-      "predicted": 52,
-      "correct": 32,
-      "precision": 0.6154
+      "predicted": 40,
+      "correct": 33,
+      "precision": 0.825
     },
     {
       "threshold": 0.6,
-      "predicted": 49,
-      "correct": 30,
-      "precision": 0.6122
+      "predicted": 38,
+      "correct": 31,
+      "precision": 0.8158
     },
     {
       "threshold": 0.625,
-      "predicted": 47,
-      "correct": 29,
-      "precision": 0.617
+      "predicted": 37,
+      "correct": 31,
+      "precision": 0.8378
     },
     {
       "threshold": 0.65,
-      "predicted": 41,
-      "correct": 26,
-      "precision": 0.6341
+      "predicted": 36,
+      "correct": 31,
+      "precision": 0.8611
     },
     {
       "threshold": 0.675,
-      "predicted": 37,
-      "correct": 23,
-      "precision": 0.6216
+      "predicted": 34,
+      "correct": 30,
+      "precision": 0.8824
     },
     {
       "threshold": 0.7,
-      "predicted": 31,
-      "correct": 20,
-      "precision": 0.6452
+      "predicted": 33,
+      "correct": 30,
+      "precision": 0.9091
     },
     {
       "threshold": 0.725,
-      "predicted": 26,
-      "correct": 17,
-      "precision": 0.6538
+      "predicted": 33,
+      "correct": 30,
+      "precision": 0.9091
     },
     {
       "threshold": 0.75,
-      "predicted": 23,
-      "correct": 16,
-      "precision": 0.6957
+      "predicted": 29,
+      "correct": 27,
+      "precision": 0.931
     },
     {
       "threshold": 0.775,
-      "predicted": 20,
-      "correct": 15,
-      "precision": 0.75
+      "predicted": 28,
+      "correct": 26,
+      "precision": 0.9286
     },
     {
       "threshold": 0.8,
-      "predicted": 18,
-      "correct": 13,
-      "precision": 0.7222
+      "predicted": 27,
+      "correct": 26,
+      "precision": 0.963
     },
     {
       "threshold": 0.825,
-      "predicted": 17,
-      "correct": 12,
-      "precision": 0.7059
+      "predicted": 23,
+      "correct": 22,
+      "precision": 0.9565
     },
     {
       "threshold": 0.85,
-      "predicted": 16,
-      "correct": 12,
-      "precision": 0.75
+      "predicted": 17,
+      "correct": 16,
+      "precision": 0.9412
     },
     {
       "threshold": 0.875,
-      "predicted": 9,
-      "correct": 7,
-      "precision": 0.7778
+      "predicted": 17,
+      "correct": 16,
+      "precision": 0.9412
     },
     {
       "threshold": 0.9,
-      "predicted": 7,
-      "correct": 7,
+      "predicted": 15,
+      "correct": 15,
       "precision": 1.0
     },
     {
       "threshold": 0.925,
-      "predicted": 4,
-      "correct": 4,
+      "predicted": 13,
+      "correct": 13,
       "precision": 1.0
     },
     {
       "threshold": 0.95,
-      "predicted": 4,
-      "correct": 4,
+      "predicted": 12,
+      "correct": 12,
       "precision": 1.0
     },
     {
       "threshold": 0.975,
-      "predicted": 1,
-      "correct": 1,
+      "predicted": 8,
+      "correct": 8,
       "precision": 1.0
     }
   ],
-  "dryThreshold": 0.9,
+  "dryThreshold": 0.5,
   "dryOverrideUsed": false,
-  "policy": "Highest validation threshold with \u22655 dry samples and precision \u22650.65; fallback 0.675; class 1 only."
+  "policy": "First scanned threshold (0.50-0.975) with \u22655 dry samples and precision \u22650.80; if unmet, highest curve threshold with \u22655 dry samples and precision \u22650.65; fallback 0.675; class 1 only."
 }
