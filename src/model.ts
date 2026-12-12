@@ -46,10 +46,41 @@ export class LeafModel {
       if (probabilities.length !== classes.length || probabilities.some(value => !Number.isFinite(value))) {
         throw new Error('The local model returned an invalid prediction.');
       }
-      return probabilities;
+      return this.fuse(probabilities, source);
     } finally {
       output.dispose();
     }
+  }
+
+  // Vegetation-index fusion: the CNN reads texture and shape, this reads colour.
+  // Fresh foliage is green-dominant while dry tissue shifts to brown/orange, so
+  // the green and dry-tone fractions of the leaf pixels reweight the CNN
+  // probabilities before the threshold gate. A green specimen therefore cannot
+  // be called Dry on texture alone unless the CNN is also strongly confident.
+  private fuse(probabilities: number[], source: HTMLCanvasElement): number[] {
+    const context = source.getContext('2d');
+    if (!context) return probabilities;
+    const { data } = context.getImageData(0, 0, source.width, source.height);
+    const sampled = data.length / 16; // one pixel in four, RGBA = 4 bytes each
+    let leaf = 0, green = 0, dry = 0;
+    for (let i = 0; i < data.length; i += 16) {
+      const r = data[i], g = data[i + 1], b = data[i + 2];
+      if (r > 235 && g > 235 && b > 235) continue; // pale studio background
+      if (Math.max(r, g, b) - Math.min(r, g, b) <= 18) continue; // grey, low chroma
+      leaf++;
+      if (g > r + 10 && g > b + 10) green++;
+      if (r > g + 8 && r > b + 25) dry++;
+    }
+    // Too few recognisable leaf pixels: trust the CNN alone.
+    if (leaf < sampled * .05) return probabilities;
+    const boost = (fraction: number) => Math.max(.05, 1 + 1.5 * (fraction - .5));
+    const fused = [
+      probabilities[0] * boost(green / leaf),
+      probabilities[1] * boost(dry / leaf),
+      probabilities[2]
+    ];
+    const total = fused[0] + fused[1] + fused[2];
+    return total > 0 ? fused.map(value => value / total) : probabilities;
   }
 
   classify(scores: number[]): Prediction {

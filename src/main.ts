@@ -47,6 +47,7 @@ class App {
   readonly prediction = signal<Prediction | null>(null);
   readonly live = signal(false);
   readonly busy = signal(false);
+  readonly scanning = signal(false);
   readonly saving = signal(false);
   readonly cameraCount = signal(0);
   readonly guideSize = signal(0);
@@ -214,11 +215,19 @@ class App {
     }
   }
 
-  private frame(source: CanvasImageSource, width: number, height: number, fraction = 1) {
+  private frame(source: CanvasImageSource, width: number, height: number, fraction = 0) {
     const canvas = document.createElement('canvas');
     canvas.width = canvas.height = 384;
-    const size = Math.min(width, height) * fraction;
-    canvas.getContext('2d')!.drawImage(source, (width - size) / 2, (height - size) / 2, size, size, 0, 0, 384, 384);
+    const ctx = canvas.getContext('2d')!;
+    if (fraction > 0) {
+      // Live scan: centre crop at the guide fraction so framing matches the on-screen box.
+      const size = Math.min(width, height) * fraction;
+      ctx.drawImage(source, (width - size) / 2, (height - size) / 2, size, size, 0, 0, 384, 384);
+    } else {
+      // Uploads: stretch the whole photo into the frame, matching how training
+      // squashes full images — a centre crop would zoom into blade texture.
+      ctx.drawImage(source, 0, 0, width, height, 0, 0, 384, 384);
+    }
     return canvas;
   }
 
@@ -266,6 +275,7 @@ class App {
       const canvas = this.frame(image, image.naturalWidth, image.naturalHeight);
       this.preview.set(canvas.toDataURL('image/jpeg', .88));
       if (!await this.modelReady || run !== this.run) return;
+      this.scanning.set(true);
       const prediction = this.model.classify(await this.model.predict(canvas));
       if (run !== this.run) return;
       this.lastFrame = canvas;
@@ -274,7 +284,10 @@ class App {
       if (run === this.run) this.message.set('The photo could not be scanned. Try another JPEG, PNG, or WebP image.');
     } finally {
       URL.revokeObjectURL(url);
-      if (run === this.run) this.busy.set(false);
+      if (run === this.run) {
+        this.busy.set(false);
+        this.scanning.set(false);
+      }
     }
   }
 

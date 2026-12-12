@@ -39,6 +39,7 @@
             @if (preview()) {<img class="sample" [src]="preview()" alt="Uploaded sample">}
             @if (!live() && !preview()) {<div class="view-empty"><svg class="icon" aria-hidden="true"><use href="icons.svg#camera"/></svg><strong>{{busy() ? 'Preparing preview…' : 'Camera preview'}}</strong><span>Start the camera or upload an image.</span></div>}
             @if (live()) {<div class="guide" [style.width.px]="guideSize()" aria-hidden="true"><i></i><i></i><i></i><i></i></div>}
+            @if (scanning() || live()) {<div class="scan-overlay" aria-hidden="true"><i class="scan-line"></i></div>}
           </div>
           <div class="actions camera-toolbar">
             @if (live()) {

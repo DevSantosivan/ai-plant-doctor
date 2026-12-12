@@ -1,0 +1,1453 @@
+{
+ "bundle": "1.0-faeb32dd33",
+ "thresholds": [
+  0.5,
+  0.5,
+  0.8
+ ],
+ "blendFactor": 1.5,
+ "aggregate": {
+  "dry-test": {
+   "raw": {
+    "healthy": 48,
+    "dry": 41,
+    "notLeaf": 0,
+    "meanHealthy": 0.5197916564711347,
+    "meanDry": 0.4633415654076661
+   },
+   "fused": {
+    "healthy": 46,
+    "dry": 43,
+    "notLeaf": 0,
+    "meanHealthy": 0.4871253765381496,
+    "meanDry": 0.4898833948695846
+   }
+  }
+ },
+ "items": [
+  {
+   "kind": "dry-test",
+   "name": "images/2d3659953fc5546816a7.jpg",
+   "raw": [
+    0.9924,
+    0.0075,
+    0.0002
+   ],
+   "fused": [
+    0.9924,
+    0.0075,
+    0.0002
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/97624a5b6d10b9377061.jpg",
+   "raw": [
+    0.7405,
+    0.2488,
+    0.0108
+   ],
+   "fused": [
+    0.7405,
+    0.2488,
+    0.0108
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/8f8b46a23185a5903a96.jpg",
+   "raw": [
+    0.9855,
+    0.0139,
+    0.0006
+   ],
+   "fused": [
+    0.9855,
+    0.0139,
+    0.0006
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/116a2c9cce734f20d1fd.jpg",
+   "raw": [
+    0.9834,
+    0.0154,
+    0.0013
+   ],
+   "fused": [
+    0.9834,
+    0.0154,
+    0.0013
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/bbf8bfa6fef314ff33af.jpg",
+   "raw": [
+    0.9992,
+    0.0007,
+    0.0001
+   ],
+   "fused": [
+    0.9992,
+    0.0007,
+    0.0001
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/ae8db46edbd11553f807.jpg",
+   "raw": [
+    0.7529,
+    0.2359,
+    0.0111
+   ],
+   "fused": [
+    0.7529,
+    0.2359,
+    0.0111
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/b7ecdc63e78ebe1ac8a9.jpg",
+   "raw": [
+    0.3033,
+    0.445,
+    0.2517
+   ],
+   "fused": [
+    0.1492,
+    0.3557,
+    0.4951
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/a86a53cf50c378d5da40.jpg",
+   "raw": [
+    0.0011,
+    0.9882,
+    0.0107
+   ],
+   "fused": [
+    0.0004,
+    0.9827,
+    0.0169
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/d187a353c590e08d253a.jpg",
+   "raw": [
+    0.7654,
+    0.183,
+    0.0517
+   ],
+   "fused": [
+    0.7654,
+    0.183,
+    0.0517
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/c269e974cf70e54ce24a.jpg",
+   "raw": [
+    0.9974,
+    0.0024,
+    0.0001
+   ],
+   "fused": [
+    0.9846,
+    0.0149,
+    0.0005
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/db2c1f177ce99cd27979.jpg",
+   "raw": [
+    0.8655,
+    0.1323,
+    0.0022
+   ],
+   "fused": [
+    0.5753,
+    0.4188,
+    0.0059
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/9fe0a7462e47024a2231.jpg",
+   "raw": [
+    0.8472,
+    0.1402,
+    0.0126
+   ],
+   "fused": [
+    0.5155,
+    0.4539,
+    0.0306
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/5f8a7ec76ad212ae50d9.jpg",
+   "raw": [
+    0.9793,
+    0.016,
+    0.0047
+   ],
+   "fused": [
+    0.9793,
+    0.016,
+    0.0047
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/52d2618e0c89f636f521.jpg",
+   "raw": [
+    0.8302,
+    0.1546,
+    0.0153
+   ],
+   "fused": [
+    0.8302,
+    0.1546,
+    0.0153
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/8095ca1183f6f3bcedf6.jpg",
+   "raw": [
+    0.6055,
+    0.3882,
+    0.0063
+   ],
+   "fused": [
+    0.6055,
+    0.3882,
+    0.0063
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/d7cd3b319c1bdde413a9.jpg",
+   "raw": [
+    0.0185,
+    0.584,
+    0.3975
+   ],
+   "fused": [
+    0.0185,
+    0.584,
+    0.3975
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/df3e4e31314ff3e36f0e.jpg",
+   "raw": [
+    0.1288,
+    0.8446,
+    0.0266
+   ],
+   "fused": [
+    0.1288,
+    0.8446,
+    0.0266
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/145620eae68958afe3f1.jpg",
+   "raw": [
+    0.6299,
+    0.356,
+    0.0141
+   ],
+   "fused": [
+    0.6299,
+    0.356,
+    0.0141
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/343b47c543dfdaad06e1.jpg",
+   "raw": [
+    0.9866,
+    0.0132,
+    0.0002
+   ],
+   "fused": [
+    0.9866,
+    0.0132,
+    0.0002
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/3aa44c932ae78baa3c36.jpg",
+   "raw": [
+    0.1672,
+    0.8247,
+    0.0081
+   ],
+   "fused": [
+    0.1672,
+    0.8247,
+    0.0081
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/d4459a3cbec317b5dd62.jpg",
+   "raw": [
+    0.0017,
+    0.995,
+    0.0033
+   ],
+   "fused": [
+    0.0006,
+    0.9948,
+    0.0046
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/ec547157171bfcaed600.jpg",
+   "raw": [
+    0.9032,
+    0.085,
+    0.0118
+   ],
+   "fused": [
+    0.6471,
+    0.319,
+    0.0339
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/0fdf76570c6e1b684265.jpg",
+   "raw": [
+    0.9982,
+    0.0017,
+    0.0002
+   ],
+   "fused": [
+    0.9982,
+    0.0017,
+    0.0002
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/7441a0c09b81e47ee16c.jpg",
+   "raw": [
+    0.9828,
+    0.0157,
+    0.0015
+   ],
+   "fused": [
+    0.9828,
+    0.0157,
+    0.0015
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/0e8b4da85bb25ae208f1.jpg",
+   "raw": [
+    0.7476,
+    0.2499,
+    0.0025
+   ],
+   "fused": [
+    0.3684,
+    0.6266,
+    0.005
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/41519649f283abac5668.jpg",
+   "raw": [
+    0.1651,
+    0.8223,
+    0.0126
+   ],
+   "fused": [
+    0.031,
+    0.9596,
+    0.0095
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/b65466b0eedf5ea22db3.jpg",
+   "raw": [
+    0.9854,
+    0.014,
+    0.0006
+   ],
+   "fused": [
+    0.9854,
+    0.014,
+    0.0006
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/9fe64eeae0b4942d855a.jpg",
+   "raw": [
+    0.1893,
+    0.8046,
+    0.0061
+   ],
+   "fused": [
+    0.0383,
+    0.9568,
+    0.0049
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/40fee4dae6ef5dfcbdfb.jpg",
+   "raw": [
+    0.9233,
+    0.0706,
+    0.0061
+   ],
+   "fused": [
+    0.9233,
+    0.0706,
+    0.0061
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/840c7700435933303c17.jpg",
+   "raw": [
+    0.9949,
+    0.0049,
+    0.0002
+   ],
+   "fused": [
+    0.9949,
+    0.0049,
+    0.0002
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/42963e6613d5bcf0fa5b.jpg",
+   "raw": [
+    0.999,
+    0.0009,
+    0.0001
+   ],
+   "fused": [
+    0.999,
+    0.0009,
+    0.0001
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/cc129200b62bad544bc0.jpg",
+   "raw": [
+    0.9968,
+    0.0032,
+    0
+   ],
+   "fused": [
+    0.9968,
+    0.0032,
+    0
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/c95119c66a1a79ec15e3.jpg",
+   "raw": [
+    0.0318,
+    0.8925,
+    0.0757
+   ],
+   "fused": [
+    0.0073,
+    0.9231,
+    0.0696
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/5d49bdab9662868ff6d1.jpg",
+   "raw": [
+    0.9868,
+    0.0117,
+    0.0015
+   ],
+   "fused": [
+    0.9432,
+    0.0511,
+    0.0057
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/191da233eddf12bc9289.jpg",
+   "raw": [
+    0.9668,
+    0.0275,
+    0.0056
+   ],
+   "fused": [
+    0.8617,
+    0.1182,
+    0.0201
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/aa44ad23d4133705641c.jpg",
+   "raw": [
+    0.7758,
+    0.2161,
+    0.0082
+   ],
+   "fused": [
+    0.42,
+    0.5622,
+    0.0177
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/91785feba961d3b9ae9d.jpg",
+   "raw": [
+    0.9091,
+    0.0897,
+    0.0012
+   ],
+   "fused": [
+    0.9091,
+    0.0897,
+    0.0012
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/8cd7a7b81568c0ac9793.jpg",
+   "raw": [
+    0.9768,
+    0.0191,
+    0.0041
+   ],
+   "fused": [
+    0.92,
+    0.0645,
+    0.0154
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/3b437d366127b7a61e21.jpg",
+   "raw": [
+    0.3171,
+    0.6542,
+    0.0286
+   ],
+   "fused": [
+    0.0997,
+    0.8642,
+    0.036
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/c3f14f9a6be30ef47618.jpg",
+   "raw": [
+    0.9945,
+    0.0047,
+    0.0008
+   ],
+   "fused": [
+    0.9945,
+    0.0047,
+    0.0008
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/094c587e652a77435dc9.jpg",
+   "raw": [
+    0.9812,
+    0.0187,
+    0.0002
+   ],
+   "fused": [
+    0.9812,
+    0.0187,
+    0.0002
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/817a6d946b4f9fef27b3.jpg",
+   "raw": [
+    0.9985,
+    0.0015,
+    0
+   ],
+   "fused": [
+    0.9985,
+    0.0015,
+    0
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/5bc88a23513f634bca91.jpg",
+   "raw": [
+    0.7638,
+    0.2265,
+    0.0097
+   ],
+   "fused": [
+    0.7638,
+    0.2265,
+    0.0097
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/fbd972c1a1d8c6893e72.jpg",
+   "raw": [
+    0.2752,
+    0.722,
+    0.0028
+   ],
+   "fused": [
+    0.2752,
+    0.722,
+    0.0028
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/0c359c98c2c96e2b0e87.jpg",
+   "raw": [
+    0.8838,
+    0.1084,
+    0.0078
+   ],
+   "fused": [
+    0.8838,
+    0.1084,
+    0.0078
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/888c48092a1959620689.jpg",
+   "raw": [
+    0.9629,
+    0.0356,
+    0.0015
+   ],
+   "fused": [
+    0.9629,
+    0.0356,
+    0.0015
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/4c27a326c2992dd81249.jpg",
+   "raw": [
+    0.8056,
+    0.1846,
+    0.0099
+   ],
+   "fused": [
+    0.8056,
+    0.1846,
+    0.0099
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/370c25d1a0ee3b630f8c.jpg",
+   "raw": [
+    0.7819,
+    0.2087,
+    0.0093
+   ],
+   "fused": [
+    0.392,
+    0.5893,
+    0.0187
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/99ceb43785de7cb2d0c4.jpg",
+   "raw": [
+    0.993,
+    0.0066,
+    0.0004
+   ],
+   "fused": [
+    0.993,
+    0.0066,
+    0.0004
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/6a97471d7f47fd7fcb96.jpg",
+   "raw": [
+    0.0312,
+    0.82,
+    0.1488
+   ],
+   "fused": [
+    0.0094,
+    0.8105,
+    0.1801
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/13f8a05f85ec17cbf5c7.jpg",
+   "raw": [
+    0.9863,
+    0.013,
+    0.0007
+   ],
+   "fused": [
+    0.9863,
+    0.013,
+    0.0007
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/d56f5198a2516912c3bc.jpg",
+   "raw": [
+    0.9805,
+    0.0187,
+    0.0008
+   ],
+   "fused": [
+    0.9805,
+    0.0187,
+    0.0008
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/820fceb68893d96d1eb9.jpg",
+   "raw": [
+    0.981,
+    0.0187,
+    0.0003
+   ],
+   "fused": [
+    0.981,
+    0.0187,
+    0.0003
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/cb9c3eca9195458c4f84.jpg",
+   "raw": [
+    0.963,
+    0.0359,
+    0.0012
+   ],
+   "fused": [
+    0.963,
+    0.0359,
+    0.0012
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/d133e5810e05eb1bc73d.jpg",
+   "raw": [
+    0.4059,
+    0.5744,
+    0.0197
+   ],
+   "fused": [
+    0.1673,
+    0.8002,
+    0.0325
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/0122bf6bf9fc1f407d99.jpg",
+   "raw": [
+    0.9884,
+    0.0105,
+    0.0011
+   ],
+   "fused": [
+    0.9884,
+    0.0105,
+    0.0011
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/a62a4c408c99e366398f.jpg",
+   "raw": [
+    0.6445,
+    0.2494,
+    0.1061
+   ],
+   "fused": [
+    0.6445,
+    0.2494,
+    0.1061
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/f1bd59954acb20eee389.jpg",
+   "raw": [
+    0.9811,
+    0.0179,
+    0.0011
+   ],
+   "fused": [
+    0.9811,
+    0.0179,
+    0.0011
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/bf4e8ab63236356dbf82.jpg",
+   "raw": [
+    0.9819,
+    0.0171,
+    0.0009
+   ],
+   "fused": [
+    0.9819,
+    0.0171,
+    0.0009
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/72a0a18801654d5755b8.jpg",
+   "raw": [
+    0.9728,
+    0.0264,
+    0.0008
+   ],
+   "fused": [
+    0.9728,
+    0.0264,
+    0.0008
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/d435ff03c9f9571a6ad1.jpg",
+   "raw": [
+    0.9971,
+    0.0028,
+    0.0001
+   ],
+   "fused": [
+    0.9971,
+    0.0028,
+    0.0001
+   ],
+   "rawLabel": "Healthy Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/aa2e2a92d06d2887140a.jpg",
+   "raw": [
+    0.0025,
+    0.9968,
+    0.0007
+   ],
+   "fused": [
+    0.0035,
+    0.9951,
+    0.0013
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/dc914723ac6230d58df0.jpg",
+   "raw": [
+    0.0002,
+    0.9991,
+    0.0007
+   ],
+   "fused": [
+    0.0006,
+    0.9973,
+    0.0021
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/68540cd9711c7e05d7ca.jpg",
+   "raw": [
+    0.0017,
+    0.9959,
+    0.0024
+   ],
+   "fused": [
+    0.0012,
+    0.9953,
+    0.0036
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/2cdcb18677e5c1f5ed76.jpg",
+   "raw": [
+    0,
+    0.9994,
+    0.0006
+   ],
+   "fused": [
+    0.0001,
+    0.9986,
+    0.0013
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/9788be53033c203da218.jpg",
+   "raw": [
+    0.0027,
+    0.9966,
+    0.0008
+   ],
+   "fused": [
+    0.0038,
+    0.9947,
+    0.0015
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/79b4207fcc49981f1631.jpg",
+   "raw": [
+    0,
+    0.9999,
+    0.0001
+   ],
+   "fused": [
+    0,
+    0.9997,
+    0.0003
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/3e0f29fb7d31102e3eb4.jpg",
+   "raw": [
+    0.0002,
+    0.9998,
+    0.0001
+   ],
+   "fused": [
+    0.0001,
+    0.9998,
+    0.0001
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/135f4030ff615300261e.jpg",
+   "raw": [
+    0.0044,
+    0.9722,
+    0.0234
+   ],
+   "fused": [
+    0.0121,
+    0.9305,
+    0.0573
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/9733d8f5536869fec19d.jpg",
+   "raw": [
+    0.0422,
+    0.8987,
+    0.0591
+   ],
+   "fused": [
+    0.1094,
+    0.7512,
+    0.1394
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/4b498f339025a27ab0cf.jpg",
+   "raw": [
+    0.0001,
+    0.9988,
+    0.0012
+   ],
+   "fused": [
+    0.0001,
+    0.9976,
+    0.0023
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/a270236814af1ed60257.jpg",
+   "raw": [
+    0.0044,
+    0.9932,
+    0.0024
+   ],
+   "fused": [
+    0.0114,
+    0.9805,
+    0.0081
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/11886829c7486e41b9bc.jpg",
+   "raw": [
+    0.0003,
+    0.9974,
+    0.0024
+   ],
+   "fused": [
+    0.0004,
+    0.9953,
+    0.0043
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/38c4b0000a1221795b52.jpg",
+   "raw": [
+    0,
+    0.9999,
+    0.0001
+   ],
+   "fused": [
+    0,
+    0.9999,
+    0.0001
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/6bdf2f2eb9a006aa1905.jpg",
+   "raw": [
+    0.0168,
+    0.9799,
+    0.0033
+   ],
+   "fused": [
+    0.0262,
+    0.9671,
+    0.0068
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/46e6e247d8e8076af4b3.jpg",
+   "raw": [
+    0.0021,
+    0.9942,
+    0.0037
+   ],
+   "fused": [
+    0.0018,
+    0.9934,
+    0.0049
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/999606a2bd03a749ec18.jpg",
+   "raw": [
+    0,
+    1,
+    0
+   ],
+   "fused": [
+    0,
+    0.9999,
+    0.0001
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/1890bf17d951d52578af.jpg",
+   "raw": [
+    0.001,
+    0.9967,
+    0.0023
+   ],
+   "fused": [
+    0.0013,
+    0.9957,
+    0.0029
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/40ee983a944133e9db81.jpg",
+   "raw": [
+    0.0004,
+    0.9961,
+    0.0034
+   ],
+   "fused": [
+    0.0007,
+    0.9945,
+    0.0048
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/ef18b64439f159854e3a.jpg",
+   "raw": [
+    0.0006,
+    0.9983,
+    0.0011
+   ],
+   "fused": [
+    0.0012,
+    0.9968,
+    0.002
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/0277442dd6fb98e200d0.jpg",
+   "raw": [
+    0,
+    0.9993,
+    0.0007
+   ],
+   "fused": [
+    0,
+    0.9989,
+    0.0011
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/5572573d85a08009c3f3.jpg",
+   "raw": [
+    0,
+    0.9999,
+    0.0001
+   ],
+   "fused": [
+    0,
+    0.9999,
+    0.0001
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/671a7716830387d2ae01.jpg",
+   "raw": [
+    0.3841,
+    0.5604,
+    0.0555
+   ],
+   "fused": [
+    0.5456,
+    0.3882,
+    0.0662
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Healthy Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/ee0ab52c8a6cba291c20.jpg",
+   "raw": [
+    0.0059,
+    0.9908,
+    0.0033
+   ],
+   "fused": [
+    0.0024,
+    0.9947,
+    0.0029
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/669e8caa05cf15b98ef8.jpg",
+   "raw": [
+    0.0023,
+    0.9928,
+    0.0049
+   ],
+   "fused": [
+    0.0076,
+    0.9813,
+    0.0111
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/ebf33c32d32d670ed253.jpg",
+   "raw": [
+    0.0028,
+    0.9952,
+    0.002
+   ],
+   "fused": [
+    0.0016,
+    0.9957,
+    0.0027
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/9c60633cdb99bf666991.jpg",
+   "raw": [
+    0.0007,
+    0.9975,
+    0.0017
+   ],
+   "fused": [
+    0.0012,
+    0.9963,
+    0.0026
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/7a0a320641b6aa0bdc5c.jpg",
+   "raw": [
+    0.0002,
+    0.9986,
+    0.0012
+   ],
+   "fused": [
+    0.0002,
+    0.9979,
+    0.0019
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  },
+  {
+   "kind": "dry-test",
+   "name": "images/53854539a4184d814717.jpg",
+   "raw": [
+    0.0005,
+    0.9954,
+    0.0041
+   ],
+   "fused": [
+    0.001,
+    0.9917,
+    0.0074
+   ],
+   "rawLabel": "Dry/Wilted Leaf",
+   "fusedLabel": "Dry/Wilted Leaf"
+  }
+ ]
+}
