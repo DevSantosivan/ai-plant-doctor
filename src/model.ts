@@ -16,12 +16,14 @@ export class LeafModel {
   private graph?: tf.GraphModel;
 
   async load() {
-    const response = await fetch('model/report.json');
+    // cache:'reload' bypasses the HTTP cache so a fresh build is never shadowed
+    // by an old model bundle on locally served dist folders.
+    const response = await fetch('model/report.json', { cache: 'reload' });
     if (!response.ok) throw new Error('The local model report is missing.');
     const report: Report = await response.json();
     if (report.thresholds.length !== classes.length) throw new Error('Invalid model metadata.');
     await tf.ready();
-    const graph = await tf.loadGraphModel('model/model.json');
+    const graph = await tf.loadGraphModel('model/model.json', { requestInit: { cache: 'reload' } });
     this.graph = graph;
     this.report = report;
   }
