@@ -31,16 +31,23 @@ def rose():
 
 
 def rose_vision():
-    """Natural-light dry and healthy rose close-ups from RoseLeafVision (read by byte range, no full download)."""
+    """Natural-light dry and ALL healthy rose close-ups from RoseLeafVision (read by byte range, no full download).
+    v5: harvest ALL 668 healthy images (was 180 sampled) to fix white-background bias.
+    """
     with open_archive(ROSE_VISION) as archive:
         filenames = archive.namelist()
     rows = []
+    # Dry: keep the 200 sampled for v3/v4
     for folder, label, subtype, cap, seed in [("Dry Leaf", 1, "dry rose leaves (natural light)", 200, 917),
-                                              ("Healthy Leaf", 0, "healthy rose leaves (natural light)", 180, 918)]:
+                                               ("Healthy Leaf", 0, "healthy rose leaves (white bg)", None, 918)]:
         matches = [name for name in filenames
                    if PurePosixPath(name).parent.name == folder
                    and name.lower().endswith((".jpeg", ".jpg", ".png"))]
-        for name in sorted(random.Random(seed).sample(matches, min(cap, len(matches)))):
+        if cap is not None:
+            selected = sorted(random.Random(seed).sample(matches, min(cap, len(matches))))
+        else:
+            selected = sorted(matches)  # v5: ALL healthy
+        for name in selected:
             parent = PurePosixPath(name).parent.name
             rows.append(dict(archive=ROSE_VISION, file=name, label=label,
                              group="rv:" + parent + ":" + PurePosixPath(name).stem,

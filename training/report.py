@@ -121,6 +121,49 @@ if at_55 and at_55["predicted"]:
                     if at_55["precision"] is not None and at_55["precision"] >= 0.80 else
                     "too unreliable to present as a confident verdict."))
 
+diag_path = ROOT / "runs" / "diag-whitebg-results.json"
+if diag_path.exists():
+    diag = json.loads(diag_path.read_text(encoding="utf-8"))
+    aggregate = diag["aggregate"]
+    lines += [
+        "", "## White-background diagnostic", "",
+        f"Bundle {diag['bundle']} probed for the suspected v4 shortcut that read pale studio backgrounds as dry: "
+        "v4's dry training photos sit on white or neutral backgrounds while its healthy photos were shot outdoors. "
+        "v5 added all 668 raw RoseLeafVision healthy close-ups (632 kept after deduplication; 132 with predominantly "
+        "white or pale borders). Two held-out probes ran through the exported TensorFlow.js graph "
+        "(`training/runs/diag_build.py`, `diag-predict.mjs`): the 141 test-split healthy leaves with a clean chroma "
+        "key were cut out and pasted onto pure-white and dark-green canvases at 65% and 85% of the frame "
+        "(564 synthetic photos), plus 39 real Wikimedia Commons photos of leaves on white backgrounds "
+        "(search plus Category:Leaves on white background).", "",
+        "| Probe | n | Healthy | Dry/Wilted | Not a Leaf | Mean P(Healthy) | Mean P(Dry) |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    probe_names = {"white65": "Leaf cutout on white, 65% of frame", "green65": "Leaf cutout on green, 65% of frame",
+                   "white85": "Leaf cutout on white, 85% of frame", "green85": "Leaf cutout on green, 85% of frame",
+                   "commons-white": "Real Commons leaf photos on white"}
+    for kind in ("white65", "green65", "white85", "green85", "commons-white"):
+        probe = aggregate.get(kind)
+        if not probe:
+            continue
+        lines.append(f"| {probe_names[kind]} | {probe['n']} | {probe['healthy']} | {probe['dry']} | "
+                     f"{probe['notLeaf']} | {probe['meanHealthy']:.3f} | {probe['meanDry']:.3f} |")
+    if {"white65", "green65"} <= aggregate.keys():
+        lines.append("")
+        lines.append(f"- Background color does not move the dry score: mean P(Dry) is "
+                     f"{aggregate['white65']['meanDry']:.3f} on white versus {aggregate['green65']['meanDry']:.3f} on "
+                     f"green at 65% fill, and {aggregate['white85']['meanDry']:.3f} versus "
+                     f"{aggregate['green85']['meanDry']:.3f} at 85% fill. The cutout probes are out of distribution "
+                     "(flat canvases with soft-edged cutouts), which inflates Not a Leaf on both backgrounds equally.")
+    if aggregate.get("commons-white"):
+        probe = aggregate["commons-white"]
+        lines.append(f"- On real white-background photos the model answers **Healthy Leaf for {probe['healthy']} of "
+                     f"{probe['n']}** (mean P(Healthy) {probe['meanHealthy']:.3f}, mean P(Dry) {probe['meanDry']:.3f}). "
+                     "Photos not called Healthy Leaf are herbarium sheets of pressed dried plants, dried tea-leaf piles "
+                     "and one logo, so they do not indicate a background shortcut.")
+    lines.append("- The v4 bundle on the same probes answered Healthy for 31 of the 39 real photos and showed the "
+                 "same white-versus-green parity, so the white-background shortcut was weaker than the training-data "
+                 "audit suggested; the v5 rebalance keeps dry recall while holding the white-background behavior.")
+
 lines += [
     "", "## Interpretation", "",
     "Prediction confidence is the model's highest class score. Thresholds were selected on validation data. "

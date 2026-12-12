@@ -1,0 +1,4273 @@
+{
+ "bundle": "1.0-faeb32dd33",
+ "thresholds": [
+  0.5,
+  0.5,
+  0.8
+ ],
+ "aggregate": {
+  "commons-white": {
+   "n": 39,
+   "healthy": 28,
+   "dry": 5,
+   "notLeaf": 6,
+   "meanHealthy": 0.6514619483846801,
+   "meanDry": 0.1867525114898737
+  },
+  "green65": {
+   "n": 141,
+   "healthy": 41,
+   "dry": 38,
+   "notLeaf": 62,
+   "meanHealthy": 0.29792667544861356,
+   "meanDry": 0.3085510947789868
+  },
+  "green85": {
+   "n": 141,
+   "healthy": 48,
+   "dry": 75,
+   "notLeaf": 18,
+   "meanHealthy": 0.37665189313537156,
+   "meanDry": 0.43087514443323016
+  },
+  "white65": {
+   "n": 141,
+   "healthy": 48,
+   "dry": 37,
+   "notLeaf": 56,
+   "meanHealthy": 0.37193064778838436,
+   "meanDry": 0.30801562155276674
+  },
+  "white85": {
+   "n": 141,
+   "healthy": 58,
+   "dry": 78,
+   "notLeaf": 5,
+   "meanHealthy": 0.4533424282280137,
+   "meanDry": 0.43657284551846115
+  }
+ },
+ "items": [
+  {
+   "kind": "white65",
+   "name": "images/2277135e408d80a84cb1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8969618678092957,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/a3ce5a57f7a4687df0ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7549014687538147,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/ddd6d045f4e8e6a4f54e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5828344225883484,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/ac56800c4f0343fb4668.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5679367780685425,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/d89ab6996755b4db00a9.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8368377685546875,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/1d325d63a230b1eb8de3.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8103780150413513,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/cedf38beac0e9430dcf7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999985694885254,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/07370c7425701d95ac11.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.99959796667099,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/cc024eb71f5e9118a52a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9942533373832703,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/744eb74c7b6784eac4e6.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999575614929199,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/830e0b1ad0d829a7c6d3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7717358469963074,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/4323fe110b4261eca97a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9943945407867432,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/bd4b38b343b1df1b00da.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9972941279411316,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/18ff84d8114218fbf9a7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999322891235352,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/9f9611e38ea38407b0bf.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9998534917831421,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/bac881df20bf35aac339.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999532699584961,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/576547c59b2f8db95313.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999973773956299,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/2e5552504e124e92d0c7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999866485595703,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/8e853d5e9bc59c55593c.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999090433120728,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/cccad648bd5e4138c2c8.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.999775230884552,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/dbb97533ee2079866e2f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7042887806892395,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/2bbb525ff454093249fa.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7322270274162292,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/b6af53e4c93a16074e6f.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9984703660011292,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/31e16b1ed56b415e4878.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9340096712112427,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/ca402d1c5e3af4ca9dc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999953508377075,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/a314062040a8addb7306.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999980926513672,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/c49afbab9574fd7aa216.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6843425035476685,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/37420ebd60a895379d72.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999805688858032,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/7f0e5f673f7b010031d2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9998420476913452,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/802cde4ebc34edfc4d79.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9950048327445984,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/f9635ea17b5d165bdcc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.999998927116394,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/58afca17517af89062de.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9995740056037903,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/c89d0b82e6118a646e7e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9383039474487305,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/884a44ec81cd792a89a7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999873638153076,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/3ecd4cd3038a96d1adb7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5707054138183594,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/a0cbc0fc6be2cb63b662.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999892711639404,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/208628e6f4b58a65ccb2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999878406524658,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/2f67a3b53f2d3c4ada40.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999023675918579,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/a908e3e83e6cc82c3cd3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999871253967285,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/1efa9ebfad4f5b41b3ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999693632125854,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/817206ec358e53cc168a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999209642410278,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/f9865f300b0be9a997f7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999951124191284,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/43a98ba9baa290f3abc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.99972003698349,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/6381bdfd573401dabf65.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999604225158691,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/ba01c25803a5151774f2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9892625212669373,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/095064660a90dc2b6abd.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999858140945435,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/8cf19f0c30a1abc2e304.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999918937683105,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/f062eb206e2519bf303d.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999841451644897,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/228642f23d4a81c69426.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999951124191284,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/25afd31d6d83a92fc430.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999997615814209,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/5c5d9afe1c86c22921ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999998807907104,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/46955c1f49fc4a63071a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.9810661673545837,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/7635d1ed600f14e28966.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7789098024368286,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/935682a373527624a6eb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.47938233613967896,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/7b3433f5617876575cb0.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5060818791389465,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/702ead0515ab320955cc.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5324646830558777,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/bbd1472ad50d21c58d32.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5604332685470581,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/05abe7ab2dd8d1760f7c.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.4621856212615967,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/d6780a8c6d6902768992.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.620070219039917,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/7f1dbde8faa67dd3e8eb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5076552629470825,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/87263f458d6b23d46cec.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5663186311721802,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/b672456d7cdb80ac86fb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5414099097251892,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/969560f06b9f678b2a68.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5288702845573425,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/7b0aeb47215d792b89b0.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5977136492729187,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/b974cd034fac7baaac7d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.49112215638160706,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/2026cf1fbf70480b6d50.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5867129564285278,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/5da2c6a88bc7859c882b.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6542704105377197,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/92ccefd819059fa6f717.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5993863344192505,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/a776b9b1998fc78c5156.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.4862772226333618,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/a447a2f0294defd869ab.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5589690804481506,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/245d5f7fe6b89e27ed49.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7289567589759827,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/1a5b7fe4bad4da765847.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7576707005500793,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/a1a25889a6965edb1ab3.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6960516571998596,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/9e2a24c7a1cc588dcf3f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.44034406542778015,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/d16c9c830a96ea034dd7.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.4895903766155243,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/2d649a0701242616c6d7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5257485508918762,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/15ef3240094db19e382f.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.48597967624664307,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/5818066b6bdbc4e76260.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.4881191551685333,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/37fc11504a02572dac12.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5791777968406677,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/c2504210bae8c8786ca7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5006746649742126,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/46bf0f12cd5afd1ec74d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7362068891525269,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/5eb4510d764495a30023.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5970326662063599,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/14f8f2e39352a5d153f2.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6622292399406433,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/07ccf150a4437d9418ce.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5263680815696716,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/0cd66792f73914717954.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.48819488286972046,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/6c14d61c43b7aa3346d6.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5176445841789246,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/8e83522b392f1c58d220.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6152360439300537,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/6d0776b15dc7760ef502.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.4836934208869934,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/2451be1d18a3c0c3da8e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5429303050041199,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/8992f8e5114ee07541ef.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5060582160949707,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/63fa84fdcb97a6a61f9f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.563949465751648,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/bf2ae4594fe2de7696b1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5694981813430786,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/e5f5e56f8ac6d17ac88e.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5985628962516785,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/1afcf9338a0b0527e0b2.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.62046217918396,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/83b40f8118b34c770010.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.49862295389175415,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/a06e6f665b573a13106a.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5805622339248657,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/7b23dba9af156a602e52.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6377472281455994,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/526828500494ebdc70fc.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6134767532348633,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/767c08696171f58408fb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7305747866630554,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/fc27cfbdd618fc37e8d7.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5973225831985474,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/68eed9d8ecf52b218b05.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5221129655838013,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/f3c0fc947abe242c7117.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5322979688644409,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/b1c4426c763ed8a5ab9d.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5258687734603882,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/83681430d3533292dc4d.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.49331051111221313,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/5f58f7067d2842d30ce9.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5013329982757568,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/297245adba84a6c58835.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6587355136871338,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/3c82e8bb9acc3a90ef94.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5814456939697266,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/6b7e994df5b9ad232141.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5410856008529663,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/accdd64b39fc5a17f500.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.4925493597984314,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/f5c4ad024f6baaf13c15.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.4802570641040802,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/1643ba16c3b969f6e826.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6599657535552979,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/691d3ad5706caad268a1.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5622724294662476,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/a2ee1ee4bbe76591abb6.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6352831721305847,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/be837f13c99b3e3bd1e1.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5206052660942078,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/7ae3f1405fd0ab4f15cd.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6060166358947754,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/87a7b74ada47526405fa.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6348311305046082,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/362525795e3ab8795450.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6744239330291748,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/0dfe0919a573b6eaf496.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5027509331703186,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/656649a5188af1f51aac.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5044133067131042,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/4abf43e97e0180706fe6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5060378313064575,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/e633e8929ce6613783bf.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.522540271282196,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/6196d1232c4d1da07d9a.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6089998483657837,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/75e0f46a37b83288b348.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5079862475395203,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/2a319259e48dc7f1a6a4.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5857770442962646,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/3b75713e2fb730b63194.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5365838408470154,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/981e8c5f7d3c325b7846.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.500523567199707,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/c664b0871ebc4aa0a5ea.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.48167985677719116,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/f90dc1627f40f285fdb4.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5527654886245728,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/2bea5d75905a09720c5c.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.490107923746109,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/13598c0f2914e0e8637e.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.547402560710907,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/68b5efc5210737d84d8e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6565271019935608,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/cba0f0aa9a4446287749.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9040544033050537,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/41c6c32b2b1fda012119.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5281393527984619,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/e775acc9a1b654336225.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.4438707232475281,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/49c4f31795752cbe2bda.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.47005894780158997,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/936a9f458a6f67a04034.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.43577101826667786,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/df4a5b3b3ee7416b6ec3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7347466349601746,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/81bf1e5aace2e6d413ea.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.760793924331665,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/28f5235266512022862e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8555968999862671,
+   "accepted": true
+  },
+  {
+   "kind": "white65",
+   "name": "images/beb8bcb07efcdce97f20.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6115077137947083,
+   "accepted": false
+  },
+  {
+   "kind": "white65",
+   "name": "images/d22d044fbb519c756de6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.4645172953605652,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/2277135e408d80a84cb1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8608368635177612,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/a3ce5a57f7a4687df0ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8336827158927917,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/ddd6d045f4e8e6a4f54e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.4976123571395874,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/ac56800c4f0343fb4668.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5032844543457031,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/d89ab6996755b4db00a9.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7565643191337585,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/1d325d63a230b1eb8de3.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8579508662223816,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/cedf38beac0e9430dcf7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999942779541016,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/07370c7425701d95ac11.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9952175617218018,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/cc024eb71f5e9118a52a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9233906865119934,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/744eb74c7b6784eac4e6.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.99991774559021,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/830e0b1ad0d829a7c6d3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9636378288269043,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/4323fe110b4261eca97a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.997757613658905,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/bd4b38b343b1df1b00da.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8842994570732117,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/18ff84d8114218fbf9a7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9989684820175171,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/9f9611e38ea38407b0bf.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9997214674949646,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/bac881df20bf35aac339.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.999990701675415,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/576547c59b2f8db95313.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999982118606567,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/2e5552504e124e92d0c7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999973773956299,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/8e853d5e9bc59c55593c.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9990755319595337,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/cccad648bd5e4138c2c8.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999810457229614,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/dbb97533ee2079866e2f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.9373858571052551,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/2bbb525ff454093249fa.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.844782292842865,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/b6af53e4c93a16074e6f.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.999804675579071,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/31e16b1ed56b415e4878.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8480857610702515,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/ca402d1c5e3af4ca9dc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999879598617554,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/a314062040a8addb7306.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999951124191284,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/c49afbab9574fd7aa216.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6648586392402649,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/37420ebd60a895379d72.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999980926513672,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/7f0e5f673f7b010031d2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9997690320014954,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/802cde4ebc34edfc4d79.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9449172616004944,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/f9635ea17b5d165bdcc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999961853027344,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/58afca17517af89062de.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9983218312263489,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/c89d0b82e6118a646e7e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8830717206001282,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/884a44ec81cd792a89a7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9996638298034668,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/3ecd4cd3038a96d1adb7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.4999004304409027,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/a0cbc0fc6be2cb63b662.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9996985197067261,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/208628e6f4b58a65ccb2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999821186065674,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/2f67a3b53f2d3c4ada40.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999738931655884,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/a908e3e83e6cc82c3cd3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9997432827949524,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/1efa9ebfad4f5b41b3ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999374151229858,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/817206ec358e53cc168a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9932971596717834,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/f9865f300b0be9a997f7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999897480010986,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/43a98ba9baa290f3abc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9995051622390747,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/6381bdfd573401dabf65.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9998852014541626,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/ba01c25803a5151774f2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9790313839912415,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/095064660a90dc2b6abd.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999349117279053,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/8cf19f0c30a1abc2e304.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999947547912598,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/f062eb206e2519bf303d.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9993426203727722,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/228642f23d4a81c69426.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.999984622001648,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/25afd31d6d83a92fc430.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999973773956299,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/5c5d9afe1c86c22921ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9999996423721313,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/46955c1f49fc4a63071a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7874337434768677,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/7635d1ed600f14e28966.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5656927227973938,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/935682a373527624a6eb.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.50495845079422,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/7b3433f5617876575cb0.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5546643137931824,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/702ead0515ab320955cc.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.47743362188339233,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/bbd1472ad50d21c58d32.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5509229302406311,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/05abe7ab2dd8d1760f7c.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.4961020350456238,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/d6780a8c6d6902768992.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.3955342471599579,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/7f1dbde8faa67dd3e8eb.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5222428441047668,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/87263f458d6b23d46cec.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5525816082954407,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/b672456d7cdb80ac86fb.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.46032312512397766,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/969560f06b9f678b2a68.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5241972804069519,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/7b0aeb47215d792b89b0.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5473987460136414,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/b974cd034fac7baaac7d.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.4713381230831146,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/2026cf1fbf70480b6d50.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6346021294593811,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/5da2c6a88bc7859c882b.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7339487075805664,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/92ccefd819059fa6f717.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6402981281280518,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/a776b9b1998fc78c5156.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6271050572395325,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/a447a2f0294defd869ab.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.638542652130127,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/245d5f7fe6b89e27ed49.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7871004343032837,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/1a5b7fe4bad4da765847.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.640584409236908,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/a1a25889a6965edb1ab3.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7182288765907288,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/9e2a24c7a1cc588dcf3f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7985605001449585,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/d16c9c830a96ea034dd7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7981365323066711,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/2d649a0701242616c6d7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7938214540481567,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/15ef3240094db19e382f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8096733093261719,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/5818066b6bdbc4e76260.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.649828314781189,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/37fc11504a02572dac12.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8903719186782837,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/c2504210bae8c8786ca7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.845111072063446,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/46bf0f12cd5afd1ec74d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7906332612037659,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/5eb4510d764495a30023.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7926206588745117,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/14f8f2e39352a5d153f2.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5375707149505615,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/07ccf150a4437d9418ce.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7393433451652527,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/0cd66792f73914717954.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7003785371780396,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/6c14d61c43b7aa3346d6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7958704233169556,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/8e83522b392f1c58d220.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6970739960670471,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/6d0776b15dc7760ef502.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.74655681848526,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/2451be1d18a3c0c3da8e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8287245035171509,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/8992f8e5114ee07541ef.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7702020406723022,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/63fa84fdcb97a6a61f9f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8091043829917908,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/bf2ae4594fe2de7696b1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7778343558311462,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/e5f5e56f8ac6d17ac88e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5028107762336731,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/1afcf9338a0b0527e0b2.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5706647634506226,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/83b40f8118b34c770010.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.43128490447998047,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/a06e6f665b573a13106a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8328391313552856,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/7b23dba9af156a602e52.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7143239378929138,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/526828500494ebdc70fc.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6952556371688843,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/767c08696171f58408fb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5354750156402588,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/fc27cfbdd618fc37e8d7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6698883771896362,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/68eed9d8ecf52b218b05.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6592704653739929,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/f3c0fc947abe242c7117.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.814257025718689,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/b1c4426c763ed8a5ab9d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6835543513298035,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/83681430d3533292dc4d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.631266713142395,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/5f58f7067d2842d30ce9.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7428028583526611,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/297245adba84a6c58835.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7622971534729004,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/3c82e8bb9acc3a90ef94.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7629697322845459,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/6b7e994df5b9ad232141.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7479223012924194,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/accdd64b39fc5a17f500.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7948947548866272,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/f5c4ad024f6baaf13c15.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8419772982597351,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/1643ba16c3b969f6e826.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7762421369552612,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/691d3ad5706caad268a1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7782331705093384,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/a2ee1ee4bbe76591abb6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8120338916778564,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/be837f13c99b3e3bd1e1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.70474773645401,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/7ae3f1405fd0ab4f15cd.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7417111992835999,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/87a7b74ada47526405fa.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7779312133789062,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/362525795e3ab8795450.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7129768133163452,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/0dfe0919a573b6eaf496.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6481561660766602,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/656649a5188af1f51aac.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6527138352394104,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/4abf43e97e0180706fe6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8374832272529602,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/e633e8929ce6613783bf.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.652016818523407,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/6196d1232c4d1da07d9a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7823837399482727,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/75e0f46a37b83288b348.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6459895968437195,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/2a319259e48dc7f1a6a4.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6473449468612671,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/3b75713e2fb730b63194.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5838996171951294,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/981e8c5f7d3c325b7846.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7379197478294373,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/c664b0871ebc4aa0a5ea.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7757850289344788,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/f90dc1627f40f285fdb4.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7973747253417969,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/2bea5d75905a09720c5c.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5579925179481506,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/13598c0f2914e0e8637e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5860908031463623,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/68b5efc5210737d84d8e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9448577761650085,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/cba0f0aa9a4446287749.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9877354502677917,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/41c6c32b2b1fda012119.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7643532752990723,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/e775acc9a1b654336225.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8426074385643005,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/49c4f31795752cbe2bda.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9669140577316284,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/936a9f458a6f67a04034.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7673383951187134,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/df4a5b3b3ee7416b6ec3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8304315209388733,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/81bf1e5aace2e6d413ea.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9478982090950012,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/28f5235266512022862e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.990505039691925,
+   "accepted": true
+  },
+  {
+   "kind": "white85",
+   "name": "images/beb8bcb07efcdce97f20.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6502695679664612,
+   "accepted": false
+  },
+  {
+   "kind": "white85",
+   "name": "images/d22d044fbb519c756de6.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5999306440353394,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/2277135e408d80a84cb1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6893897652626038,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/a3ce5a57f7a4687df0ef.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7231945991516113,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/ddd6d045f4e8e6a4f54e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.9659865498542786,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/ac56800c4f0343fb4668.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7280115485191345,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/d89ab6996755b4db00a9.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9895456433296204,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/1d325d63a230b1eb8de3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8941524028778076,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/cedf38beac0e9430dcf7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9718656539916992,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/07370c7425701d95ac11.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9940264225006104,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/cc024eb71f5e9118a52a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7853964567184448,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/744eb74c7b6784eac4e6.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9987205266952515,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/830e0b1ad0d829a7c6d3.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.43145647644996643,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/4323fe110b4261eca97a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.766023576259613,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/bd4b38b343b1df1b00da.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6792001724243164,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/18ff84d8114218fbf9a7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6746189594268799,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/9f9611e38ea38407b0bf.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9919853210449219,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/bac881df20bf35aac339.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9994170665740967,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/576547c59b2f8db95313.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9951037168502808,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/2e5552504e124e92d0c7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9960749745368958,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/8e853d5e9bc59c55593c.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9960339665412903,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/cccad648bd5e4138c2c8.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.959135890007019,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/dbb97533ee2079866e2f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5647172927856445,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/2bbb525ff454093249fa.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6413247585296631,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/b6af53e4c93a16074e6f.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8436282277107239,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/31e16b1ed56b415e4878.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6448381543159485,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/ca402d1c5e3af4ca9dc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9985363483428955,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/a314062040a8addb7306.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9992239475250244,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/c49afbab9574fd7aa216.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5126981735229492,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/37420ebd60a895379d72.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9843883514404297,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/7f0e5f673f7b010031d2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5800642967224121,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/802cde4ebc34edfc4d79.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9848126769065857,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/f9635ea17b5d165bdcc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9994624257087708,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/58afca17517af89062de.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.952359139919281,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/c89d0b82e6118a646e7e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9830528497695923,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/884a44ec81cd792a89a7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9573282599449158,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/3ecd4cd3038a96d1adb7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7735077738761902,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/a0cbc0fc6be2cb63b662.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9994181394577026,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/208628e6f4b58a65ccb2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9407196640968323,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/2f67a3b53f2d3c4ada40.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9989939332008362,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/a908e3e83e6cc82c3cd3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9734058380126953,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/1efa9ebfad4f5b41b3ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.906477689743042,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/817206ec358e53cc168a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.979270339012146,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/f9865f300b0be9a997f7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9963429570198059,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/43a98ba9baa290f3abc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.991844117641449,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/6381bdfd573401dabf65.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9551883935928345,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/ba01c25803a5151774f2.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7819432020187378,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/095064660a90dc2b6abd.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9996881484985352,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/8cf19f0c30a1abc2e304.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9993934631347656,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/f062eb206e2519bf303d.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9987840056419373,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/228642f23d4a81c69426.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9943002462387085,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/25afd31d6d83a92fc430.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.911828875541687,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/5c5d9afe1c86c22921ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9851189255714417,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/46955c1f49fc4a63071a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5296410918235779,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/7635d1ed600f14e28966.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7431353330612183,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/935682a373527624a6eb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6592822670936584,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/7b3433f5617876575cb0.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7715140581130981,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/702ead0515ab320955cc.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5041053891181946,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/bbd1472ad50d21c58d32.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7342180609703064,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/05abe7ab2dd8d1760f7c.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.74534672498703,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/d6780a8c6d6902768992.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5580826997756958,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/7f1dbde8faa67dd3e8eb.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6530470252037048,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/87263f458d6b23d46cec.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6034802794456482,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/b672456d7cdb80ac86fb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5059996247291565,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/969560f06b9f678b2a68.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7876245379447937,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/7b0aeb47215d792b89b0.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5267788767814636,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/b974cd034fac7baaac7d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5229476094245911,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/2026cf1fbf70480b6d50.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6831795573234558,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/5da2c6a88bc7859c882b.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5368406176567078,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/92ccefd819059fa6f717.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5373752117156982,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/a776b9b1998fc78c5156.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5321252942085266,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/a447a2f0294defd869ab.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8715247511863708,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/245d5f7fe6b89e27ed49.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6763317584991455,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/1a5b7fe4bad4da765847.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7103632688522339,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/a1a25889a6965edb1ab3.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5556089878082275,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/9e2a24c7a1cc588dcf3f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5730969309806824,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/d16c9c830a96ea034dd7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7747907638549805,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/2d649a0701242616c6d7.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7188692688941956,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/15ef3240094db19e382f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5590953230857849,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/5818066b6bdbc4e76260.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6117380857467651,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/37fc11504a02572dac12.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6323434710502625,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/c2504210bae8c8786ca7.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8815112113952637,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/46bf0f12cd5afd1ec74d.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6097457408905029,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/5eb4510d764495a30023.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5643370747566223,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/14f8f2e39352a5d153f2.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.9277325868606567,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/07ccf150a4437d9418ce.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7509411573410034,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/0cd66792f73914717954.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7673347592353821,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/6c14d61c43b7aa3346d6.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8945881128311157,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/8e83522b392f1c58d220.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.902705192565918,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/6d0776b15dc7760ef502.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8276712894439697,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/2451be1d18a3c0c3da8e.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.9130325317382812,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/8992f8e5114ee07541ef.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8053343892097473,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/63fa84fdcb97a6a61f9f.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.9147462248802185,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/bf2ae4594fe2de7696b1.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8501408100128174,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/e5f5e56f8ac6d17ac88e.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.9428371787071228,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/1afcf9338a0b0527e0b2.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8499179482460022,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/83b40f8118b34c770010.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.9372592568397522,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/a06e6f665b573a13106a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7786078453063965,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/7b23dba9af156a602e52.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5145536065101624,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/526828500494ebdc70fc.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6154683828353882,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/767c08696171f58408fb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6787009835243225,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/fc27cfbdd618fc37e8d7.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6490874290466309,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/68eed9d8ecf52b218b05.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7381122708320618,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/f3c0fc947abe242c7117.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5518704056739807,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/b1c4426c763ed8a5ab9d.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.880169689655304,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/83681430d3533292dc4d.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7416977882385254,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/5f58f7067d2842d30ce9.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7830400466918945,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/297245adba84a6c58835.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8601085543632507,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/3c82e8bb9acc3a90ef94.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8922897577285767,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/6b7e994df5b9ad232141.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8005059957504272,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/accdd64b39fc5a17f500.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7259880304336548,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/f5c4ad024f6baaf13c15.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.812225878238678,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/1643ba16c3b969f6e826.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8635450601577759,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/691d3ad5706caad268a1.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5689038634300232,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/a2ee1ee4bbe76591abb6.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6480962038040161,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/be837f13c99b3e3bd1e1.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6415892839431763,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/7ae3f1405fd0ab4f15cd.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6844026446342468,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/87a7b74ada47526405fa.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6221930980682373,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/362525795e3ab8795450.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7430233955383301,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/0dfe0919a573b6eaf496.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7535207271575928,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/656649a5188af1f51aac.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6210542917251587,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/4abf43e97e0180706fe6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5329427719116211,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/e633e8929ce6613783bf.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5839455723762512,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/6196d1232c4d1da07d9a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5548739433288574,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/75e0f46a37b83288b348.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5692898631095886,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/2a319259e48dc7f1a6a4.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6295655369758606,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/3b75713e2fb730b63194.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6998116374015808,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/981e8c5f7d3c325b7846.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5384240746498108,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/c664b0871ebc4aa0a5ea.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5545263290405273,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/f90dc1627f40f285fdb4.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7993527054786682,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/2bea5d75905a09720c5c.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6189546585083008,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/13598c0f2914e0e8637e.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5394861698150635,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/68b5efc5210737d84d8e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.49012047052383423,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/cba0f0aa9a4446287749.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6596907377243042,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/41c6c32b2b1fda012119.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.638674259185791,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/e775acc9a1b654336225.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7307610511779785,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/49c4f31795752cbe2bda.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7698138952255249,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/936a9f458a6f67a04034.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5263044834136963,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/df4a5b3b3ee7416b6ec3.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.640387773513794,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/81bf1e5aace2e6d413ea.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5834102034568787,
+   "accepted": false
+  },
+  {
+   "kind": "green65",
+   "name": "images/28f5235266512022862e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.9503283500671387,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/beb8bcb07efcdce97f20.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8930153846740723,
+   "accepted": true
+  },
+  {
+   "kind": "green65",
+   "name": "images/d22d044fbb519c756de6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5144906640052795,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/2277135e408d80a84cb1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.9599618911743164,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a3ce5a57f7a4687df0ef.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8504682183265686,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/ddd6d045f4e8e6a4f54e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8820173740386963,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/ac56800c4f0343fb4668.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8485144972801208,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/d89ab6996755b4db00a9.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9499180912971497,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/1d325d63a230b1eb8de3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6795849800109863,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/cedf38beac0e9430dcf7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9975448250770569,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/07370c7425701d95ac11.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5759576559066772,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/cc024eb71f5e9118a52a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.49789851903915405,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/744eb74c7b6784eac4e6.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9961550831794739,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/830e0b1ad0d829a7c6d3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6667293310165405,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/4323fe110b4261eca97a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6462515592575073,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/bd4b38b343b1df1b00da.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.47164827585220337,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/18ff84d8114218fbf9a7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5334665775299072,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/9f9611e38ea38407b0bf.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.986646294593811,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/bac881df20bf35aac339.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9879008531570435,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/576547c59b2f8db95313.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9830607771873474,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/2e5552504e124e92d0c7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9969785213470459,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/8e853d5e9bc59c55593c.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7273756861686707,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/cccad648bd5e4138c2c8.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9914660453796387,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/dbb97533ee2079866e2f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7891560196876526,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/2bbb525ff454093249fa.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7001833319664001,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/b6af53e4c93a16074e6f.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5594706535339355,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/31e16b1ed56b415e4878.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.9900240302085876,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/ca402d1c5e3af4ca9dc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9997221827507019,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a314062040a8addb7306.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9992333650588989,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/c49afbab9574fd7aa216.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.49613499641418457,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/37420ebd60a895379d72.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.988222062587738,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/7f0e5f673f7b010031d2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9891402721405029,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/802cde4ebc34edfc4d79.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5715236663818359,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/f9635ea17b5d165bdcc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9887608885765076,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/58afca17517af89062de.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8749933242797852,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/c89d0b82e6118a646e7e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9112682342529297,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/884a44ec81cd792a89a7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9936370849609375,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/3ecd4cd3038a96d1adb7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9136285781860352,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a0cbc0fc6be2cb63b662.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9635617733001709,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/208628e6f4b58a65ccb2.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9316027760505676,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/2f67a3b53f2d3c4ada40.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9986720085144043,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a908e3e83e6cc82c3cd3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9082736372947693,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/1efa9ebfad4f5b41b3ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.84392911195755,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/817206ec358e53cc168a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8724144101142883,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/f9865f300b0be9a997f7.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9928839206695557,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/43a98ba9baa290f3abc4.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9809145927429199,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/6381bdfd573401dabf65.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.943040668964386,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/ba01c25803a5151774f2.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8514521718025208,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/095064660a90dc2b6abd.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9990963935852051,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/8cf19f0c30a1abc2e304.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9973580241203308,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/f062eb206e2519bf303d.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9939936995506287,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/228642f23d4a81c69426.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9773435592651367,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/25afd31d6d83a92fc430.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.985246479511261,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/5c5d9afe1c86c22921ef.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9962952733039856,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/46955c1f49fc4a63071a.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5217830538749695,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/7635d1ed600f14e28966.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.8770720958709717,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/935682a373527624a6eb.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6488683223724365,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/7b3433f5617876575cb0.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.613063395023346,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/702ead0515ab320955cc.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7926950454711914,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/bbd1472ad50d21c58d32.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7615963220596313,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/05abe7ab2dd8d1760f7c.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8374888896942139,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/d6780a8c6d6902768992.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5575183033943176,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/7f1dbde8faa67dd3e8eb.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6810485124588013,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/87263f458d6b23d46cec.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.4485715925693512,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/b672456d7cdb80ac86fb.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.45456942915916443,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/969560f06b9f678b2a68.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6212862133979797,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/7b0aeb47215d792b89b0.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.3816511332988739,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/b974cd034fac7baaac7d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.47195374965667725,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/2026cf1fbf70480b6d50.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.786250650882721,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/5da2c6a88bc7859c882b.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.46114298701286316,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/92ccefd819059fa6f717.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.658271849155426,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a776b9b1998fc78c5156.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7186097502708435,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a447a2f0294defd869ab.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.48226243257522583,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/245d5f7fe6b89e27ed49.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7539401650428772,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/1a5b7fe4bad4da765847.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7935671806335449,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a1a25889a6965edb1ab3.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7398478984832764,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/9e2a24c7a1cc588dcf3f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8600340485572815,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/d16c9c830a96ea034dd7.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6520895957946777,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/2d649a0701242616c6d7.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5613813996315002,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/15ef3240094db19e382f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7693078517913818,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/5818066b6bdbc4e76260.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.4848000109195709,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/37fc11504a02572dac12.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6722474694252014,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/c2504210bae8c8786ca7.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6487971544265747,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/46bf0f12cd5afd1ec74d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5120053887367249,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/5eb4510d764495a30023.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5055827498435974,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/14f8f2e39352a5d153f2.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5267096757888794,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/07ccf150a4437d9418ce.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5842264890670776,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/0cd66792f73914717954.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.795331597328186,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/6c14d61c43b7aa3346d6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5488904118537903,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/8e83522b392f1c58d220.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6091228723526001,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/6d0776b15dc7760ef502.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7741661071777344,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/2451be1d18a3c0c3da8e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7271127700805664,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/8992f8e5114ee07541ef.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5522728562355042,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/63fa84fdcb97a6a61f9f.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.825825572013855,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/bf2ae4594fe2de7696b1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6260116100311279,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/e5f5e56f8ac6d17ac88e.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.49156057834625244,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/1afcf9338a0b0527e0b2.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.47718924283981323,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/83b40f8118b34c770010.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.9098970293998718,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a06e6f665b573a13106a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.9166067242622375,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/7b23dba9af156a602e52.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8390290141105652,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/526828500494ebdc70fc.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7000563144683838,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/767c08696171f58408fb.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.49430814385414124,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/fc27cfbdd618fc37e8d7.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5369925498962402,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/68eed9d8ecf52b218b05.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5247613787651062,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/f3c0fc947abe242c7117.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.490054726600647,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/b1c4426c763ed8a5ab9d.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.498181015253067,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/83681430d3533292dc4d.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.553162157535553,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/5f58f7067d2842d30ce9.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5430914759635925,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/297245adba84a6c58835.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6259952187538147,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/3c82e8bb9acc3a90ef94.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.611777663230896,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/6b7e994df5b9ad232141.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6058000326156616,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/accdd64b39fc5a17f500.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7125440835952759,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/f5c4ad024f6baaf13c15.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6434512138366699,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/1643ba16c3b969f6e826.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6720492839813232,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/691d3ad5706caad268a1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7302249670028687,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/a2ee1ee4bbe76591abb6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6814066767692566,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/be837f13c99b3e3bd1e1.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5913545489311218,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/7ae3f1405fd0ab4f15cd.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5971189141273499,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/87a7b74ada47526405fa.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7648729681968689,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/362525795e3ab8795450.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6511892676353455,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/0dfe0919a573b6eaf496.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7050005793571472,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/656649a5188af1f51aac.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8301771283149719,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/4abf43e97e0180706fe6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5910518765449524,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/e633e8929ce6613783bf.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6241838932037354,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/6196d1232c4d1da07d9a.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5562909841537476,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/75e0f46a37b83288b348.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6825008392333984,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/2a319259e48dc7f1a6a4.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.5529749393463135,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/3b75713e2fb730b63194.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7314634323120117,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/981e8c5f7d3c325b7846.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7749446034431458,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/c664b0871ebc4aa0a5ea.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7989584803581238,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/f90dc1627f40f285fdb4.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.6513313055038452,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/2bea5d75905a09720c5c.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.789661169052124,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/13598c0f2914e0e8637e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7233158349990845,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/68b5efc5210737d84d8e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8976995348930359,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/cba0f0aa9a4446287749.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9588271379470825,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/41c6c32b2b1fda012119.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7982726097106934,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/e775acc9a1b654336225.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.3940289318561554,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/49c4f31795752cbe2bda.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9409058094024658,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/936a9f458a6f67a04034.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.7096476554870605,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/df4a5b3b3ee7416b6ec3.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6197827458381653,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/81bf1e5aace2e6d413ea.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8923232555389404,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/28f5235266512022862e.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.886694610118866,
+   "accepted": true
+  },
+  {
+   "kind": "green85",
+   "name": "images/beb8bcb07efcdce97f20.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6825878024101257,
+   "accepted": false
+  },
+  {
+   "kind": "green85",
+   "name": "images/d22d044fbb519c756de6.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.619871199131012,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:Lisc lipy.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.564839243888855,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:Gluecksklee (white background).jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9686887264251709,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:Leaf leaves white background.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.511643648147583,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:Leaf of common tilia.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9969969987869263,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:Maofeng green tea.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.7562075853347778,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:Green mint tea Touareg Damann.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8030505180358887,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:Logo nuevo chile.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.521975040435791,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:Leaves of Liquidambar styraciflua.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5204862356185913,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer platanoides. img-001.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7925479412078857,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer platanoides. img-002.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7732731699943542,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer platanoides. img-015.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.6012197136878967,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year Herbarium Acer ginnala img-009.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7656775116920471,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year Herbarium Acer ginnala img-010.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9850238561630249,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-001.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.8263512253761292,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-003.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8150964975357056,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-002.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9822613000869751,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-005.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.9585201740264893,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-006.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.6753242015838623,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-004.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9390552639961243,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-017.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8318275213241577,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-019.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9540068507194519,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-018.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9637271761894226,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-021.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9176244735717773,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-022.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9942097663879395,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-020.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9809044003486633,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-023.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.8677337765693665,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-024.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9742056131362915,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-025.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9144893288612366,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-026.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.964265763759613,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-027.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.496703565120697,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-030.jpg",
+   "label": "Dry/Wilted Leaf",
+   "confidence": 0.444732666015625,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-029.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.4958242177963257,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-028.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.7888433337211609,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-031.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.5184789896011353,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-033.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.5843895673751831,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-032.jpg",
+   "label": "Not a Leaf",
+   "confidence": 0.4494008421897888,
+   "accepted": false
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-034.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9616948366165161,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-035.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.964209258556366,
+   "accepted": true
+  },
+  {
+   "kind": "commons-white",
+   "name": "File:2020 year. Herbarium. Acer negundo. img-036.jpg",
+   "label": "Healthy Leaf",
+   "confidence": 0.9611131548881531,
+   "accepted": true
+  }
+ ]
+}

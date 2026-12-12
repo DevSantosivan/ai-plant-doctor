@@ -1,152 +1,152 @@
 {
   "automatic": [
-    0.675,
     0.5,
-    0.575
+    0.5,
+    0.8
   ],
   "curve": [
     {
       "threshold": 0.4,
-      "predicted": 52,
-      "correct": 44,
-      "precision": 0.8462
+      "predicted": 77,
+      "correct": 67,
+      "precision": 0.8701
     },
     {
       "threshold": 0.425,
-      "predicted": 52,
-      "correct": 44,
-      "precision": 0.8462
+      "predicted": 77,
+      "correct": 67,
+      "precision": 0.8701
     },
     {
       "threshold": 0.45,
-      "predicted": 50,
-      "correct": 42,
-      "precision": 0.84
+      "predicted": 74,
+      "correct": 65,
+      "precision": 0.8784
     },
     {
       "threshold": 0.475,
-      "predicted": 49,
-      "correct": 41,
-      "precision": 0.8367
+      "predicted": 72,
+      "correct": 63,
+      "precision": 0.875
     },
     {
       "threshold": 0.5,
-      "predicted": 48,
-      "correct": 40,
-      "precision": 0.8333
+      "predicted": 68,
+      "correct": 59,
+      "precision": 0.8676
     },
     {
       "threshold": 0.525,
-      "predicted": 45,
-      "correct": 38,
-      "precision": 0.8444
+      "predicted": 66,
+      "correct": 57,
+      "precision": 0.8636
     },
     {
       "threshold": 0.55,
-      "predicted": 41,
-      "correct": 34,
-      "precision": 0.8293
+      "predicted": 64,
+      "correct": 55,
+      "precision": 0.8594
     },
     {
       "threshold": 0.575,
-      "predicted": 40,
-      "correct": 33,
-      "precision": 0.825
+      "predicted": 61,
+      "correct": 53,
+      "precision": 0.8689
     },
     {
       "threshold": 0.6,
-      "predicted": 38,
-      "correct": 31,
-      "precision": 0.8158
+      "predicted": 58,
+      "correct": 50,
+      "precision": 0.8621
     },
     {
       "threshold": 0.625,
-      "predicted": 37,
-      "correct": 31,
-      "precision": 0.8378
+      "predicted": 55,
+      "correct": 47,
+      "precision": 0.8545
     },
     {
       "threshold": 0.65,
-      "predicted": 36,
-      "correct": 31,
-      "precision": 0.8611
+      "predicted": 52,
+      "correct": 45,
+      "precision": 0.8654
     },
     {
       "threshold": 0.675,
-      "predicted": 34,
-      "correct": 30,
-      "precision": 0.8824
+      "predicted": 45,
+      "correct": 39,
+      "precision": 0.8667
     },
     {
       "threshold": 0.7,
-      "predicted": 33,
-      "correct": 30,
-      "precision": 0.9091
+      "predicted": 41,
+      "correct": 37,
+      "precision": 0.9024
     },
     {
       "threshold": 0.725,
+      "predicted": 39,
+      "correct": 35,
+      "precision": 0.8974
+    },
+    {
+      "threshold": 0.75,
+      "predicted": 35,
+      "correct": 32,
+      "precision": 0.9143
+    },
+    {
+      "threshold": 0.775,
+      "predicted": 34,
+      "correct": 31,
+      "precision": 0.9118
+    },
+    {
+      "threshold": 0.8,
       "predicted": 33,
       "correct": 30,
       "precision": 0.9091
     },
     {
-      "threshold": 0.75,
-      "predicted": 29,
-      "correct": 27,
-      "precision": 0.931
-    },
-    {
-      "threshold": 0.775,
-      "predicted": 28,
-      "correct": 26,
-      "precision": 0.9286
-    },
-    {
-      "threshold": 0.8,
-      "predicted": 27,
-      "correct": 26,
-      "precision": 0.963
-    },
-    {
       "threshold": 0.825,
-      "predicted": 23,
-      "correct": 22,
-      "precision": 0.9565
+      "predicted": 32,
+      "correct": 30,
+      "precision": 0.9375
     },
     {
       "threshold": 0.85,
-      "predicted": 17,
-      "correct": 16,
-      "precision": 0.9412
+      "predicted": 30,
+      "correct": 29,
+      "precision": 0.9667
     },
     {
       "threshold": 0.875,
-      "predicted": 17,
-      "correct": 16,
-      "precision": 0.9412
+      "predicted": 28,
+      "correct": 28,
+      "precision": 1.0
     },
     {
       "threshold": 0.9,
-      "predicted": 15,
-      "correct": 15,
+      "predicted": 27,
+      "correct": 27,
       "precision": 1.0
     },
     {
       "threshold": 0.925,
-      "predicted": 13,
-      "correct": 13,
+      "predicted": 27,
+      "correct": 27,
       "precision": 1.0
     },
     {
       "threshold": 0.95,
-      "predicted": 12,
-      "correct": 12,
+      "predicted": 26,
+      "correct": 26,
       "precision": 1.0
     },
     {
       "threshold": 0.975,
-      "predicted": 8,
-      "correct": 8,
+      "predicted": 23,
+      "correct": 23,
       "precision": 1.0
     }
   ],

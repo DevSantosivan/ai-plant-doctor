@@ -1,60 +1,60 @@
 {
-  "version": "1.0-31a461c6ce",
+  "version": "1.0-faeb32dd33",
   "architecture": "MobileNetV3-Small + 3-class softmax",
-  "size": 4112738,
+  "size": 4112736,
   "input": 128,
   "thresholds": [
-    0.675,
     0.5,
-    0.575
+    0.5,
+    0.8
   ],
-  "accuracy": 0.7622377622377622,
-  "grayscaleAccuracy": 0.6993006993006993,
+  "accuracy": 0.7727272727272727,
+  "grayscaleAccuracy": 0.7167832167832168,
   "confusion": [
     [
-      148,
-      3,
+      146,
+      5,
       0
     ],
     [
-      50,
-      39,
+      48,
+      41,
       0
     ],
     [
       3,
-      12,
-      31
+      9,
+      34
     ]
   ],
-  "coverage": 0.8076923076923077,
-  "acceptedAccuracy": 0.7402597402597403,
+  "coverage": 0.958041958041958,
+  "acceptedAccuracy": 0.7737226277372263,
   "classes": [
     {
       "label": "Healthy Leaf",
-      "precision": 0.736318407960199,
-      "recall": 0.9801324503311258,
-      "f1": 0.8409090909090909,
+      "precision": 0.7411167512690355,
+      "recall": 0.9668874172185431,
+      "f1": 0.8390804597701149,
       "support": 151
     },
     {
       "label": "Dry/Wilted Leaf",
-      "precision": 0.7222222222222222,
-      "recall": 0.43820224719101125,
-      "f1": 0.5454545454545454,
+      "precision": 0.7454545454545455,
+      "recall": 0.4606741573033708,
+      "f1": 0.5694444444444444,
       "support": 89
     },
     {
       "label": "Not a Leaf",
       "precision": 1.0,
-      "recall": 0.6739130434782609,
-      "f1": 0.8051948051948052,
+      "recall": 0.7391304347826086,
+      "f1": 0.85,
       "support": 46
     }
   ],
   "counts": {
     "train": [
-      1108,
+      1563,
       1159,
       322
     ],
