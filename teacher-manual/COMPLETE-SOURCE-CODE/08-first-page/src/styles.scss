@@ -1,0 +1,4 @@
+body { margin: 0; background: #f7f8f5; color: #17251e; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 54rem; padding: 2rem 1rem; margin: auto; }
+button { padding: .6rem 1rem; background: #174a36; color: white; border: 0; border-radius: .3rem; font: inherit; cursor: pointer; }
+button:focus-visible { outline: 2px solid #174a36; outline-offset: 3px; }

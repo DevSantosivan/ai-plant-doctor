@@ -1,0 +1,14 @@
+<main>
+  <h1>AI Plant Doctor</h1>
+  <p role="status">{{ status() }}</p>
+  <video #video autoplay playsinline muted [hidden]="!active()" aria-label="Camera preview"></video>
+  <div class="controls">
+    <button (click)="start()" [disabled]="busy() || active()">Start camera</button>
+    <button (click)="stop()" [disabled]="!active() || busy()">Stop camera</button>
+    <button (click)="snapshot()" [disabled]="!active() || status() !== 'Model ready'">Scan one frame</button>
+    <label>Upload image <input type="file" accept="image/*" (change)="upload($event)" [disabled]="status() !== 'Model ready' || busy()"></label>
+  </div>
+  @if (preview(); as image) { <img [src]="image" alt="Classified square"> }
+  @if (prediction(); as result) { <p role="status">{{ result.label }} · {{ result.confidence | percent:'1.0-1' }}</p> }
+  <p role="status">{{ message() }}</p>
+</main>

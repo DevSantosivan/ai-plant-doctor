@@ -20,6 +20,7 @@ from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parent / "data"
 MED = "https://data.mendeley.com/public-files/datasets/89rfgtxbdc/files/43fc7b1c-1de1-4ae5-9b89-50634863667a/file_downloaded"
+TOMATO = "https://www.kaggle.com/api/v1/datasets/download/paulrosero/tomato-leaf-illness-detection"
 SUN = "https://data.mendeley.com/public-files/datasets/c5mxmfmprt/files/fc044597-72fb-49c2-b3eb-c9eb78253f33/file_downloaded"
 SOY = "https://zenodo.org/api/records/8256382/files/"
 SOY_ARCHIVE = SOY + "full_data.zip/content"
@@ -88,10 +89,13 @@ def get(url, **kwargs):
     return response
 
 
+ARCHIVE_CACHE = {SOY_ARCHIVE: "soy.zip", TOMATO: "tomato.zip"}
+
+
 def open_archive(url):
-    local = ROOT / "soy.zip"
-    if url == SOY_ARCHIVE and local.exists():
-        return ZipFile(local)
+    cache = ARCHIVE_CACHE.get(url)
+    if cache and (ROOT / cache).exists():
+        return ZipFile(ROOT / cache)
     return ZipFile(RemoteArchive(url))
 
 
@@ -119,6 +123,26 @@ def medicinal():
                              subtype="dry leaves" if label else "healthy leaves", source="Mendeley 89rfgtxbdc v1",
                              license="CC BY 4.0", attribution="Hossan, Sagor, Hasan and Assaduzzaman"))
     return rows
+
+
+def tomato():
+    """Close-up dried tomato leaves from a Raspberry Pi camera (Kaggle, CC0)."""
+    local = ROOT / ARCHIVE_CACHE[TOMATO]
+    if not local.exists():
+        print("Downloading Kaggle tomato archive", flush=True)
+        with get(TOMATO, stream=True) as response:
+            response.raise_for_status()
+            with local.open("wb") as stream:
+                for chunk in response.iter_content(1 << 20):
+                    stream.write(chunk)
+    with ZipFile(local) as archive:
+        names = [name for name in archive.namelist()
+                 if PurePosixPath(name).parent.name == "dried_leaves"
+                 and PurePosixPath(name).suffix.lower() in (".jpg", ".jpeg", ".png")]
+    return [dict(archive=TOMATO, file=name, label=1, group="tom:" + PurePosixPath(name).stem,
+                 subtype="dried tomato leaves", source="Kaggle tomato-leaf-illness-detection (paulrosero)",
+                 license="CC0 Public Domain", attribution="Paul Rosero")
+            for name in sorted(names)]
 
 
 def sunflower():
@@ -247,7 +271,7 @@ def prepare(cached_leaves=False, cached_only=False):
     (ROOT / "images").mkdir(parents=True, exist_ok=True)
     rows = []
     with ThreadPoolExecutor(max_workers=6) as pool:
-        tasks = [pool.submit(medicinal), pool.submit(soybean), pool.submit(sunflower)]
+        tasks = [pool.submit(medicinal), pool.submit(soybean), pool.submit(sunflower), pool.submit(tomato)]
         tasks += [pool.submit(commons, category) for category in NEGATIVES + ["Autumn leaves in yellow"]]
         for task in tasks:
             try:

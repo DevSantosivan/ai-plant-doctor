@@ -10,6 +10,7 @@ from PIL import Image
 from prepare import ROOT, commons, download, open_archive
 
 ROSE = "https://data.mendeley.com/public-files/datasets/9g668bfhy5/files/a3f2cdba-5052-49f0-82ef-968a082ba34f/file_downloaded"
+ROSE_VISION = "https://data.mendeley.com/public-files/datasets/yt96x47dc7/files/2157d88a-0a61-4ca3-a3c0-979627adcb08/file_downloaded"
 MEDICINAL_HEALTHY = "https://data.mendeley.com/public-files/datasets/k8m93ft9kk/files/32261891-994e-4c79-abe4-9da5f1a1b0c6/file_downloaded"
 
 
@@ -17,15 +18,31 @@ def rose():
     with open_archive(ROSE) as archive:
         filenames = sorted(archive.namelist())
     rows = []
-    for folder, label, subtype in [("Processed_DryLeaf", 1, "dry rose leaves"),
-                                  ("Processed_HealthyLeaf", 0, "healthy rose leaves")]:
+    for folder, label, subtype, cap in [("Processed_DryLeaf", 1, "dry rose leaves", 324),
+                                        ("Processed_HealthyLeaf", 0, "healthy rose leaves", 145)]:
         matches = [name for name in filenames if PurePosixPath(name).parent.as_posix() == folder
                    and name.lower().endswith((".jpeg", ".jpg", ".png"))]
-        selected = random.Random(722 + label).sample(matches, min(145, len(matches)))
+        selected = random.Random(722 + label).sample(matches, min(cap, len(matches)))
         for name in sorted(selected):
             rows.append(dict(archive=ROSE, file=name, label=label, group="roseleafset:v3",
                              subtype=subtype, source="Mendeley RoseLeafSet v3 (9g668bfhy5)",
                              license="CC BY 4.0", attribution="Jinia, Rahman, Mojumdar and Bijoy"))
+    return rows
+
+
+def rose_vision():
+    """Natural-light dry rose close-ups from RoseLeafVision (read by byte range, no full download)."""
+    with open_archive(ROSE_VISION) as archive:
+        filenames = [name for name in archive.namelist()
+                     if PurePosixPath(name).parent.name == "Dry Leaf"
+                     and name.lower().endswith((".jpeg", ".jpg", ".png"))]
+    rows = []
+    for name in sorted(random.Random(917).sample(filenames, min(200, len(filenames)))):
+        parent = PurePosixPath(name).parent.name
+        rows.append(dict(archive=ROSE_VISION, file=name, label=1,
+                         group="rv:" + parent + ":" + PurePosixPath(name).stem,
+                         subtype="dry rose leaves (natural light)", source="Mendeley RoseLeafVision v1 (yt96x47dc7)",
+                         license="CC BY 4.0", attribution="Kabir, Islam et al., Daffodil International University"))
     return rows
 
 
@@ -51,7 +68,7 @@ def main():
     for row in rows:
         with Image.open(ROOT / row["path"]) as image:
             signatures.append(int(str(imagehash.phash(image)), 16))
-    dead = commons("Dead leaves", 300)
+    dead = commons("Dead leaves", 450)
     for row in dead:
         row["label"] = 1
         row["subtype"] = "dead leaves (Commons category)"
@@ -64,7 +81,7 @@ def main():
             row["label"] = 1
             row["subtype"] = subtype
             wilting.append(row)
-    candidates = rose() + dead + wilting + healthy_medicinal()
+    candidates = rose() + dead + wilting + healthy_medicinal() + rose_vision()
     print("Cataloged", len(candidates), "additional files", flush=True)
     with ThreadPoolExecutor(max_workers=10) as pool:
         downloaded = [row for row in pool.map(download, candidates) if row is not None]

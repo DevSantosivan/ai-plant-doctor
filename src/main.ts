@@ -1,7 +1,7 @@
-import { Component, ElementRef, ViewChild, computed, signal } from '@angular/core';
+import { Component, ElementRef, ViewChild, computed, inject, signal } from '@angular/core';
 import { DatePipe, DecimalPipe, PercentPipe } from '@angular/common';
 import { bootstrapApplication } from '@angular/platform-browser';
-import { provideServiceWorker } from '@angular/service-worker';
+import { SwUpdate, provideServiceWorker } from '@angular/service-worker';
 import { classes, LeafClass, LeafModel, Prediction, Report, uncertain } from './model';
 import { RecordEntry, Records } from './records';
 
@@ -59,6 +59,7 @@ class App {
   readonly confirmation = signal<number | 'clear' | null>(null);
   private readonly records = new Records();
   private readonly model = new LeafModel();
+  private readonly swUpdate = inject(SwUpdate);
   private readonly modelReady: Promise<boolean>;
   private stream?: MediaStream;
   private videoDevices: MediaDeviceInfo[] = [];
@@ -79,6 +80,14 @@ class App {
       check();
       navigator.serviceWorker.addEventListener('controllerchange', check);
     });
+    if (this.swUpdate.isEnabled) {
+      let current = false;
+      this.swUpdate.versionUpdates.subscribe(event => {
+        if (event.type !== 'VERSION_READY') return;
+        if (current) this.message.set('A new app version was installed. Reload the page to use the updated model.');
+        current = true;
+      });
+    }
     void this.refresh().catch(() => this.message.set('Local experiment storage could not be opened.'));
     this.modelReady = this.model.load().then(() => {
       this.report.set(this.model.report!);

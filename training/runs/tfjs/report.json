@@ -1,79 +1,81 @@
 {
-  "version": "1.0-d7ecb6c720",
+  "version": "1.0-805eada7e2",
   "architecture": "MobileNetV3-Small + 3-class softmax",
-  "size": 4112549,
+  "size": 4112646,
   "input": 128,
   "thresholds": [
-    0.675,
-    0.99,
-    0.825
+    0.625,
+    0.9,
+    0.775
   ],
-  "accuracy": 0.7530364372469636,
-  "grayscaleAccuracy": 0.6639676113360324,
+  "accuracy": 0.7218045112781954,
+  "grayscaleAccuracy": 0.5375939849624061,
   "confusion": [
     [
-      130,
-      1,
-      0
+      114,
+      13,
+      4
     ],
     [
-      51,
-      19,
-      0
+      49,
+      38,
+      2
     ],
     [
-      1,
-      8,
-      37
+      0,
+      6,
+      40
     ]
   ],
-  "coverage": 0.659919028340081,
-  "acceptedAccuracy": 0.7484662576687117,
+  "coverage": 0.5639097744360902,
+  "acceptedAccuracy": 0.74,
   "classes": [
     {
       "label": "Healthy Leaf",
-      "precision": 0.7142857142857143,
-      "recall": 0.9923664122137404,
-      "f1": 0.8306709265175719,
+      "precision": 0.6993865030674846,
+      "recall": 0.8702290076335878,
+      "f1": 0.7755102040816326,
       "support": 131
     },
     {
       "label": "Dry/Wilted Leaf",
-      "precision": 0.6785714285714286,
-      "recall": 0.2714285714285714,
-      "f1": 0.3877551020408163,
-      "support": 70
+      "precision": 0.6666666666666666,
+      "recall": 0.42696629213483145,
+      "f1": 0.5205479452054794,
+      "support": 89
     },
     {
       "label": "Not a Leaf",
-      "precision": 1.0,
-      "recall": 0.8043478260869565,
-      "f1": 0.891566265060241,
+      "precision": 0.8695652173913043,
+      "recall": 0.8695652173913043,
+      "f1": 0.8695652173913043,
       "support": 46
     }
   ],
   "counts": {
     "train": [
-      834,
-      692,
-      322
+      836,
+      1158,
+      321
     ],
     "validation": [
       167,
-      105,
+      124,
       46
     ],
     "test": [
       131,
-      70,
+      89,
       46
     ]
   },
   "sources": [
+    "Kaggle tomato-leaf-illness-detection (paulrosero)",
     "Mendeley 89rfgtxbdc v1",
     "Mendeley Centella Asiatica v2 (hrx2kgphy5)",
     "Mendeley Medicinal Leaf Dataset v1 (k8m93ft9kk)",
     "Mendeley RoseLeafSet v3 (9g668bfhy5)",
+    "Mendeley RoseLeafVision v1 (yt96x47dc7)",
     "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
     "Wikimedia Commons \u00b7 per-file attribution in training/provenance.json",
     "Zenodo 8256382"

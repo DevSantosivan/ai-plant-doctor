@@ -204,8 +204,40 @@ def main():
     shutil.copyfile(DATA / "manifest.json", RUNS / "provenance.json")
     model = train(splits["train"], splits["validation"], args.epochs, args.fine_tune_epochs)
     validation = splits["validation"]
+    val_truth = np.array([row["label"] for row in validation])
     val_scores = model.predict(dataset(validation), verbose=0)
-    limits = thresholds(np.array([row["label"] for row in validation]), val_scores)
+    automatic = thresholds(val_truth, val_scores)
+    limits = list(automatic)
+    # Validation precision curve for class 1 (Dry/Wilted Leaf), threshold 0.40..0.975 step .025.
+    # Printed and saved so the threshold policy is auditable in training/EVALUATION.md.
+    val_pred = val_scores.argmax(axis=1)
+    val_conf = val_scores.max(axis=1)
+    curve = []
+    for threshold in np.arange(0.40, 1.0, 0.025):
+        ok = (val_pred == 1) & (val_conf >= threshold)
+        correct = int((val_truth[ok] == 1).sum())
+        curve.append(dict(threshold=round(float(threshold), 3), predicted=int(ok.sum()), correct=correct,
+                          precision=round(correct / ok.sum(), 4) if int(ok.sum()) else None))
+    print("Validation dry-precision curve (threshold, predicted, correct, precision):", flush=True)
+    for point in curve:
+        print("  %.3f  n=%3d  correct=%3d  precision=%s" %
+              (point["threshold"], point["predicted"], point["correct"],
+               "%.3f" % point["precision"] if point["precision"] is not None else "—"), flush=True)
+    # Documented manual override for class 1 (Dry/Wilted Leaf) only. The automatic rule (first
+    # threshold with ≥5 samples and precision ≥0.80, else 0.99) produced 0.975-0.99 in every run:
+    # it technically passes on a handful of lucky samples but accepts almost no real dried-leaf
+    # photos (0 of 70 test-dry correct-AND-accepted in v2). Policy: take the highest threshold on
+    # the curve that still yields ≥5 validation dry samples with precision ≥0.65; if none, fall
+    # back to 0.675. Trade-off is documented in EVALUATION.md "Threshold policy note".
+    DRY_THRESHOLD_OVERRIDE = 0.675
+    qualifying = [point["threshold"] for point in curve
+                  if point["predicted"] >= 5 and point["precision"] is not None and point["precision"] >= 0.65]
+    limits[1] = max(qualifying) if qualifying else DRY_THRESHOLD_OVERRIDE
+    (RUNS / "thresholds.json").write_text(json.dumps(dict(
+        automatic=automatic, curve=curve,
+        dryThreshold=limits[1], dryOverrideUsed=not qualifying,
+        policy="Highest validation threshold with ≥5 dry samples and precision ≥0.65; fallback 0.675; class 1 only."),
+        indent=2), encoding="utf-8")
     staging = RUNS / "tfjs"
     staging.mkdir(exist_ok=True)
     evaluate(model, rows, limits, staging)

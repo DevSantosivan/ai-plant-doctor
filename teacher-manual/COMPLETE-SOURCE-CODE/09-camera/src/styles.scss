@@ -1,0 +1,8 @@
+body { margin: 0; background: #f7f8f5; color: #17251e; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 54rem; padding: 2rem 1rem; margin: auto; }
+video, img { display: block; width: min(100%, 36rem); max-height: 56vh; object-fit: contain; background: #e7eee8; }
+[hidden] { display: none !important; }
+.controls { margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+button { padding: .55rem .85rem; background: #174a36; color: white; border: 0; border-radius: .3rem; font: inherit; }
+button:disabled { opacity: .55; }
+:focus-visible { outline: 2px solid #174a36; outline-offset: 3px; }

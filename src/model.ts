@@ -51,8 +51,17 @@ export class LeafModel {
   }
 
   classify(scores: number[]): Prediction {
-    const confidence = Math.max(...scores);
-    const index = scores.indexOf(confidence);
-    return { confidence, label: confidence >= this.report!.thresholds[index] ? classes[index] : uncertain };
+    const [healthy, dry, notLeaf] = scores;
+    // Forced choice: every scan must yield a verdict. "Not a Leaf" is kept only
+    // at its calibrated acceptance bar; otherwise the two leaf states compete directly.
+    const gate = this.report?.thresholds[2] ?? .775;
+    if (notLeaf >= gate && notLeaf > healthy && notLeaf > dry) {
+      return { confidence: notLeaf, label: 'Not a Leaf' };
+    }
+    const leafTotal = healthy + dry;
+    if (leafTotal <= 0) return { confidence: notLeaf, label: 'Not a Leaf' };
+    return dry >= healthy
+      ? { confidence: dry / leafTotal, label: 'Dry/Wilted Leaf' }
+      : { confidence: healthy / leafTotal, label: 'Healthy Leaf' };
   }
 }

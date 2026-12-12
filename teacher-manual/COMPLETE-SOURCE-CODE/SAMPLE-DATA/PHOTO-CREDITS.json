@@ -1,0 +1,626 @@
+[
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/2494efaf5ca74505e460.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140740.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/467e85b904d4647ba379.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140754.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/4bab671863fa76155357.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140804.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/a3fced9fddd6c3d856cf.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140811.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/09d091f0992f4abae2dd.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140826.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/b7bbb0ec80db486d9918.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140838.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/5eb3ca738584b31258fc.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140851.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/d437ff03dd3a8ba10af0.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140900.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/e533c6e31e495ccc62a4.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140910.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/32436119de91a62fb8a3.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140920.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/87897b99ac26cebb4600.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140929.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/healthy/sample-5fa823d529/934a46e7d04b87cec11e.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Azadirachta Indica Healthy/IMG20260107140939.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/2d3659953fc5546816a7.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204143913.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/97624a5b6d10b9377061.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204143917.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/8f8b46a23185a5903a96.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204143921.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/116a2c9cce734f20d1fd.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204143929.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/bbf8bfa6fef314ff33af.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204143934.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/ae8db46edbd11553f807.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204143938.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/b7ecdc63e78ebe1ac8a9.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204143953.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/a86a53cf50c378d5da40.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204143958.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/d187a353c590e08d253a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204144002.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/c269e974cf70e54ce24a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204144007.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/db2c1f177ce99cd27979.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204144014.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/dry-wilted/sample-f8e30a1b12/9fe0a7462e47024a2231.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Dried/IMG20260204144020.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-07f8a8ede4/57612b89a43b75111736.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mattoni_150_let.jpg",
+    "file": "File:Mattoni 150 let.jpg",
+    "license": "CC0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mejvy1&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mejvy1 (page does not exist)\">Mejvy1</a>",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-328671704b/2c901811f3b76f7e1f84.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D1%88%D0%BA%D0%B0_1.4%D0%BA.jpg",
+    "file": "File:Крышка 1.4к.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%A4%D0%B0%D1%80%D0%BC%D0%BC%D0%B0%D1%88&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Фарммаш (page does not exist)\">Фарммаш</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-abeaf74a04/a0078f89ae4d7e9a6e1d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Botella_e_impresora.jpg",
+    "file": "File:Botella e impresora.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Lolajapas&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Lolajapas (page does not exist)\">Lolajapas</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-f8e6dca568/aca73851e3a0a66751c9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Basketball_basket_-_geograph.org.uk_-_3982197.jpg",
+    "file": "File:Basketball basket - geograph.org.uk - 3982197.jpg",
+    "license": "CC BY-SA 2.0",
+    "attribution": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/17441\">David Lally</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Basketball_basket_-_geograph.org.uk_-_3982197.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-cd4eaec0b0/b54001f512fb873e5f6d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bottle.agr.jpg",
+    "file": "File:Bottle.agr.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:ArnoldReinhold\" title=\"User:ArnoldReinhold\">ArnoldReinhold</a>",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-2f170cc209/ed55cd781dbad718bb98.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:250ml_amber_pump_plastic_bottle.jpg",
+    "file": "File:250ml amber pump plastic bottle.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Plasticbottlesupplier&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Plasticbottlesupplier (page does not exist)\">Plasticbottlesupplier</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-d98cd38c93/afa447bc259dde53ddb6.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20160805_Buddha_Shwe_Indein_Pagoda_8139_DxO.jpg",
+    "file": "File:20160805 Buddha Shwe Indein Pagoda 8139 DxO.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Jakubhal\" title=\"User:Jakubhal\">Jakub Hałun</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-0edd2baa99/bf864c660c2d68aef368.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colector_de_botellas_de_plastico.jpg",
+    "file": "File:Colector de botellas de plastico.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nacho.c_09&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nacho.c 09 (page does not exist)\">Nacho.c 09</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-5b397f3b6b/aedd87de0cc9d6b55ca5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CLOVER1178.jpg",
+    "file": "File:CLOVER1178.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:AmokClover2015&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:AmokClover2015 (page does not exist)\">AmokClover2015</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-b1d9cf17b6/11bf148cef10ce62d3ba.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bottle_shops_at_Assi_Ghat,_Varanasi,_India_-_October_2014.jpg",
+    "file": "File:Bottle shops at Assi Ghat, Varanasi, India - October 2014.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Rt26\" title=\"User:Rt26\">Rickard Törnblad</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-869bc941a6/027bce586e70d9b348c6.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ED_pantti.jpg",
+    "file": "File:ED pantti.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Kallerna\" title=\"User:Kallerna\">kallerna</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "relative_path": "train/not-a-leaf/sample-e5954dd22b/7f5971d928ff75d4fba1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_%E2%80%94_Erste_Julireise_Mateus2019_%E2%80%94_Batch_(229).jpg",
+    "file": "File:2021 — Erste Julireise Mateus2019 — Batch (229).jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Mateus2019\" title=\"User:Mateus2019\">Mateus2019</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "relative_path": "validation/healthy/sample-4830866474/ae36a9e4515474980a6d.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Mature Healthy/IMG20260204142711.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/healthy/sample-4830866474/566d794fab4e5829c7b4.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Mature Healthy/IMG20260204142718.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/healthy/sample-4830866474/625eb5607b8689e400d3.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Mature Healthy/IMG20260204142726.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/healthy/sample-4830866474/fe99ba1f1a0d8588b560.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Mature Healthy/IMG20260204142734.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/healthy/sample-4830866474/62379f3a0a4ec99d4047.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Mature Healthy/IMG20260204142743.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/healthy/sample-4830866474/764f09ee1a2a014e547a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Mature Healthy/IMG20260204142751.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/dry-wilted/sample-771f5a7edb/093b20e34c9a5969fa76.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/11-46_01_09_2019_15_31_10.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/dry-wilted/sample-771f5a7edb/6efc4642d2545c29e31a.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/11-46_01_09_2019_19_16_19.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/dry-wilted/sample-771f5a7edb/c312175251d5f6beb843.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/11-46_03_09_2019_16_01_10.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/dry-wilted/sample-771f5a7edb/0856851a4d597446394b.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/11-46_13_08_2019_10_15_58.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/dry-wilted/sample-771f5a7edb/4bc971a6cb1f687aee71.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/11-46_13_08_2019_12_16_02.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/dry-wilted/sample-771f5a7edb/30043db1d626afd8cdde.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/11-46_13_08_2019_13_46_06.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "validation/not-a-leaf/sample-516fda4719/0f91d3f70723501fd720.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ButelkaBartka.jpg",
+    "file": "File:ButelkaBartka.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:PaniStokrotka&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:PaniStokrotka (page does not exist)\">PaniStokrotka</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "validation/not-a-leaf/sample-e73420af59/6ec0ef1aafd51fe1348c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%81%9E%E5%9B%9E%E5%8F%8E%E6%97%A5_%E6%9C%9D%E6%97%A5%E3%81%82%E3%82%93%E3%81%97%E3%82%93%E5%BC%95%E8%B6%8A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC_2005_(19668515).jpg",
+    "file": "File:新聞回収日 朝日あんしん引越センター 2005 (19668515).jpg",
+    "license": "CC BY-SA 2.0",
+    "attribution": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/51035666048@N01\">matt smith</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "relative_path": "validation/not-a-leaf/sample-d4bacb96e0/27741334d1ca7161c677.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:American_Kraft_Paper_Industries_mill_in_Pine_Bluff,_AR.jpg",
+    "file": "File:American Kraft Paper Industries mill in Pine Bluff, AR.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Quintin_Soloviev\" title=\"User:Quintin Soloviev\">Quintin Soloviev</a>",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "relative_path": "validation/not-a-leaf/sample-cc826f45bb/b5ef51e6a7d7e87e477f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kraftpaper.jpg",
+    "file": "File:Kraftpaper.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Starhour&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Starhour (page does not exist)\">Starhour</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "relative_path": "validation/not-a-leaf/sample-3e4e7dfad9/0cb9fec8bae71e77e783.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%98%AA%E5%8C%97%E9%83%A8%E5%9C%B0%E9%9C%87_%E8%8C%A8%E6%9C%A8%E5%B8%82%E3%81%A7%E7%81%BD%E5%AE%B3%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%EF%BC%882018%E5%B9%B46%E6%9C%8826%E6%97%A5%E3%83%BB27%E6%97%A5%EF%BC%89_(43011753702).jpg",
+    "file": "File:大阪北部地震 茨木市で災害ボランティア（2018年6月26日・27日） (43011753702).jpg",
+    "license": "CC BY 2.0",
+    "attribution": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/92203585@N00\">Hajime NAKANO</a> from Tokyo, Japan",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "relative_path": "validation/not-a-leaf/sample-d4bacb96e0/034a1eae22931952626e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canadian_Kraft_Paper_mill.jpg",
+    "file": "File:Canadian Kraft Paper mill.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Quintin_Soloviev\" title=\"User:Quintin Soloviev\">Quintin Soloviev</a>",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "relative_path": "test/healthy/sample-a1ad9bb43c/4712fa1361dd433c3c15.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Young Healthy/IMG20260204134850.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/healthy/sample-a1ad9bb43c/1d0ebaaa3117b815bcff.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Young Healthy/IMG20260204134859.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/healthy/sample-a1ad9bb43c/a7ec892f4b059f9ce19a.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Young Healthy/IMG20260204134910.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/healthy/sample-a1ad9bb43c/ad324eb5ddf613d99e3f.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Young Healthy/IMG20260204134920.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/healthy/sample-a1ad9bb43c/719eb2195d1c5a0ea801.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Young Healthy/IMG20260204134929.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/healthy/sample-a1ad9bb43c/a4fa5e500606261a0108.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Young Healthy/IMG20260204134943.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/healthy/sample-a1ad9bb43c/27aeea6d3a7fee5dc80b.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Young Healthy/IMG20260204134956.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/healthy/sample-a1ad9bb43c/22c1903c7b3572ac7633.jpg",
+    "source": "Mendeley 89rfgtxbdc v1",
+    "file": "Original Image Dataset/Aloe Vera Young Healthy/IMG20260204135003.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hossan, Sagor, Hasan and Assaduzzaman",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/dry-wilted/sample-9af2c66016/710f2a7fd04930093b76.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/4-228_03_09_2019_15_16_09.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/dry-wilted/sample-9af2c66016/7ad91cba6a8a3d7bc127.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/4-228_03_09_2019_15_46_10.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/dry-wilted/sample-9af2c66016/e56b36c1da066752fe33.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/4-228_12_08_2019_11_00_59.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/dry-wilted/sample-9af2c66016/3f16b367a3ff81baa739.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/4-228_12_08_2019_11_31_00.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/dry-wilted/sample-9af2c66016/a634ebd458150e80aca3.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/4-228_12_08_2019_12_01_01.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/dry-wilted/sample-9af2c66016/2e21d48fe3abd67e4fee.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/4-228_12_08_2019_12_31_03.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/dry-wilted/sample-9af2c66016/2d60d7700d1375abf8b8.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/4-228_12_08_2019_13_01_04.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/dry-wilted/sample-9af2c66016/814ba4c70079186e80e4.jpg",
+    "source": "Zenodo 8256382",
+    "file": "full_data/4-228_12_08_2019_13_31_05.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Study of Leaf Wilt in Soybean Plants",
+    "license_url": null
+  },
+  {
+    "relative_path": "test/not-a-leaf/sample-c8b93f2a88/9bdc99aa130911886388.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Botellaszoologico.jpg",
+    "file": "File:Botellaszoologico.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Zuleazuero&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Zuleazuero (page does not exist)\">Zuleazuero</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "test/not-a-leaf/sample-f67d996e85/a74644243c53ec9ca055.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Day_165_Cy365_Pick_It_Up_(73714509).jpeg",
+    "file": "File:Day 165 Cy365 Pick It Up (73714509).jpeg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "<div class=\"fn value\">\n<a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/threar\">Makia Minich</a></div>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "relative_path": "test/not-a-leaf/sample-008c96efbc/ddc0a53577ef8e03a99d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Envases_de_plastico_botellas_garrafa_1.9_litros_asa_lateral_pvc_tapa_flip_top.jpg",
+    "file": "File:Envases de plastico botellas garrafa 1.9 litros asa lateral pvc tapa flip top.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Envases_apex_mexico&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Envases apex mexico (page does not exist)\">Envases apex mexico</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "test/not-a-leaf/sample-627035b8c3/9ccbbd82dac224087380.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Miho_Museum_(8515154674).jpg",
+    "file": "File:Miho Museum (8515154674).jpg",
+    "license": "CC BY 2.0",
+    "attribution": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/48701008@N00\">Party Lin</a>",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "relative_path": "test/not-a-leaf/sample-b465953d37/a7c59b7fe0cdad352379.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:NewOne_-_High_Smoothness_Natural_White_Kraft_Paper_giaythucpham_05.jpg",
+    "file": "File:NewOne - High Smoothness Natural White Kraft Paper giaythucpham 05.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "test/not-a-leaf/sample-b465953d37/66aa4c24f9b74eabac31.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:NewOne_-_High_Smoothness_Natural_White_Kraft_Paper_giaythucpham_04.jpg",
+    "file": "File:NewOne - High Smoothness Natural White Kraft Paper giaythucpham 04.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "test/not-a-leaf/sample-b465953d37/8fdab5eb7d7e28f3262b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:NewOne_-_High_Smoothness_Natural_White_Kraft_Paper_giaythucpham_02.jpg",
+    "file": "File:NewOne - High Smoothness Natural White Kraft Paper giaythucpham 02.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "<a href=\"//commons.wikimedia.org/wiki/User:Newone\" title=\"User:Newone\">Newone</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "relative_path": "test/not-a-leaf/sample-df87e24d0b/586763aae2f26a83ddb1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9B%B8%E5%BA%97%E3%81%AE%E3%83%96%E3%83%83%E3%82%AF%E3%82%AB%E3%83%90%E3%83%BC_2009_(4031748200).jpg",
+    "file": "File:書店のブックカバー 2009 (4031748200).jpg",
+    "license": "CC BY 2.0",
+    "attribution": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/35034357491@N01\">Angus Fraser</a>",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  }
+]

@@ -12,3 +12,6 @@ __pycache__/
 *.log
 training/data/manifest.backup-v1.json
 training/runs-backup-v1/
+training/data/manifest.backup-v2.json
+training/runs/predictions.backup-v2.json
+training/data/*.zip

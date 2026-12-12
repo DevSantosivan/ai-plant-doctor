@@ -1,1 +1,41 @@
-{"version":1,"projects":{"plant-doctor":{"projectType":"application","root":"","sourceRoot":"src","architect":{"build":{"builder":"@angular/build:application","options":{"outputPath":"dist/plant-doctor","index":"src/index.html","browser":"src/main.ts","tsConfig":"tsconfig.json","assets":[{"glob":"**/*","input":"public"}],"styles":["src/styles.scss"],"serviceWorker":"ngsw-config.json"}}}}}}
+
+{
+  "version": 1,
+  "projects": {
+    "plant-doctor": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "outputPath": "dist/plant-doctor",
+            "index": "src/index.html",
+            "browser": "src/main.ts",
+            "tsConfig": "tsconfig.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              }
+            ],
+            "styles": [
+              "src/styles.scss"
+            ],
+            "serviceWorker": "ngsw-config.json"
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "development": {
+              "buildTarget": "plant-doctor:build"
+            }
+          },
+          "defaultConfiguration": "development"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<main>
+  <h1>AI Plant Doctor</h1>
+  <p>Camera practice</p>
+  <video #video autoplay playsinline muted [hidden]="!active()" aria-label="Camera preview"></video>
+  @if (image(); as photo) { <img [src]="photo" alt="Uploaded photo" (error)="message.set('The image could not be opened.')"> }
+  <div class="controls">
+    <button (click)="start()" [disabled]="busy() || active()">Start camera</button>
+    <button (click)="stop()" [disabled]="!active() || busy()">Stop camera</button>
+    @if (canSwitch() && active()) { <button (click)="start(true)" [disabled]="busy()">Switch camera</button> }
+    <label>Upload image <input type="file" accept="image/*" (change)="upload($event)" [disabled]="busy()"></label>
+  </div>
+  <p role="status">{{ message() }}</p>
+</main>

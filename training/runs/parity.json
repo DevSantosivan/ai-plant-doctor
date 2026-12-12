@@ -7,11 +7,11 @@
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.6727834939956665,
-      0.30761003494262695,
-      0.01960640400648117
+      0.7808879017829895,
+      0.19494564831256866,
+      0.02416638284921646
     ],
-    "accepted": false
+    "accepted": true
   },
   {
     "path": "images/2277135e408d80a84cb1.jpg",
@@ -21,9 +21,9 @@
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.800994873046875,
-      0.17569267749786377,
-      0.023312445729970932
+      0.6623102426528931,
+      0.30464932322502136,
+      0.03304049372673035
     ],
     "accepted": true
   },
@@ -33,109 +33,123 @@
     "subtype": "least-wilted foliage",
     "split": "test",
     "actual": "Healthy Leaf",
-    "rawPrediction": "Healthy Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.46484681963920593,
-      0.39747390151023865,
-      0.13767927885055542
+      0.2375558465719223,
+      0.5007768273353577,
+      0.2616673409938812
     ],
     "accepted": false
   },
   {
-    "path": "images/da7c1fe33d298950b33b.jpg",
+    "path": "images/e789dbd0752897fb994a.jpg",
     "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
     "subtype": "field wilt (sunflower)",
     "split": "test",
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.42678871750831604,
-      0.5435093641281128,
-      0.02970190905034542
+      0.06563922762870789,
+      0.5124989748001099,
+      0.4218617379665375
     ],
     "accepted": false
   },
   {
-    "path": "images/d97e16105d98791d0919.jpg",
+    "path": "images/5fe25ac40a6f79ddca68.jpg",
     "source": "Mendeley Sunflower Leaf Disease Image Dataset v1 (c5mxmfmprt)",
     "subtype": "field healthy (sunflower)",
     "split": "test",
     "actual": "Healthy Leaf",
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.7687053680419922,
-      0.21548980474472046,
-      0.015804868191480637
+      0.7519142031669617,
+      0.1254754215478897,
+      0.12261038273572922
     ],
     "accepted": true
   },
   {
-    "path": "images/11bf148cef10ce62d3ba.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Bottle_shops_at_Assi_Ghat,_Varanasi,_India_-_October_2014.jpg",
+    "path": "images/002f06c28a5b5308b367.jpg",
+    "source": "Kaggle tomato-leaf-illness-detection (paulrosero)",
+    "subtype": "dried tomato leaves",
+    "split": "test",
+    "actual": "Dry/Wilted Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
+    "scores": [
+      0.04600263386964798,
+      0.70508873462677,
+      0.2489086091518402
+    ],
+    "accepted": false
+  },
+  {
+    "path": "images/9bdc99aa130911886388.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Botellaszoologico.jpg",
     "subtype": "Plastic bottles",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.00299078063108027,
-      0.16389057040214539,
-      0.8331186175346375
+      0.24351254105567932,
+      0.20560160279273987,
+      0.5508858561515808
     ],
-    "accepted": true
+    "accepted": false
   },
   {
-    "path": "images/5341182a429e7eb5e5e9.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Carbon_offset_new_year%27s_card_%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88%E5%B9%B4%E8%B3%80_(2054349859).jpg",
+    "path": "images/9ccbbd82dac224087380.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Miho_Museum_(8515154674).jpg",
     "subtype": "brown paper",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0026937455404549837,
-      0.0008613484096713364,
-      0.9964450001716614
+      0.0005977959954179823,
+      0.0017309542745351791,
+      0.9976713061332703
     ],
     "accepted": true
   },
   {
-    "path": "images/d1bb956f1c1539740280.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Burn-Bag.jpg",
+    "path": "images/d8ef6733dc22382641c7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruna_150_jaar_paper_bag_(2019)_04.jpg",
     "subtype": "Paper bags",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.006746985949575901,
-      0.0035624238662421703,
-      0.9896906614303589
+      0.004091285169124603,
+      0.012725506909191608,
+      0.9831832647323608
     ],
     "accepted": true
   },
   {
-    "path": "images/a44ade5a0cb35cd8ed97.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:5B1A3067-Edit_(55257826661).jpg",
+    "path": "images/d44438ea05d995e96027.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fig8dissels.jpg",
     "subtype": "Rocks",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.05471188575029373,
-      0.8080152869224548,
-      0.13727281987667084
+      0.21326319873332977,
+      0.49972692131996155,
+      0.2870098352432251
     ],
     "accepted": false
   },
   {
-    "path": "images/73976c643c6f7fdb5feb.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Chile_-_Cocham%C3%B3_climbing_08_-_pebble_shoals_(7019781243).jpg",
+    "path": "images/2ec3e481fcd6f2e963f1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Clear_sea_water.jpeg",
     "subtype": "rocks",
     "split": "test",
     "actual": "Not a Leaf",
-    "rawPrediction": "Healthy Leaf",
+    "rawPrediction": "Dry/Wilted Leaf",
     "scores": [
-      0.5309067964553833,
-      0.140945702791214,
-      0.3281474709510803
+      0.3610580265522003,
+      0.5226560235023499,
+      0.11628600209951401
     ],
     "accepted": false
   },
@@ -147,9 +161,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0031728472094982862,
-      0.0025458382442593575,
-      0.9942812919616699
+      0.0015117865987122059,
+      0.00242596329189837,
+      0.9960622191429138
     ],
     "accepted": true
   },
@@ -161,39 +175,39 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0057119945995509624,
-      0.016028638929128647,
-      0.9782593250274658
+      0.0013941260986030102,
+      0.007132385857403278,
+      0.9914735555648804
     ],
     "accepted": true
   },
   {
-    "path": "images/cbdab6dc8e49e3a243ae.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Alexis_(6936700153).jpg",
+    "path": "images/a129d8f19c0ec2480ed5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_RNM_02.jpg",
     "subtype": "Wooden tables",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.0010587784927338362,
-      0.0015175562584772706,
-      0.9974236488342285
+      0.0001259814016520977,
+      0.002980473218485713,
+      0.9968935251235962
     ],
     "accepted": true
   },
   {
-    "path": "images/59d87ba1ed5349d42791.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Krematorium_ve_Stra%C5%A1nic%C3%ADch,_interi%C3%A9r_mal%C3%A9ho_s%C3%A1lu.jpg",
+    "path": "images/06ac5f0a92f955987650.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kunstige_Hyacinter.JPG",
     "subtype": "artificial plants",
     "split": "test",
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.08976174145936966,
-      0.41404879093170166,
-      0.4961894750595093
+      0.0002807152341119945,
+      0.0019069795962423086,
+      0.9978122711181641
     ],
-    "accepted": false
+    "accepted": true
   },
   {
     "path": "images/f7f55250941095ee4d51.jpg",
@@ -203,11 +217,11 @@
     "actual": "Dry/Wilted Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.22779271006584167,
-      0.053912144154310226,
-      0.718295156955719
+      0.036663033068180084,
+      0.013181885704398155,
+      0.9501550197601318
     ],
-    "accepted": false
+    "accepted": true
   },
   {
     "path": "images/8235f72bf627f3e27d56.jpg",
@@ -217,9 +231,9 @@
     "actual": null,
     "rawPrediction": "Healthy Leaf",
     "scores": [
-      0.5242199897766113,
-      0.32202446460723877,
-      0.15375550091266632
+      0.44043195247650146,
+      0.24075114727020264,
+      0.3188168406486511
     ],
     "accepted": false
   },
@@ -231,9 +245,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.11164165288209915,
-      0.31514230370521545,
-      0.5732160210609436
+      0.11606277525424957,
+      0.2718814015388489,
+      0.6120558381080627
     ],
     "accepted": false
   },
@@ -245,9 +259,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.10660913586616516,
-      0.05067912116646767,
-      0.8427117466926575
+      0.023724250495433807,
+      0.02195359766483307,
+      0.9543221592903137
     ],
     "accepted": true
   },
@@ -259,9 +273,9 @@
     "actual": "Not a Leaf",
     "rawPrediction": "Not a Leaf",
     "scores": [
-      0.3125186264514923,
-      0.23890182375907898,
-      0.4485795497894287
+      0.2857462167739868,
+      0.2865980565547943,
+      0.42765572667121887
     ],
     "accepted": false
   }
