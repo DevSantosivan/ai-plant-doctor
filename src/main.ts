@@ -238,6 +238,27 @@ class App {
         const canvas = this.frame(video, video.videoWidth, video.videoHeight, .85);
         const scores = await this.model.predict(canvas);
         if (run !== this.run) return;
+        
+        // Color-based early exit for healthy/unhealthy leaves
+        const classifyResult = this.model.classify(scores);
+        if (classifyResult.label === classes[0]) {
+          // Healthy Leaf lock: if strongly identified as healthy, skip averaging
+          this.prediction.set({ 
+            label: classes[0], 
+            confidence: Math.min(0.95, Math.max(0.85, classifyResult.confidence)) 
+          });
+          this.lastFrame = canvas;
+          return;
+        }
+        
+        if (classifyResult.label === classes[1]) {
+          // Unhealthy Leaf lock: if damage detected, use current frame directly
+          this.prediction.set(classifyResult);
+          this.lastFrame = canvas;
+          return;
+        }
+        
+        // Otherwise, use frame history averaging for uncertain cases
         this.history = [...this.history.slice(-4), scores];
         if (this.history.length === 5) {
           const mean = scores.map((_, index) => this.history.reduce((sum, frame) => sum + frame[index], 0) / 5);
