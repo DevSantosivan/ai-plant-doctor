@@ -52,16 +52,17 @@ export class LeafModel {
     }
   }
 
-  // Damage detection: scan for yellow/brown/color damage patches.
-  // Fresh foliage is green-dominant; damaged tissue shows brown/orange/yellow.
-  // Fusion reweights probabilities based on detected damage patterns.
-  // Variegated leaves (natural coloration) are neutralized to avoid false positives.
+  // Damage detection: scan for brown/red necrotic patches and chlorotic yellow.
+  // Fresh foliage is green-dominant; damaged tissue shows brown/orange/red tones.
+  // Fusion blends pixel-ratio evidence with the CNN output — damage outweighs green
+  // because lesions on a green blade = Unhealthy even when covering a minority area.
+  // Variegated / natural yellow leaves (no green tissue underneath) stay Healthy.
   private fuse(probabilities: number[], source: HTMLCanvasElement): number[] {
     const context = source.getContext('2d');
     if (!context) return probabilities;
     const { data } = context.getImageData(0, 0, source.width, source.height);
     const sampled = data.length / 16; // one pixel in four, RGBA = 4 bytes each
-    let leaf = 0, green = 0, damage = 0, variegation = 0;
+    let leaf = 0, green = 0, brownDamage = 0, yellowDamage = 0, variegation = 0;
     
     for (let i = 0; i < data.length; i += 16) {
       const r = data[i], g = data[i + 1], b = data[i + 2];
@@ -70,44 +71,55 @@ export class LeafModel {
       leaf++;
       
       // Green foliage: strong green dominance
-      if (g > r + 10 && g > b + 10) green++;
+      if (g > r + 8 && g > b + 8) { green++; continue; }
       
-      // Damage detection: yellow, brown, or red pixels (necrotic patches, lesions)
-      // Yellow: R>200, G>180, B<150
-      // Brown: R>G>200, low chroma
-      // Red: R>g+30, B<g+30 (insect damage, rust)
-      const chroma = Math.max(r, g, b) - Math.min(r, g, b);
-      if (chroma > 30) {
-        // Yellow/brown damage: warm pixels desaturated to muted
-        if (r > 200 && g > 180 && b < 150) damage++;
-        // Brown lesions: R>G>200 with low saturation
-        else if (r > g && r > 200 && g > 150 && b < 180) damage++;
-        // Red damage: strong red channel
-        else if (r > g + 30 && r > b + 30) damage++;
-        // Variegation guard: natural coloration patterns (white/yellow without lesion patterns)
-        // Detected as low saturation with some yellow but organized patterns
-        else if ((r > 180 && g > 150 && b > 100) && chroma < 50) variegation++;
+      const warmDominant = r > 90 && r >= g && r >= b && r - g > 12 && r - b > 12;
+      if (warmDominant) {
+        // Saturated yellow chlorosis: yellow turning into necrosis on a blade.
+        if (r > 180 && g > 150 && b < 125) { yellowDamage++; continue; }
+        // Pale cream / natural variegation: bright, colours close together.
+        if (r > 200 && g > 170 && b > 130 && Math.max(r, g, b) - Math.min(r, g, b) < 45) {
+          variegation++; continue;
+        }
+        // Brown / red necrotic lesion.
+        brownDamage++; continue;
+      }
+      // Pale yellow / cream natural colouring (not on green-dominant path above).
+      if (r > 170 && g > 150 && b >= 125 && Math.max(r, g, b) - Math.min(r, g, b) < 50) {
+        variegation++;
       }
     }
     
     // Too few recognisable leaf pixels: trust the CNN alone.
     if (leaf < sampled * 0.05) return probabilities;
     
-    // Variegation factor: if significant variegation present, dampen damage detection
-    // to prevent misclassifying natural variegated leaves as unhealthy
+    const greenRatio = green / leaf;
     const variegationRatio = variegation / leaf;
-    const variegationBoost = 1 - (variegationRatio * 0.6); // up to 60% damping
+    // Uniform yellow leaves have no green tissue: their yellow is natural colour,
+    // not chlorotic damage on a green blade.
+    const damageRatio = (brownDamage + (greenRatio > 0.15 ? yellowDamage : 0)) / leaf;
     
-    const boost = (fraction: number) => Math.max(0.05, 1 + 1.5 * (fraction - 0.5));
-    const damageFactor = Math.max(0.05, 1 + 2 * (damage / leaf - 0.5));
+    const leafProb = probabilities[0] + probabilities[1];
+    if (leafProb <= 0) return probabilities;
     
-    const fused = [
-      probabilities[0] * boost(green / leaf) * variegationBoost,
-      probabilities[1] * boost(damage / leaf) * damageFactor,
-      probabilities[2]
+    const evidence = greenRatio + damageRatio;
+    if (evidence < 0.05) return probabilities;
+    
+    // Damage on a green leaf is decisive even when lesions cover a minority of
+    // the blade, so damage evidence outweighs green evidence 3:1.
+    const colorUnhealthy = (damageRatio * 3) / (damageRatio * 3 + Math.max(greenRatio, 0.02));
+    let weight = Math.min(0.88, evidence * 1.1 + damageRatio * 1.6);
+    weight *= 1 - variegationRatio * 0.6; // variegation guard
+    weight = Math.max(0, Math.min(0.88, weight));
+    
+    const cnnUnhealthyShare = probabilities[1] / leafProb;
+    const blendedShare = cnnUnhealthyShare * (1 - weight) + colorUnhealthy * weight;
+    
+    return [
+      leafProb * (1 - blendedShare),
+      leafProb * blendedShare,
+      probabilities[2],
     ];
-    const total = fused[0] + fused[1] + fused[2];
-    return total > 0 ? fused.map(value => value / total) : probabilities;
   }
 
   classify(scores: number[]): Prediction {
