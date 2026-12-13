@@ -38,7 +38,7 @@
       "support": 151
     },
     {
-      "label": "Dry/Wilted Leaf",
+      "label": "Unhealthy Leaf",
       "precision": 0.7454545454545455,
       "recall": 0.4606741573033708,
       "f1": 0.5694444444444444,

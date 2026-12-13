@@ -52,31 +52,58 @@ export class LeafModel {
     }
   }
 
-  // Vegetation-index fusion: the CNN reads texture and shape, this reads colour.
-  // Fresh foliage is green-dominant while dry tissue shifts to brown/orange, so
-  // the green and dry-tone fractions of the leaf pixels reweight the CNN
-  // probabilities before the threshold gate. A green specimen therefore cannot
-  // be called Dry on texture alone unless the CNN is also strongly confident.
+  // Damage detection: scan for yellow/brown/color damage patches.
+  // Fresh foliage is green-dominant; damaged tissue shows brown/orange/yellow.
+  // Fusion reweights probabilities based on detected damage patterns.
+  // Variegated leaves (natural coloration) are neutralized to avoid false positives.
   private fuse(probabilities: number[], source: HTMLCanvasElement): number[] {
     const context = source.getContext('2d');
     if (!context) return probabilities;
     const { data } = context.getImageData(0, 0, source.width, source.height);
     const sampled = data.length / 16; // one pixel in four, RGBA = 4 bytes each
-    let leaf = 0, green = 0, dry = 0;
+    let leaf = 0, green = 0, damage = 0, variegation = 0;
+    
     for (let i = 0; i < data.length; i += 16) {
       const r = data[i], g = data[i + 1], b = data[i + 2];
       if (r > 235 && g > 235 && b > 235) continue; // pale studio background
       if (Math.max(r, g, b) - Math.min(r, g, b) <= 18) continue; // grey, low chroma
       leaf++;
+      
+      // Green foliage: strong green dominance
       if (g > r + 10 && g > b + 10) green++;
-      if (r > g + 8 && r > b + 25) dry++;
+      
+      // Damage detection: yellow, brown, or red pixels (necrotic patches, lesions)
+      // Yellow: R>200, G>180, B<150
+      // Brown: R>G>200, low chroma
+      // Red: R>g+30, B<g+30 (insect damage, rust)
+      const chroma = Math.max(r, g, b) - Math.min(r, g, b);
+      if (chroma > 30) {
+        // Yellow/brown damage: warm pixels desaturated to muted
+        if (r > 200 && g > 180 && b < 150) damage++;
+        // Brown lesions: R>G>200 with low saturation
+        else if (r > g && r > 200 && g > 150 && b < 180) damage++;
+        // Red damage: strong red channel
+        else if (r > g + 30 && r > b + 30) damage++;
+        // Variegation guard: natural coloration patterns (white/yellow without lesion patterns)
+        // Detected as low saturation with some yellow but organized patterns
+        else if ((r > 180 && g > 150 && b > 100) && chroma < 50) variegation++;
+      }
     }
+    
     // Too few recognisable leaf pixels: trust the CNN alone.
-    if (leaf < sampled * .05) return probabilities;
-    const boost = (fraction: number) => Math.max(.05, 1 + 1.5 * (fraction - .5));
+    if (leaf < sampled * 0.05) return probabilities;
+    
+    // Variegation factor: if significant variegation present, dampen damage detection
+    // to prevent misclassifying natural variegated leaves as unhealthy
+    const variegationRatio = variegation / leaf;
+    const variegationBoost = 1 - (variegationRatio * 0.6); // up to 60% damping
+    
+    const boost = (fraction: number) => Math.max(0.05, 1 + 1.5 * (fraction - 0.5));
+    const damageFactor = Math.max(0.05, 1 + 2 * (damage / leaf - 0.5));
+    
     const fused = [
-      probabilities[0] * boost(green / leaf),
-      probabilities[1] * boost(dry / leaf),
+      probabilities[0] * boost(green / leaf) * variegationBoost,
+      probabilities[1] * boost(damage / leaf) * damageFactor,
       probabilities[2]
     ];
     const total = fused[0] + fused[1] + fused[2];
@@ -84,17 +111,17 @@ export class LeafModel {
   }
 
   classify(scores: number[]): Prediction {
-    const [healthy, dry, notLeaf] = scores;
+    const [healthy, unhealthy, notLeaf] = scores;
     // Forced choice: every scan must yield a verdict. "Not a Leaf" is kept only
     // at its calibrated acceptance bar; otherwise the two leaf states compete directly.
     const gate = this.report?.thresholds[2] ?? .775;
-    if (notLeaf >= gate && notLeaf > healthy && notLeaf > dry) {
+    if (notLeaf >= gate && notLeaf > healthy && notLeaf > unhealthy) {
       return { confidence: notLeaf, label: 'Not a Leaf' };
     }
-    const leafTotal = healthy + dry;
+    const leafTotal = healthy + unhealthy;
     if (leafTotal <= 0) return { confidence: notLeaf, label: 'Not a Leaf' };
-    return dry >= healthy
-      ? { confidence: dry / leafTotal, label: 'Unhealthy Leaf' }
+    return unhealthy >= healthy
+      ? { confidence: unhealthy / leafTotal, label: 'Unhealthy Leaf' }
       : { confidence: healthy / leafTotal, label: 'Healthy Leaf' };
   }
 }
