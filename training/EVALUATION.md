@@ -13,20 +13,20 @@ The local graph and weights total 4,112,736 bytes.
 | Class | Precision | Recall | F1 | Test support | Acceptance threshold |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Healthy Leaf | 74.1% | 96.7% | 83.9% | 151 | 50.0% |
-| Dry/Wilted Leaf | 74.5% | 46.1% | 56.9% | 89 | 50.0% |
+| Unhealthy Leaf | 74.5% | 46.1% | 56.9% | 89 | 50.0% |
 | Not a Leaf | 100.0% | 73.9% | 85.0% | 46 | 80.0% |
 
 ## Raw confusion matrix
 
-| Actual / predicted | Healthy Leaf | Dry/Wilted Leaf | Not a Leaf |
+| Actual / predicted | Healthy Leaf | Unhealthy Leaf | Not a Leaf |
 | --- | ---: | ---: | ---: |
 | Healthy Leaf | 146 | 5 | 0 |
-| Dry/Wilted Leaf | 48 | 41 | 0 |
+| Unhealthy Leaf | 48 | 41 | 0 |
 | Not a Leaf | 3 | 9 | 34 |
 
 ## Split counts
 
-| Split | Healthy Leaf | Dry/Wilted Leaf | Not a Leaf |
+| Split | Healthy Leaf | Unhealthy Leaf | Not a Leaf |
 | --- | ---: | ---: | ---: |
 | train | 1563 | 1159 | 322 |
 | validation | 187 | 124 | 46 |
@@ -56,9 +56,9 @@ These groups are small and describe the photos evaluated. A dash for the actual 
 
 | Challenge photograph | Actual | Raw prediction | Confidence | Result |
 | --- | --- | --- | ---: | --- |
-| [dry brown leaves](https://commons.wikimedia.org/wiki/File:Dried_Leaf.jpg) | Dry/Wilted Leaf | Not a Leaf | 84.3% | Not a Leaf |
-| [dry brown leaves](https://commons.wikimedia.org/wiki/File:A_dried_leave.jpg) | Dry/Wilted Leaf | Dry/Wilted Leaf | 98.9% | Dry/Wilted Leaf |
-| [dry brown leaves](https://commons.wikimedia.org/wiki/File:Close-up_of_the_drying_leaves_in_the_autumn.jpg) | Dry/Wilted Leaf | Not a Leaf | 49.8% | Uncertain / Rescan |
+| [dry brown leaves](https://commons.wikimedia.org/wiki/File:Dried_Leaf.jpg) | Unhealthy Leaf | Not a Leaf | 84.3% | Not a Leaf |
+| [dry brown leaves](https://commons.wikimedia.org/wiki/File:A_dried_leave.jpg) | Unhealthy Leaf | Unhealthy Leaf | 98.9% | Unhealthy Leaf |
+| [dry brown leaves](https://commons.wikimedia.org/wiki/File:Close-up_of_the_drying_leaves_in_the_autumn.jpg) | Unhealthy Leaf | Not a Leaf | 49.8% | Uncertain / Rescan |
 | [yellow leaves](https://commons.wikimedia.org/wiki/File:Yellow_leaf.jpg) | — | Healthy Leaf | 68.1% | Healthy Leaf |
 | [yellow leaves](https://commons.wikimedia.org/wiki/File:Yellow_maple_leaf.jpg) | — | Not a Leaf | 96.1% | Not a Leaf |
 | [green plastic](https://commons.wikimedia.org/wiki/File:Watering_can.JPG) | Not a Leaf | Not a Leaf | 74.7% | Uncertain / Rescan |
@@ -76,10 +76,10 @@ These groups are small and describe the photos evaluated. A dash for the actual 
 ## Threshold policy note
 
 - Healthy Leaf and Not a Leaf keep their automatically selected thresholds (50.0% and 80.0%).
-- The automatic rule for Dry/Wilted Leaf (first scanned threshold with ≥5 validation samples and precision ≥0.80, else 0.99) returned **50.0%**, met on 68 dry predictions (59 correct, precision 86.8%) — a broad sample of the 77 dry predictions at the lowest scanned threshold.
+- The automatic rule for Unhealthy Leaf (first scanned threshold with ≥5 validation samples and precision ≥0.80, else 0.99) returned **50.0%**, met on 68 dry predictions (59 correct, precision 86.8%) — a broad sample of the 77 dry predictions at the lowest scanned threshold.
 - **Adopted threshold: 50.0%** — the automatic 0.80 bar was met on validation, so the documented override (highest threshold with ≥5 dry samples and precision ≥0.65, fallback 0.675) was not triggered and the automatic value stands.
 - Rationale and trade-off: a 0.99 bar (the old fallback) rejected nearly every genuine dried leaf and made the app answer "Unable to classify" for real dry leaves. Lowering the bar accepts more of them but also accepts some incorrect dry verdicts that the higher bar would have withheld; healthy and non-leaf thresholds are unchanged.
-- A dried-leaf photo predicted Dry/Wilted at 55% confidence is now accepted as a verdict.
+- A dried-leaf photo predicted Unhealthy Leaf at 55% confidence is now accepted as a verdict.
 - For reference, validation precision for dry predictions at a 0.55 threshold would be 85.9% (55 of 64 samples) — above the 0.80 acceptance bar.
 
 ## White-background diagnostic

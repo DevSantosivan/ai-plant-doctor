@@ -15,3 +15,10 @@ training/runs-backup-v1/
 training/data/manifest.backup-v2.json
 training/runs/predictions.backup-v2.json
 training/data/*.zip
+# Large training artifacts that exceed GitHub file limits
+training/runs/*.rgb
+training/runs/*.y4m
+training/runs/*.h5
+training/runs/diag-spec.*
+training/data/images/*.jpg
+public/model/*.bin
