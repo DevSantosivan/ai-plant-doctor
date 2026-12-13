@@ -31,7 +31,7 @@ for metric, threshold in zip(info["classes"], info["thresholds"]):
 
 lines += [
     "", "## Raw confusion matrix", "",
-    "| Actual / predicted | Healthy Leaf | Dry/Wilted Leaf | Not a Leaf |",
+    "| Actual / predicted | Healthy Leaf | Unhealthy Leaf | Not a Leaf |",
     "| --- | ---: | ---: | ---: |",
 ]
 for metric, row in zip(info["classes"], info["confusion"]):
@@ -39,7 +39,7 @@ for metric, row in zip(info["classes"], info["confusion"]):
 
 lines += [
     "", "## Split counts", "",
-    "| Split | Healthy Leaf | Dry/Wilted Leaf | Not a Leaf |",
+    "| Split | Healthy Leaf | Unhealthy Leaf | Not a Leaf |",
     "| --- | ---: | ---: | ---: |",
 ]
 for split, counts in info["counts"].items():

@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 RUNS = ROOT / "runs"
 BUNDLE = ROOT.parent / "public" / "model"
-LABELS = ["Healthy Leaf", "Dry/Wilted Leaf", "Not a Leaf"]
+LABELS = ["Healthy Leaf", "Unhealthy Leaf", "Not a Leaf"]
 SIZE = 128
 SEED = 722
 
@@ -208,7 +208,7 @@ def main():
     val_scores = model.predict(dataset(validation), verbose=0)
     automatic = thresholds(val_truth, val_scores)
     limits = list(automatic)
-    # Validation precision curve for class 1 (Dry/Wilted Leaf), threshold 0.40..0.975 step .025.
+    # Validation precision curve for class 1 (Unhealthy Leaf), threshold 0.40..0.975 step .025.
     # Printed and saved so the threshold policy is auditable in training/EVALUATION.md.
     val_pred = val_scores.argmax(axis=1)
     val_conf = val_scores.max(axis=1)
@@ -223,7 +223,7 @@ def main():
         print("  %.3f  n=%3d  correct=%3d  precision=%s" %
               (point["threshold"], point["predicted"], point["correct"],
                "%.3f" % point["precision"] if point["precision"] is not None else "—"), flush=True)
-    # Threshold policy for class 1 (Dry/Wilted Leaf), documented in EVALUATION.md. The automatic
+    # Threshold policy for class 1 (Unhealthy Leaf), documented in EVALUATION.md. The automatic
     # rule (first scanned threshold with ≥5 samples and precision ≥0.80, else 0.99) is trusted
     # whenever it is genuinely met. In v2/v3 that only happened on a sliver of lucky samples
     # (0.9-0.99, accepting 7 of 124 validation dry predictions, 0 of 70 test-dry photos

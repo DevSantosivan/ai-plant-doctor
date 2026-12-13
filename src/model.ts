@@ -1,6 +1,6 @@
 import * as tf from '@tensorflow/tfjs';
 
-export const classes = ['Healthy Leaf', 'Dry/Wilted Leaf', 'Not a Leaf'] as const;
+export const classes = ['Healthy Leaf', 'Unhealthy Leaf', 'Not a Leaf'] as const;
 export type LeafClass = typeof classes[number];
 export const uncertain = 'Uncertain / Rescan';
 export interface Prediction { label: LeafClass | typeof uncertain; confidence: number }
@@ -94,7 +94,7 @@ export class LeafModel {
     const leafTotal = healthy + dry;
     if (leafTotal <= 0) return { confidence: notLeaf, label: 'Not a Leaf' };
     return dry >= healthy
-      ? { confidence: dry / leafTotal, label: 'Dry/Wilted Leaf' }
+      ? { confidence: dry / leafTotal, label: 'Unhealthy Leaf' }
       : { confidence: healthy / leafTotal, label: 'Healthy Leaf' };
   }
 }

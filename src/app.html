@@ -53,7 +53,7 @@
           <h2>Prediction</h2>
           @if (!report()) {<p role="status">{{modelStatus()}}</p>}
           @else if (prediction(); as result) {
-            <div class="classification" aria-live="polite" [class.healthy]="result.label === 'Healthy Leaf'" [class.amber]="result.label === 'Dry/Wilted Leaf'">
+            <div class="classification" aria-live="polite" [class.healthy]="result.label === 'Healthy Leaf'" [class.amber]="result.label === 'Unhealthy Leaf'">
               @if (result.label === 'Not a Leaf') {
                 <strong>No leaf detected</strong><p>Place a leaf inside the scanning area.</p>
               } @else if (result.label === uncertain) {
